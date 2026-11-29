@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.88.0</title>
-      <pubDate>Sat, 28 Nov 2026 17:23:50 +0000</pubDate>
-      <sparkle:version>1661</sparkle:version>
-      <sparkle:shortVersionString>0.88.0</sparkle:shortVersionString>
+      <title>SHAFT 0.89.0</title>
+      <pubDate>Sun, 29 Nov 2026 09:57:24 +0000</pubDate>
+      <sparkle:version>1666</sparkle:version>
+      <sparkle:shortVersionString>0.89.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Artifacts: interactive pages an instance makes and keeps up to date (#82, template #83).</p><ul><li>An instance writes notes/artifacts/&lt;slug&gt;/ (index.html, optional data.json as window.SHAFT_DATA, .js/.css beside it); a scheduled plugin job can keep data.json current without a cycle (publishes).</li><li>Web UI: instance → Artifacts, the page in a sandboxed frame (opaque origin, nothing loaded from the network), reloaded only when its version moves; problems listed above it.</li><li>Apps (Mac, iPhone, iPad): side panel → Artifacts, a web view with no storage that blocks every load; links open in the browser after confirmation.</li><li>Template: skills/making-artifacts.md teaches instances the format.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.88.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.88.0.dmg" length="12441099" type="application/octet-stream" sparkle:edSignature="7v/KAxo7llxX2VzHRG+Ex1AS7tZiqHoTWxdnLiN9HJTAKT73jELEZYst7hmlg9S3ws9slVTSXa0yKeChFiGRBw=="></enclosure>
+      <description><![CDATA[<p>Artifacts: full screen, and documents/artifacts UX wins (#84).</p><ul><li>Full screen for an artifact on the web (button: browser full screen, or over the window on the iPhone), iPhone/iPad (full-screen cover) and Mac (a window that goes full screen); the page keeps its sandbox.</li><li>Mac: no stray &quot;Panel&quot; label beside the Documents / Artifacts / Cycles picker.</li><li>Artifact rows show when they changed, their size and their problems; a failed load is retried and offers Try again (documents too); plain empty-state copy; no Folder column on the web list.</li><li>New document is its own button beside Sort; Restore yours asks first.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.89.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.89.0.dmg" length="12491570" type="application/octet-stream" sparkle:edSignature="Z/skljpqeyamlNhoXJ4HZoX9dNme2ASBtJy1Jk0oJHBCNLblansITZRgq6W1iwcOnH9zL6WiQX4KBWStit3oAg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: V3PBhttM1WDNUn+WEh8N5WkO5IEosKShEn6W874Igtxjcu6ktkIW6wwjeRZeG/t2kzMtNB8d0fu4Nv7CG/bYCg==
-length: 1865
+edSignature: YaQ77rkoH8V1CR+PRqE3/bEOnnBDsbVwR5Lb87hHu24m/lEAJPNXr3aWpOTGZ03ItZKemft1UKazHM6dnj25Cg==
+length: 1798
 -->
