@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.94.0</title>
-      <pubDate>Mon, 30 Nov 2026 16:33:29 +0000</pubDate>
-      <sparkle:version>1713</sparkle:version>
-      <sparkle:shortVersionString>0.94.0</sparkle:shortVersionString>
+      <title>SHAFT 0.95.0</title>
+      <pubDate>Mon, 30 Nov 2026 18:46:37 +0000</pubDate>
+      <sparkle:version>1716</sparkle:version>
+      <sparkle:shortVersionString>0.95.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>iPhone, iPad, Mac and web: while an instance is in a cycle, the title&apos;s second line reads &quot;in a cycle · &lt;its goal&gt;&quot;.</li><li>The title&apos;s popover (and the web header&apos;s state menu) says &quot;Working on …&quot; in a cycle, and otherwise &quot;Last cycle …&quot; (with done, partly done or fell short, by its own claim) and &quot;Next …&quot;, the next step it named.</li><li>The instances list (/app/v1/instances) carries it as `brief`.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.94.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.94.0.dmg" length="13200681" type="application/octet-stream" sparkle:edSignature="F9PlRJv7gm4DnvlLdx6MT0g2fniQWWkj9Xqamipu5qrKyCgZrHMmdHmYbGawAAQW4yEi+tYFn5p3xyKrfMQmBg=="></enclosure>
+      <description><![CDATA[<p>Meetings and Reminders show where a chat does (Mac and iPad detail pane, pushed on iPhone);</p><p>the Mac Meetings window stays as Open in New Window. Meetings can be deleted one or several</p><p>at once: audio only (new DELETE /app/v1/meetings/&lt;id&gt;/audio, shaft meetings delete-audio) or</p><p>whole. The Mac&apos;s unreadable recordings can go to the Trash. Fix: the iOS app froze right</p><p>after pairing on iOS 27 (voice list read on the main thread). PR #96.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.95.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.95.0.dmg" length="13288610" type="application/octet-stream" sparkle:edSignature="SjwihvTuHiHtxbOa3+Wu24GrcsNlzVrpqQRmoObuAuStU9QpwlEOTHadAIoOge5rz04lg+dd6FwE07IVOBsFDA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: xa+4LV1i6++BSMZIp/u5c9sKKLrqXtLMbiwOghmp59YR0YtyUjVdk9mbKia1CsG4pkbIaXvMb20ny1MJueV7Dw==
-length: 1624
+edSignature: r2GzhuTdfVkgfCiDZWdluU02tPUg3nvDRMMgyMPtVWs5twJikayVVnc2kv4Gp98qRaLD1nkijYwsiHAXbK7gDw==
+length: 1611
 -->
