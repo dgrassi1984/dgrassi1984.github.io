@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.92.0</title>
-      <pubDate>Mon, 30 Nov 2026 11:11:07 +0000</pubDate>
-      <sparkle:version>1688</sparkle:version>
-      <sparkle:shortVersionString>0.92.0</sparkle:shortVersionString>
+      <title>SHAFT 0.92.1</title>
+      <pubDate>Mon, 30 Nov 2026 11:18:11 +0000</pubDate>
+      <sparkle:version>1692</sparkle:version>
+      <sparkle:shortVersionString>0.92.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>A Cycles view that reads plainly (#90).</p><ul><li>The Cycles panel (Mac, iPhone, iPad) and the web Cycles page lead with Now: what the instance is working on, the next check and the next step it set; then its open promises to you; then its plans one tap away.</li><li>Each day reads &quot;Today · 33 cycles · 3 you asked · 5 sent to you · 1 fell short&quot;, and each cycle has one outcome: the judge&apos;s verdict, or the instance&apos;s claim marked unchecked. Filters: All, You asked, Sent to you, Fell short.</li><li>A cycle&apos;s page leads with what happened and the judge&apos;s reason; every other recorded field is under Details.</li><li>API: day counts add `delivered` and `fell_short`; the `short` filter follows the outcome shown.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.92.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.92.0.dmg" length="12796952" type="application/octet-stream" sparkle:edSignature="6agnBes3fvNUOMXSvLWvrJMIC2iFZtfSnV+5GpHt3iA0X3K9pW0FMduiKPHSX4z8P0icgz6Cx9PBzhcRhlqBBQ=="></enclosure>
+      <description><![CDATA[<p>Mac documents in the side panel (#88). Ships with v0.92.0&apos;s Cycles redesign (#90).</p><ul><li>A document&apos;s text selects in place, as a message&apos;s does: Comment sits beside the selection and first in its right-click menu; commented passages are highlighted and open their threads. Select text stays in the ⋯ menu.</li><li>A selection is anchored by its place among the same words, so a comment lands on the passage you chose even when the same words appear more than once.</li><li>The header keeps the pencil and ⋯ in reach beside a long document name at the panel&apos;s narrowest width.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.92.1">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.92.1.dmg" length="12816733" type="application/octet-stream" sparkle:edSignature="MIES8SvUm3SnQWDrl27u+WCdNKKfoD+XqQigsoYgX8j5136KaDlJGqTjbFFD/OjBHEXveOv3mh0SVHRyHqNEAQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Ys/IN0+Tb5EHOMPcdHs2z0xzsT6PVlxyZx9Sef3C74rkoPmYyoRVsfq/C1SX8A6BTSQFymx0m41X/52LWLTNBw==
-length: 1896
+edSignature: 1UBC09h7EJOdD+7QuJdRlHYMiPEqqYZiYlPiJql3N+BGvQptUTYvpGFZDI9sSf5pfB2paDwAvXJl8h9dx7bUAw==
+length: 1752
 -->
