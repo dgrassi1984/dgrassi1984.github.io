@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.93.3</title>
-      <pubDate>Mon, 30 Nov 2026 16:00:08 +0000</pubDate>
-      <sparkle:version>1709</sparkle:version>
-      <sparkle:shortVersionString>0.93.3</sparkle:shortVersionString>
+      <title>SHAFT 0.94.0</title>
+      <pubDate>Mon, 30 Nov 2026 16:33:29 +0000</pubDate>
+      <sparkle:version>1713</sparkle:version>
+      <sparkle:shortVersionString>0.94.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>iPad and Mac: the popover under a chat&apos;s title says what the instance is doing and what happens if you write now, shows the model and today&apos;s spend side by side, lists notes for its next cycle only when some wait (with a line on what they are), and ends with a Settings button. The empty &quot;For next cycle&quot; list, whose scroller looked like a switch, is gone.</li><li>Web and apps: the busy notes are reworded (&quot;If you write now, &lt;name&gt; pauses the cycle to answer you, then picks it back up.&quot;).</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.93.3">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.93.3.dmg" length="13146634" type="application/octet-stream" sparkle:edSignature="fReO87tltiDvV2EDigWtpHFhPAc7ru3Vmxtxgq2fN6vhQJkK6+VIW9WSFHzhWNqBiFpcevcg5nIDnfPgo0kdDA=="></enclosure>
+      <description><![CDATA[<ul><li>iPhone, iPad, Mac and web: while an instance is in a cycle, the title&apos;s second line reads &quot;in a cycle · &lt;its goal&gt;&quot;.</li><li>The title&apos;s popover (and the web header&apos;s state menu) says &quot;Working on …&quot; in a cycle, and otherwise &quot;Last cycle …&quot; (with done, partly done or fell short, by its own claim) and &quot;Next …&quot;, the next step it named.</li><li>The instances list (/app/v1/instances) carries it as `brief`.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.94.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.94.0.dmg" length="13200681" type="application/octet-stream" sparkle:edSignature="F9PlRJv7gm4DnvlLdx6MT0g2fniQWWkj9Xqamipu5qrKyCgZrHMmdHmYbGawAAQW4yEi+tYFn5p3xyKrfMQmBg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Z/eNYZYudZPKr2A91bzV+zR5UV3o4nmgeQTPO4rd8122s+3FSpW1ck1wJmrzSvhBKhX7dkqhRN71C5vRjtt1BQ==
-length: 1679
+edSignature: xa+4LV1i6++BSMZIp/u5c9sKKLrqXtLMbiwOghmp59YR0YtyUjVdk9mbKia1CsG4pkbIaXvMb20ny1MJueV7Dw==
+length: 1624
 -->
