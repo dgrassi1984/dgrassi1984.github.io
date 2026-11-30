@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.93.1</title>
-      <pubDate>Mon, 30 Nov 2026 12:12:28 +0000</pubDate>
-      <sparkle:version>1702</sparkle:version>
-      <sparkle:shortVersionString>0.93.1</sparkle:shortVersionString>
+      <title>SHAFT 0.93.2</title>
+      <pubDate>Mon, 30 Nov 2026 12:21:13 +0000</pubDate>
+      <sparkle:version>1705</sparkle:version>
+      <sparkle:shortVersionString>0.93.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Mac app: starting a meeting recording no longer makes SHAFT stop responding (#91).</p><ul><li>The recording time in the menu bar was a TimelineView in the MenuBarExtra label, which made SwiftUI redraw the status item in a loop: main thread at ~90% CPU and memory growing from 0.7 to 14.7 GB in 90 s (0.92.1), until the app hung or macOS killed it for lack of swap. The time now comes from a one-second timer on the recorder. A recording cut short by the hang is recovered and sent at the next launch, as before.</li><li>Tests: a reminders test left status-less rows in the shared test folder and broke the web tests after it (#92).</li><li>Gate: WITHIN BUDGET on c4b3ce38.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.93.1">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.93.1.dmg" length="13111101" type="application/octet-stream" sparkle:edSignature="zwjqX3j20KxuzEkv026QyFe/ZqeFwe+Y9+7PkMFhMmISL2h7KB5YSVzU0K0JiQ4iQRytYR4+y7at4wQSpJZ9AA=="></enclosure>
+      <description><![CDATA[<p>The Cycles panel loads fast (#93).</p><ul><li>The plan behind Cycles parses the episode logs once instead of four times, and keeps commitments and project usage until a file they read changes; overdue and project health still follow the clock on every call. Measured on a real instance: 5.2 s cold to 1.9 s, then about 10 ms until something changes (it was rebuilt every minute).</li><li>iPhone, iPad and Mac: the day list no longer waits for the plan, and switching between Documents, Artifacts and Cycles keeps what Cycles had loaded.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.93.2">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.93.2.dmg" length="13123952" type="application/octet-stream" sparkle:edSignature="Xoy3r9JPXrnvapsezloRC8S0HVrR6rm6bCoWl/SuTPKFxSCH9XOHjPOvWim56CUm7ABXomYX+DV8wMib8pSlBQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: qXMsboyjvTyJfLzoyR5T/cwZJzTsxcKLcAULjoRDb5qAF42PytCgxg6r5pIsWwhgpfwn5LYiit5vAx00Jl4hAw==
-length: 1819
+edSignature: OhPpcRpGmFhM1AChGGUWnsvC+LeRLbaylA+xKR9pIOwIMOCpArhlGGiShzw8IDp/gYl822wYdR14xDR9TyxcBQ==
+length: 1683
 -->
