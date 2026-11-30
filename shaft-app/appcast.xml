@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.93.0</title>
-      <pubDate>Mon, 30 Nov 2026 11:43:27 +0000</pubDate>
-      <sparkle:version>1698</sparkle:version>
-      <sparkle:shortVersionString>0.93.0</sparkle:shortVersionString>
+      <title>SHAFT 0.93.1</title>
+      <pubDate>Mon, 30 Nov 2026 12:12:28 +0000</pubDate>
+      <sparkle:version>1702</sparkle:version>
+      <sparkle:shortVersionString>0.93.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Reminders (#89): instances set reminders the supervisor keeps and the apps and web show.</p><ul><li>Per-instance switch (shaft reminders &lt;n&gt; on, Access -&gt; Reminders), off by default.</li><li>Instance tools reminder_create/list/update/complete/cancel; the instance decides whether a reminder notifies the operator. When one falls due the instance always gets an inbox note and a wake; the operator a push only if asked.</li><li>The operator&apos;s own reminders (apps, web) always notify him.</li><li>Web: Reminders in the rail with the due count, /reminders page. Apps: Reminders row in the sidebar, list and composer, a due line over the chat on iPhone, Done/Snooze on the notification, the Access switch.</li><li>Gate: OVER BUDGET on timing only under load ~65 (no failing test); released on Daniele&apos;s waiver for this release.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.93.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.93.0.dmg" length="13109857" type="application/octet-stream" sparkle:edSignature="cP+YLvqNWzMV10D6Dd+IO0m8DIilFKWsNumJ5Omtj5W25ZHUIhiPmbBewaLa6u4NDNChPCn7q99OJKgLE/tTAA=="></enclosure>
+      <description><![CDATA[<p>Mac app: starting a meeting recording no longer makes SHAFT stop responding (#91).</p><ul><li>The recording time in the menu bar was a TimelineView in the MenuBarExtra label, which made SwiftUI redraw the status item in a loop: main thread at ~90% CPU and memory growing from 0.7 to 14.7 GB in 90 s (0.92.1), until the app hung or macOS killed it for lack of swap. The time now comes from a one-second timer on the recorder. A recording cut short by the hang is recovered and sent at the next launch, as before.</li><li>Tests: a reminders test left status-less rows in the shared test folder and broke the web tests after it (#92).</li><li>Gate: WITHIN BUDGET on c4b3ce38.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.93.1">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.93.1.dmg" length="13111101" type="application/octet-stream" sparkle:edSignature="zwjqX3j20KxuzEkv026QyFe/ZqeFwe+Y9+7PkMFhMmISL2h7KB5YSVzU0K0JiQ4iQRytYR4+y7at4wQSpJZ9AA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FvZmHw6RA494CJorSiBJSfsO7QVtv90SNaSDP0il6jFxIC2NuASECGZGnN/Xe8Z9ica72HWxAK8AZ57uWMw1Cw==
-length: 1989
+edSignature: qXMsboyjvTyJfLzoyR5T/cwZJzTsxcKLcAULjoRDb5qAF42PytCgxg6r5pIsWwhgpfwn5LYiit5vAx00Jl4hAw==
+length: 1819
 -->
