@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.93.2</title>
-      <pubDate>Mon, 30 Nov 2026 12:21:13 +0000</pubDate>
-      <sparkle:version>1705</sparkle:version>
-      <sparkle:shortVersionString>0.93.2</sparkle:shortVersionString>
+      <title>SHAFT 0.93.3</title>
+      <pubDate>Mon, 30 Nov 2026 16:00:08 +0000</pubDate>
+      <sparkle:version>1709</sparkle:version>
+      <sparkle:shortVersionString>0.93.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>The Cycles panel loads fast (#93).</p><ul><li>The plan behind Cycles parses the episode logs once instead of four times, and keeps commitments and project usage until a file they read changes; overdue and project health still follow the clock on every call. Measured on a real instance: 5.2 s cold to 1.9 s, then about 10 ms until something changes (it was rebuilt every minute).</li><li>iPhone, iPad and Mac: the day list no longer waits for the plan, and switching between Documents, Artifacts and Cycles keeps what Cycles had loaded.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.93.2">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.93.2.dmg" length="13123952" type="application/octet-stream" sparkle:edSignature="Xoy3r9JPXrnvapsezloRC8S0HVrR6rm6bCoWl/SuTPKFxSCH9XOHjPOvWim56CUm7ABXomYX+DV8wMib8pSlBQ=="></enclosure>
+      <description><![CDATA[<ul><li>iPad and Mac: the popover under a chat&apos;s title says what the instance is doing and what happens if you write now, shows the model and today&apos;s spend side by side, lists notes for its next cycle only when some wait (with a line on what they are), and ends with a Settings button. The empty &quot;For next cycle&quot; list, whose scroller looked like a switch, is gone.</li><li>Web and apps: the busy notes are reworded (&quot;If you write now, &lt;name&gt; pauses the cycle to answer you, then picks it back up.&quot;).</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.93.3">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.93.3.dmg" length="13146634" type="application/octet-stream" sparkle:edSignature="fReO87tltiDvV2EDigWtpHFhPAc7ru3Vmxtxgq2fN6vhQJkK6+VIW9WSFHzhWNqBiFpcevcg5nIDnfPgo0kdDA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: OhPpcRpGmFhM1AChGGUWnsvC+LeRLbaylA+xKR9pIOwIMOCpArhlGGiShzw8IDp/gYl822wYdR14xDR9TyxcBQ==
-length: 1683
+edSignature: Z/eNYZYudZPKr2A91bzV+zR5UV3o4nmgeQTPO4rd8122s+3FSpW1ck1wJmrzSvhBKhX7dkqhRN71C5vRjtt1BQ==
+length: 1679
 -->
