@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.90.0</title>
-      <pubDate>Sun, 29 Nov 2026 11:07:20 +0000</pubDate>
-      <sparkle:version>1679</sparkle:version>
-      <sparkle:shortVersionString>0.90.0</sparkle:shortVersionString>
+      <title>SHAFT 0.90.1</title>
+      <pubDate>Mon, 30 Nov 2026 08:36:37 +0000</pubDate>
+      <sparkle:version>1681</sparkle:version>
+      <sparkle:shortVersionString>0.90.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Artifacts beside the chat, cards, comments on a selection, one side-panel bar (#85).</p><ul><li>A reply that creates or changes an artifact gets a card (web, iPhone/iPad, Mac) that opens it; a dot marks artifacts changed since you last looked; Mac: Chat &gt; Artifacts (Option-Cmd-A).</li><li>Web: the chat drawer has Documents | Artifacts with a picker, the sandboxed page, Full screen and its comments.</li><li>Comment on an artifact, on the whole page or on text you select in it (the supervisor&apos;s own script reports only the selection; the sandbox is unchanged). The instance answers under &quot;### cN&quot; as for documents.</li><li>Apps: one bar for the side panel (picker and close on every page); the open artifact or folder stays when you switch segments; Return creates a document, Cmd-S saves, Copy Markdown.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.90.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.90.0.dmg" length="12653287" type="application/octet-stream" sparkle:edSignature="dx7+lDEh/spx1t366Y0HT6ZX5O/7FE/bMgKH7Fg9/xUheeQkB+LT9C25ExaTFJ3+16jKUt/BDHaWWeq9BsV+DA=="></enclosure>
+      <description><![CDATA[<ul><li>Mac meetings: the recording reaches its file about four times a second. Before, the recorder kept up to 70 s of audio in memory before writing any of it, so when macOS ended SHAFT mid-meeting (the Mac out of memory) the last minute was lost, and a short recording held no audio at all.</li></ul><p>Patch: one bug fix in the Mac app&apos;s meeting recorder (PR #86). Gate within budget (shared part 216 s, 5306 tests).</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.90.1">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.90.1.dmg" length="12657025" type="application/octet-stream" sparkle:edSignature="EnhgOXcQqhsHX55NQPUr62SMBz6JY1H+eAzSBTJqBWH68oLMbEjGlninG0eKKj+MOMTPn9h50JJF8ElTMmpVBA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: UoRx2wXpIOV3fh192X7Zg4eldZzaEQV0iHJjwguh/eGliVBWdVnLZy4x7lt2IzjpHlINbPDx7hWQYm4CLgKNAQ==
-length: 1972
+edSignature: Ui/3HM+t7i2td3Nr4Dje86zgkb9i8yYz/98GSukYQwlizQv+qgwOuatNohT3tR+o3k5yqPkPPSC83MOhBlB8BA==
+length: 1563
 -->
