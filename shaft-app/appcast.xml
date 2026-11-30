@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.90.1</title>
-      <pubDate>Mon, 30 Nov 2026 08:36:37 +0000</pubDate>
-      <sparkle:version>1681</sparkle:version>
-      <sparkle:shortVersionString>0.90.1</sparkle:shortVersionString>
+      <title>SHAFT 0.91.0</title>
+      <pubDate>Mon, 30 Nov 2026 10:15:54 +0000</pubDate>
+      <sparkle:version>1685</sparkle:version>
+      <sparkle:shortVersionString>0.91.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Mac meetings: the recording reaches its file about four times a second. Before, the recorder kept up to 70 s of audio in memory before writing any of it, so when macOS ended SHAFT mid-meeting (the Mac out of memory) the last minute was lost, and a short recording held no audio at all.</li></ul><p>Patch: one bug fix in the Mac app&apos;s meeting recorder (PR #86). Gate within budget (shared part 216 s, 5306 tests).</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.90.1">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.90.1.dmg" length="12657025" type="application/octet-stream" sparkle:edSignature="EnhgOXcQqhsHX55NQPUr62SMBz6JY1H+eAzSBTJqBWH68oLMbEjGlninG0eKKj+MOMTPn9h50JJF8ElTMmpVBA=="></enclosure>
+      <description><![CDATA[<p>Pin artifacts to the sidebar (#87).</p><ul><li>Pin any artifact on its own: web (Pin beside the artifact picker), iPhone/iPad and Mac (Pin to Sidebar in the artifact&apos;s toolbar or its row&apos;s menu, a swipe on iOS). One list for every device, the last pinned first.</li><li>Pinned artifacts sit under Pinned, above the chats, in the web rail and the apps&apos; sidebars; a tap opens the artifact in its instance&apos;s chat (the thread on screen when it is that instance&apos;s), unpin from the row&apos;s menu, its ✕ on the web or a swipe on iOS.</li><li>A pinned artifact stays listed past the 100 last changed; a deleted instance&apos;s pins go with it.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.91.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.91.0.dmg" length="12747519" type="application/octet-stream" sparkle:edSignature="YLlvSeYkYczrWexDJKYTJ2gbZISmKigLBFHnTwueZcjK4mUYllewyLCNcee610t/roBlROwnd+9g+cflrxroBg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Ui/3HM+t7i2td3Nr4Dje86zgkb9i8yYz/98GSukYQwlizQv+qgwOuatNohT3tR+o3k5yqPkPPSC83MOhBlB8BA==
-length: 1563
+edSignature: 2GppnsxzkO717m2CME7GNTYx0Jj5cthxFJAm9RW39629ovDg+ppVmEmuIo9pz2GuxXc/8kaxN/9gbkppU4EABQ==
+length: 1811
 -->
