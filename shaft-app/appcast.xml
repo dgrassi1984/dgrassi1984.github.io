@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.92.1</title>
-      <pubDate>Mon, 30 Nov 2026 11:18:11 +0000</pubDate>
-      <sparkle:version>1692</sparkle:version>
-      <sparkle:shortVersionString>0.92.1</sparkle:shortVersionString>
+      <title>SHAFT 0.93.0</title>
+      <pubDate>Mon, 30 Nov 2026 11:43:27 +0000</pubDate>
+      <sparkle:version>1698</sparkle:version>
+      <sparkle:shortVersionString>0.93.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Mac documents in the side panel (#88). Ships with v0.92.0&apos;s Cycles redesign (#90).</p><ul><li>A document&apos;s text selects in place, as a message&apos;s does: Comment sits beside the selection and first in its right-click menu; commented passages are highlighted and open their threads. Select text stays in the ⋯ menu.</li><li>A selection is anchored by its place among the same words, so a comment lands on the passage you chose even when the same words appear more than once.</li><li>The header keeps the pencil and ⋯ in reach beside a long document name at the panel&apos;s narrowest width.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.92.1">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.92.1.dmg" length="12816733" type="application/octet-stream" sparkle:edSignature="MIES8SvUm3SnQWDrl27u+WCdNKKfoD+XqQigsoYgX8j5136KaDlJGqTjbFFD/OjBHEXveOv3mh0SVHRyHqNEAQ=="></enclosure>
+      <description><![CDATA[<p>Reminders (#89): instances set reminders the supervisor keeps and the apps and web show.</p><ul><li>Per-instance switch (shaft reminders &lt;n&gt; on, Access -&gt; Reminders), off by default.</li><li>Instance tools reminder_create/list/update/complete/cancel; the instance decides whether a reminder notifies the operator. When one falls due the instance always gets an inbox note and a wake; the operator a push only if asked.</li><li>The operator&apos;s own reminders (apps, web) always notify him.</li><li>Web: Reminders in the rail with the due count, /reminders page. Apps: Reminders row in the sidebar, list and composer, a due line over the chat on iPhone, Done/Snooze on the notification, the Access switch.</li><li>Gate: OVER BUDGET on timing only under load ~65 (no failing test); released on Daniele&apos;s waiver for this release.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.93.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.93.0.dmg" length="13109857" type="application/octet-stream" sparkle:edSignature="cP+YLvqNWzMV10D6Dd+IO0m8DIilFKWsNumJ5Omtj5W25ZHUIhiPmbBewaLa6u4NDNChPCn7q99OJKgLE/tTAA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 1UBC09h7EJOdD+7QuJdRlHYMiPEqqYZiYlPiJql3N+BGvQptUTYvpGFZDI9sSf5pfB2paDwAvXJl8h9dx7bUAw==
-length: 1752
+edSignature: FvZmHw6RA494CJorSiBJSfsO7QVtv90SNaSDP0il6jFxIC2NuASECGZGnN/Xe8Z9ica72HWxAK8AZ57uWMw1Cw==
+length: 1989
 -->
