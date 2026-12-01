@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.97.0</title>
-      <pubDate>Tue, 01 Dec 2026 08:39:29 +0000</pubDate>
-      <sparkle:version>1727</sparkle:version>
-      <sparkle:shortVersionString>0.97.0</sparkle:shortVersionString>
+      <title>SHAFT 0.98.0</title>
+      <pubDate>Tue, 01 Dec 2026 12:49:38 +0000</pubDate>
+      <sparkle:version>1735</sparkle:version>
+      <sparkle:shortVersionString>0.98.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Dictate a message into the composer (PR #99): a microphone beside Send on Mac, iPhone and iPad writes what you say</p><p>into the field live, on the device, with voice mode&apos;s speech model; tap again, type or send to stop, nothing is sent</p><p>by itself. Long press (iOS) or right-click (Mac) picks English or Italian; Chat → Dictate (⇧⌘D) on the Mac. The web</p><p>composer gets the same button where the browser has speech recognition (the browser&apos;s speech service does the</p><p>recognition there). Minor: a user-visible feature; web UI and apps (no template change).</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.97.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.97.0.dmg" length="13393960" type="application/octet-stream" sparkle:edSignature="ZsYHG67X0JeervQvmZn9DXVpj5r0H3SzXc58PoM8Af6gP6sHg/chSiZ4ddwjzrose5Zqv23jEvlRiEPRObcjDw=="></enclosure>
+      <description><![CDATA[<ul><li>Reminders are for the operator: every new reminder notifies him; instances keep their own follow-ups in goals, notes or commit_to (reminder_create/update lose notify_operator; older silent reminders are marked in reminder_list).</li><li>Mac Reminders no longer collapse to their titles (the AppKit list kept rows at 24 pt): cards with a circle to mark Done, Snooze and Cancel on hover and in the context menu.</li><li>Meetings: Record in the toolbar (consent line first) with a status card only while recording or sending; the list by day with a filter; a meeting as a document (title renamed in place, account filed from one menu, actions in the toolbar), compact speakers with colours and a Name popover, the transcript by turns.</li><li>iOS app: also includes the CarPlay voice mode code (#100), held from TestFlight until Apple grants the entitlement.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.98.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.98.0.dmg" length="13597274" type="application/octet-stream" sparkle:edSignature="zmsdPf7W7F9tvLsJg5X0DeUxLnAwPFs7HSimC3PX1G5u9jGe39DpRReSfGvQWB1ALAO0N0tyEEem2AA6Lq15Ag=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: /Wp+15quMReDJpnEu3hO8TuE1FVbPKe5p733beeIv1REgO+0zdU9DeBYhRdeKS/isClDgeKf03D8iMSrLMLCCw==
-length: 1727
+edSignature: pjzAyaHKU2/FxY3R/VJE0ewZcWgzIaVcKrvafDABGCTdococdzASWre6XzH5IP/7NWj//x02RQ542R0Ud9wjAw==
+length: 2007
 -->
