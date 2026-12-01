@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.96.0</title>
-      <pubDate>Tue, 01 Dec 2026 08:29:09 +0000</pubDate>
-      <sparkle:version>1721</sparkle:version>
-      <sparkle:shortVersionString>0.96.0</sparkle:shortVersionString>
+      <title>SHAFT 0.97.0</title>
+      <pubDate>Tue, 01 Dec 2026 08:39:29 +0000</pubDate>
+      <sparkle:version>1727</sparkle:version>
+      <sparkle:shortVersionString>0.97.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>A meeting recording is obvious wherever the app is (PR #98): a red bar with the time and Stop under the chat header</p><p>on Mac and iOS (also over Reminders, an earlier chat and the pairing screen), a red dot with the time in the Mac menu</p><p>bar, a red Live Activity, red recording lines in Meetings. Minor: a user-visible feature, apps only (no supervisor or</p><p>template change).</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.96.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.96.0.dmg" length="13324092" type="application/octet-stream" sparkle:edSignature="rHJOd6wMM4Ynq5ktKb3REQ/5FoxVsVIqbB6QJvsVpSiKK6zi1Z32i3krHngOB2FucVKXRW4PHarQJ7G1YAZXDw=="></enclosure>
+      <description><![CDATA[<p>Dictate a message into the composer (PR #99): a microphone beside Send on Mac, iPhone and iPad writes what you say</p><p>into the field live, on the device, with voice mode&apos;s speech model; tap again, type or send to stop, nothing is sent</p><p>by itself. Long press (iOS) or right-click (Mac) picks English or Italian; Chat → Dictate (⇧⌘D) on the Mac. The web</p><p>composer gets the same button where the browser has speech recognition (the browser&apos;s speech service does the</p><p>recognition there). Minor: a user-visible feature; web UI and apps (no template change).</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.97.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.97.0.dmg" length="13393960" type="application/octet-stream" sparkle:edSignature="ZsYHG67X0JeervQvmZn9DXVpj5r0H3SzXc58PoM8Af6gP6sHg/chSiZ4ddwjzrose5Zqv23jEvlRiEPRObcjDw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: TIDfD37V8cWhH0imW3BlyGNRCi+jrz8FrkBTeeEhYb1nDOwsSulmwb7cPZNvxVPRp+gjPGdHfI6I8Eow/9A5Bw==
-length: 1528
+edSignature: /Wp+15quMReDJpnEu3hO8TuE1FVbPKe5p733beeIv1REgO+0zdU9DeBYhRdeKS/isClDgeKf03D8iMSrLMLCCw==
+length: 1727
 -->
