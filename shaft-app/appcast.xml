@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.100.1</title>
-      <pubDate>Tue, 01 Dec 2026 15:32:28 +0000</pubDate>
-      <sparkle:version>1745</sparkle:version>
-      <sparkle:shortVersionString>0.100.1</sparkle:shortVersionString>
+      <title>SHAFT 0.103.0</title>
+      <pubDate>Tue, 01 Dec 2026 18:02:37 +0000</pubDate>
+      <sparkle:version>1761</sparkle:version>
+      <sparkle:shortVersionString>0.103.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.100.1">What changed</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.100.1.dmg" length="13598928" type="application/octet-stream" sparkle:edSignature="qIXlUG2MvvZzZZca55vnT9ojZG6V1UokQNiz2fQyCrZWvUNfLqLCM++OgODD3031uxi7GFpiV3Inp2dObROTBQ=="></enclosure>
+      <description><![CDATA[<p>CarPlay voice mode is live: Apple granted the voice-based conversation entitlement, so the iPhone app now carries it and shows in CarPlay (#100, #117).</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.103.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.103.0.dmg" length="13598921" type="application/octet-stream" sparkle:edSignature="pTRTzkRXfWPf5pd2jDeMUzFqqey1kQC/d10bLKQRGxtQvn5pZ9WyiCtM10EciCwM7mC8eYxCvD3w+3iSSqSgBA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 04owT9UpgXT1Nz64nEF4uXmOviJVZQuzKsfxRcnw+mVDXLpRKE1VrUPqYIOcgpMCsmZmb9dPyegfawD1M6T7BQ==
-length: 1132
+edSignature: 5w22BCBIES8D8UfR4/NtZ8ILpCm1ttKZ38nh0R9hDGhquvEvkIEF5Ngg1bB0HvTz9WXBdmFF7Y7b29mD7iwvBg==
+length: 1296
 -->
