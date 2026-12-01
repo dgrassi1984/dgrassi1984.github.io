@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.103.0</title>
-      <pubDate>Tue, 01 Dec 2026 18:02:37 +0000</pubDate>
-      <sparkle:version>1761</sparkle:version>
-      <sparkle:shortVersionString>0.103.0</sparkle:shortVersionString>
+      <title>SHAFT 0.103.1</title>
+      <pubDate>Tue, 01 Dec 2026 18:56:13 +0000</pubDate>
+      <sparkle:version>1765</sparkle:version>
+      <sparkle:shortVersionString>0.103.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>CarPlay voice mode is live: Apple granted the voice-based conversation entitlement, so the iPhone app now carries it and shows in CarPlay (#100, #117).</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.103.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.103.0.dmg" length="13598921" type="application/octet-stream" sparkle:edSignature="pTRTzkRXfWPf5pd2jDeMUzFqqey1kQC/d10bLKQRGxtQvn5pZ9WyiCtM10EciCwM7mC8eYxCvD3w+3iSSqSgBA=="></enclosure>
+      <description><![CDATA[<ul><li>CarPlay: End no longer crashes the app (its buttons arrive off the main thread) (#119)</li><li>Voice: a reply&apos;s prompt parses the episode history once instead of five times; about 11 s less before the first spoken reply on a large history (#118)</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.103.1">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.103.1.dmg" length="13598854" type="application/octet-stream" sparkle:edSignature="OSNewDG2U36Bx9ek36omGjeqnWMT99lkyxJ6Ufk/u7aXAAacqZif98V2nsrQVuWVBTMkuRbRBk8nrx35WV0YBg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 5w22BCBIES8D8UfR4/NtZ8ILpCm1ttKZ38nh0R9hDGhquvEvkIEF5Ngg1bB0HvTz9WXBdmFF7Y7b29mD7iwvBg==
-length: 1296
+edSignature: usBGadWneVe9Lm8n4PMPBPDOOQLLNhnad+uU5sD83lsEjCEVcg15T1zW4BPjOerd/fhAiX3IWGMtkh7tvIQ0BA==
+length: 1406
 -->
