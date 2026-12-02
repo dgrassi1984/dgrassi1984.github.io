@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.109.0</title>
-      <pubDate>Wed, 02 Dec 2026 16:45:35 +0000</pubDate>
-      <sparkle:version>1789</sparkle:version>
-      <sparkle:shortVersionString>0.109.0</sparkle:shortVersionString>
+      <title>SHAFT 0.109.1</title>
+      <pubDate>Wed, 02 Dec 2026 17:59:12 +0000</pubDate>
+      <sparkle:version>1791</sparkle:version>
+      <sparkle:shortVersionString>0.109.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Added</p><ul><li>Settings › &lt;instance&gt; › Access on Mac and iOS controls every source per Google account: Mail (off, chosen labels, or the whole mailbox), drafts, each calendar and whether it may change events, Drive (off, its own files, or also files shared with it), Google Chat and Meetings; Meetings unfiled and Shortcuts on iOS too (#127).</li><li>Whole-mailbox mail grant: `shaft mail &lt;n&gt; grant &lt;alias&gt; &apos;*&apos;`, `all: true` on POST /app/v1/access/&lt;n&gt;, a ticked box on the web Access page; drafts, trash and spam stay hidden (#127, template #126).</li><li>CarPlay speaks with the instance&apos;s voice, or its nearest stand-in (#130).</li></ul><p>Fixed</p><ul><li>A draft reply checks again, after the standing-order check, that a draft grant still covers its thread (#127).</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.109.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.109.0.dmg" length="13850898" type="application/octet-stream" sparkle:edSignature="rMhvWG20yxrP3n6NGuzLbc4m9YS+9uhBTXO395X/VdtuJvf0932F1JbahMdnzOVI3PwJfop6zOUsOnPNc6TDBQ=="></enclosure>
+      <description><![CDATA[<p>Apps only (no server change).</p><p>Fixed</p><ul><li>iPhone Settings: Change under Voice opened &quot;Choose a voice&quot; and closed the whole Settings sheet (the picker sheet sat on a list Section and was presented once per row). Access, Services and Server keys had the same class of bug (loads ran once per row). (#131)</li><li>The voice picker stayed on &quot;Loading voices…&quot;: since v0.109.0 every voices answer was written to UserDefaults, which re-rendered the sheet and asked again ~7 times a second; an unchanged answer is no longer written. (#131)</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.109.1">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.109.1.dmg" length="13856989" type="application/octet-stream" sparkle:edSignature="oTC2a0iKGf1QhC/30k8mGnOt+1t9jqNrEjln9KpCIbh4gOKhpXDqloA2j5AH7Bgus//jj+sMpKLtTtkqobtUDg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: I8NOCGo9JbW/pczim2I9Q0UF2lTIxmr6mD2109DqS8LdcMmPPVIjEtk8/sf3cSQHkDPEAvY+WJdM7OpjdrGWCA==
-length: 1964
+edSignature: H/3EjxiCSMuYyhKpxV7GZtCrxLlTIysmBBNFETUAk53kD5hz9H2jzs+xIKqz5G1tcY2G7iUrnK5MxvmQI6BHCw==
+length: 1716
 -->
