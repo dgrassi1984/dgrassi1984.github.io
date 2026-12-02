@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.105.0</title>
-      <pubDate>Wed, 02 Dec 2026 08:42:50 +0000</pubDate>
-      <sparkle:version>1771</sparkle:version>
-      <sparkle:shortVersionString>0.105.0</sparkle:shortVersionString>
+      <title>SHAFT 0.106.0</title>
+      <pubDate>Wed, 02 Dec 2026 09:47:42 +0000</pubDate>
+      <sparkle:version>1773</sparkle:version>
+      <sparkle:shortVersionString>0.106.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Changed: the end-of-turn wait is 1.5 s (was 0.8 s); a device still on the old default takes it, the slider goes to 3 s.</p><p>Changed: talking over a reply stops it on the server as well as its speech (one word while it thinks in silence, two</p><p>while it speaks); what you say is answered by a new reply.</p><p>Added: Send, and &quot;Send when I pause&quot; (Auto/Manual in the CarPlay bar): with it off, only Send sends your turn.</p><p>Fixed: a message sent while a reply is still stopping is answered next instead of being lost as an interjection;</p><p>/stop names the reply it stopped (#121).</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.105.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.105.0.dmg" length="13619368" type="application/octet-stream" sparkle:edSignature="dfFSDRvBYqXTHO7BUujB9FIS+AwmFpDl4nSfYyj+Z+FnSbuH2fti4QgOUE6/Q87haTCb1YD0fXEAkqV51iZTBw=="></enclosure>
+      <description><![CDATA[<p>Added: on the Mac, the recording card in Meetings shows a second level meter for the computer&apos;s audio (the call)</p><p>beside the microphone&apos;s while an online meeting records; in-person recordings keep one meter (#122).</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.106.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.106.0.dmg" length="13623401" type="application/octet-stream" sparkle:edSignature="VN6S/Os5N6JzilcraECfXNRPc9PH4GQ1AsgPo8ssprmSe9CVJJiRDjEOl+qtNHaFhPAm+hqJtb1o7WNDZsRsBg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: vZ7JIBCmaG0L3MDRGWgg8gFdurDJ76CdWaJMnc6N8NCEo0+lf8PySAOKmoN4ypvD3blSMC12h5diy8s3FL3ZBw==
-length: 1745
+edSignature: MbncJgn1xfXVmORwx7l6Q19G+QZPH5uFt3GaIpZ7DHsAcFCo5rIf7W68z8WD6MMf1pUdxpetgxXfzFf+4c40Cw==
+length: 1374
 -->
