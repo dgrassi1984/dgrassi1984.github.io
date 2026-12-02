@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.108.0</title>
-      <pubDate>Wed, 02 Dec 2026 13:22:53 +0000</pubDate>
-      <sparkle:version>1780</sparkle:version>
-      <sparkle:shortVersionString>0.108.0</sparkle:shortVersionString>
+      <title>SHAFT 0.109.0</title>
+      <pubDate>Wed, 02 Dec 2026 16:45:35 +0000</pubDate>
+      <sparkle:version>1789</sparkle:version>
+      <sparkle:shortVersionString>0.109.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>shaft share &lt;name&gt; &lt;folder&gt;… adds folders instead of replacing the one shared; off &lt;folder or label&gt; removes one, off alone all.</li><li>The instance sees each as shared/&lt;label&gt;/ (the folder&apos;s name, -2 on a clash) and keeps that label while others come and go.</li><li>Web Access tab, Mac and iPhone Settings › Access list the folders with Stop sharing; the Mac adds with a folder picker when the server is this Mac, otherwise by path.</li><li>/app/v1/access carries folders [{label, path}] beside folder (the first) for older apps.</li><li>Migration carries every shared folder to the new Mac.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.108.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.108.0.dmg" length="13699460" type="application/octet-stream" sparkle:edSignature="uB0bQsP4gyK/eV/yBvO9tooGPp8i4tA/F2CB2faXDWQQ670yAg1+jDlkVUl7J+zfq8ufope1WwFrwWiWAjpFBQ=="></enclosure>
+      <description><![CDATA[<p>Added</p><ul><li>Settings › &lt;instance&gt; › Access on Mac and iOS controls every source per Google account: Mail (off, chosen labels, or the whole mailbox), drafts, each calendar and whether it may change events, Drive (off, its own files, or also files shared with it), Google Chat and Meetings; Meetings unfiled and Shortcuts on iOS too (#127).</li><li>Whole-mailbox mail grant: `shaft mail &lt;n&gt; grant &lt;alias&gt; &apos;*&apos;`, `all: true` on POST /app/v1/access/&lt;n&gt;, a ticked box on the web Access page; drafts, trash and spam stay hidden (#127, template #126).</li><li>CarPlay speaks with the instance&apos;s voice, or its nearest stand-in (#130).</li></ul><p>Fixed</p><ul><li>A draft reply checks again, after the standing-order check, that a draft grant still covers its thread (#127).</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.109.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.109.0.dmg" length="13850898" type="application/octet-stream" sparkle:edSignature="rMhvWG20yxrP3n6NGuzLbc4m9YS+9uhBTXO395X/VdtuJvf0932F1JbahMdnzOVI3PwJfop6zOUsOnPNc6TDBQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: evHuEH5Y1scUa6yoegxRYzOPlISTA3yzuO/+vojDq8Epd9eOEw9yd0j9RvugFw03eYRWRdmARXpf/ZV0EbhUDw==
-length: 1783
+edSignature: I8NOCGo9JbW/pczim2I9Q0UF2lTIxmr6mD2109DqS8LdcMmPPVIjEtk8/sf3cSQHkDPEAvY+WJdM7OpjdrGWCA==
+length: 1964
 -->
