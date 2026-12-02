@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.109.1</title>
-      <pubDate>Wed, 02 Dec 2026 17:59:12 +0000</pubDate>
-      <sparkle:version>1791</sparkle:version>
-      <sparkle:shortVersionString>0.109.1</sparkle:shortVersionString>
+      <title>SHAFT 0.109.2</title>
+      <pubDate>Wed, 02 Dec 2026 21:30:03 +0000</pubDate>
+      <sparkle:version>1793</sparkle:version>
+      <sparkle:shortVersionString>0.109.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Apps only (no server change).</p><p>Fixed</p><ul><li>iPhone Settings: Change under Voice opened &quot;Choose a voice&quot; and closed the whole Settings sheet (the picker sheet sat on a list Section and was presented once per row). Access, Services and Server keys had the same class of bug (loads ran once per row). (#131)</li><li>The voice picker stayed on &quot;Loading voices…&quot;: since v0.109.0 every voices answer was written to UserDefaults, which re-rendered the sheet and asked again ~7 times a second; an unchanged answer is no longer written. (#131)</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.109.1">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.109.1.dmg" length="13856989" type="application/octet-stream" sparkle:edSignature="oTC2a0iKGf1QhC/30k8mGnOt+1t9jqNrEjln9KpCIbh4gOKhpXDqloA2j5AH7Bgus//jj+sMpKLtTtkqobtUDg=="></enclosure>
+      <description><![CDATA[<p>Settings: a refused access change is an alert, not a line below every label row (#132).</p><p>Allow whole mailbox looked dead when the server refused the change: the message sat at the</p><p>bottom of the Access section, under every mail-label toggle.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.109.2">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.109.2.dmg" length="13860426" type="application/octet-stream" sparkle:edSignature="aV4iXK2pS11j5NjRDsr0sGz/FJVJX50BKBzWCxStMBtE09LxV92oN8UrfXW16CctaLaLLUvIkT4mC1XLjS7VCQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: H/3EjxiCSMuYyhKpxV7GZtCrxLlTIysmBBNFETUAk53kD5hz9H2jzs+xIKqz5G1tcY2G7iUrnK5MxvmQI6BHCw==
-length: 1716
+edSignature: /KItrR6bJZcUIciGnYw7uNrvStWHaCne1DTIH7DVzxKFpkclDc2ULxg0ozEeeXnPxtoWRXPZwzKCuH9E3DO8CQ==
+length: 1396
 -->
