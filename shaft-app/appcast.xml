@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.104.0</title>
-      <pubDate>Wed, 02 Dec 2026 08:02:45 +0000</pubDate>
-      <sparkle:version>1767</sparkle:version>
-      <sparkle:shortVersionString>0.104.0</sparkle:shortVersionString>
+      <title>SHAFT 0.105.0</title>
+      <pubDate>Wed, 02 Dec 2026 08:42:50 +0000</pubDate>
+      <sparkle:version>1771</sparkle:version>
+      <sparkle:shortVersionString>0.105.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Removed: the operator wake floor. An instance&apos;s autonomous cycle runs at exactly its own WAKE_INTERVAL_MINUTES</p><p>(shaft limits no longer takes wake-floor; the web Access row, the app API floor key and the app hint are gone;</p><p>a stored wake_floor_minutes setting is ignored).</p><p>Changed: another instance&apos;s message wakes the recipient at most once per its own wake interval (paced, not dropped).</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.104.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.104.0.dmg" length="13596081" type="application/octet-stream" sparkle:edSignature="m3qs5N2OKXWnIPgbNVkMxG5XXqHgjqo8zoT5gv3Z9nqAMEB5MYbkSbeC19dauCiQ9mSGpGxBzaN3vmA/kFAmBw=="></enclosure>
+      <description><![CDATA[<p>Changed: the end-of-turn wait is 1.5 s (was 0.8 s); a device still on the old default takes it, the slider goes to 3 s.</p><p>Changed: talking over a reply stops it on the server as well as its speech (one word while it thinks in silence, two</p><p>while it speaks); what you say is answered by a new reply.</p><p>Added: Send, and &quot;Send when I pause&quot; (Auto/Manual in the CarPlay bar): with it off, only Send sends your turn.</p><p>Fixed: a message sent while a reply is still stopping is answered next instead of being lost as an interjection;</p><p>/stop names the reply it stopped (#121).</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.105.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.105.0.dmg" length="13619368" type="application/octet-stream" sparkle:edSignature="dfFSDRvBYqXTHO7BUujB9FIS+AwmFpDl4nSfYyj+Z+FnSbuH2fti4QgOUE6/Q87haTCb1YD0fXEAkqV51iZTBw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 2ZLt+oKeLA1/p9gysPEyuEE7C4lsiy4sbbLbcgaI6uVWbRKQTYRsue4GlmjAj/j3dhB2QC6jfMKFOPNRFG3TCQ==
-length: 1560
+edSignature: vZ7JIBCmaG0L3MDRGWgg8gFdurDJ76CdWaJMnc6N8NCEo0+lf8PySAOKmoN4ypvD3blSMC12h5diy8s3FL3ZBw==
+length: 1745
 -->
