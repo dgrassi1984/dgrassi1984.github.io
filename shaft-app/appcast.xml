@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.103.1</title>
-      <pubDate>Tue, 01 Dec 2026 18:56:13 +0000</pubDate>
-      <sparkle:version>1765</sparkle:version>
-      <sparkle:shortVersionString>0.103.1</sparkle:shortVersionString>
+      <title>SHAFT 0.104.0</title>
+      <pubDate>Wed, 02 Dec 2026 08:02:45 +0000</pubDate>
+      <sparkle:version>1767</sparkle:version>
+      <sparkle:shortVersionString>0.104.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>CarPlay: End no longer crashes the app (its buttons arrive off the main thread) (#119)</li><li>Voice: a reply&apos;s prompt parses the episode history once instead of five times; about 11 s less before the first spoken reply on a large history (#118)</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.103.1">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.103.1.dmg" length="13598854" type="application/octet-stream" sparkle:edSignature="OSNewDG2U36Bx9ek36omGjeqnWMT99lkyxJ6Ufk/u7aXAAacqZif98V2nsrQVuWVBTMkuRbRBk8nrx35WV0YBg=="></enclosure>
+      <description><![CDATA[<p>Removed: the operator wake floor. An instance&apos;s autonomous cycle runs at exactly its own WAKE_INTERVAL_MINUTES</p><p>(shaft limits no longer takes wake-floor; the web Access row, the app API floor key and the app hint are gone;</p><p>a stored wake_floor_minutes setting is ignored).</p><p>Changed: another instance&apos;s message wakes the recipient at most once per its own wake interval (paced, not dropped).</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.104.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.104.0.dmg" length="13596081" type="application/octet-stream" sparkle:edSignature="m3qs5N2OKXWnIPgbNVkMxG5XXqHgjqo8zoT5gv3Z9nqAMEB5MYbkSbeC19dauCiQ9mSGpGxBzaN3vmA/kFAmBw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: usBGadWneVe9Lm8n4PMPBPDOOQLLNhnad+uU5sD83lsEjCEVcg15T1zW4BPjOerd/fhAiX3IWGMtkh7tvIQ0BA==
-length: 1406
+edSignature: 2ZLt+oKeLA1/p9gysPEyuEE7C4lsiy4sbbLbcgaI6uVWbRKQTYRsue4GlmjAj/j3dhB2QC6jfMKFOPNRFG3TCQ==
+length: 1560
 -->
