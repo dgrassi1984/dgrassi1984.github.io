@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.106.0</title>
-      <pubDate>Wed, 02 Dec 2026 09:47:42 +0000</pubDate>
-      <sparkle:version>1773</sparkle:version>
-      <sparkle:shortVersionString>0.106.0</sparkle:shortVersionString>
+      <title>SHAFT 0.107.0</title>
+      <pubDate>Wed, 02 Dec 2026 11:49:23 +0000</pubDate>
+      <sparkle:version>1775</sparkle:version>
+      <sparkle:shortVersionString>0.107.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Added: on the Mac, the recording card in Meetings shows a second level meter for the computer&apos;s audio (the call)</p><p>beside the microphone&apos;s while an online meeting records; in-person recordings keep one meter (#122).</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.106.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.106.0.dmg" length="13623401" type="application/octet-stream" sparkle:edSignature="VN6S/Os5N6JzilcraECfXNRPc9PH4GQ1AsgPo8ssprmSe9CVJJiRDjEOl+qtNHaFhPAm+hqJtb1o7WNDZsRsBg=="></enclosure>
+      <description><![CDATA[<ul><li>Listen reports progress (stage, percent, time left) while transcribing; the apps show a progress bar.</li><li>A decoding loop or a prompt copied by Whisper is retried with less prompt and never passed on as context.</li><li>Word-to-speaker attribution is linear: long meetings no longer stall in the last step.</li><li>iPhone: an open meeting page updates while it is transcribed.</li><li>Copy Transcript copies the whole transcript as Markdown (GET /app/v1/meetings/&lt;id&gt;/transcript.md).</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.107.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.107.0.dmg" length="13676369" type="application/octet-stream" sparkle:edSignature="J09h4+a+PfKoy/2e+6puqk8HWuegfh0o49B6d4xwVUdmsyOzI9n5AZSbTcTPp2/7fIpGwM1sKDXkMKxhpp28BQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: MbncJgn1xfXVmORwx7l6Q19G+QZPH5uFt3GaIpZ7DHsAcFCo5rIf7W68z8WD6MMf1pUdxpetgxXfzFf+4c40Cw==
-length: 1374
+edSignature: 231v8rH8Gp/R6VRzOMk2yHYgOQ/6/H96MRzRrfV46+Skaml3jIy5KsK9nCOYNJWCboi8+OuHTkKCdqD2WqwnAQ==
+length: 1649
 -->
