@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.115.0</title>
-      <pubDate>Thu, 03 Dec 2026 17:13:09 +0000</pubDate>
-      <sparkle:version>1835</sparkle:version>
-      <sparkle:shortVersionString>0.115.0</sparkle:shortVersionString>
+      <title>SHAFT 0.116.0</title>
+      <pubDate>Thu, 03 Dec 2026 17:51:33 +0000</pubDate>
+      <sparkle:version>1840</sparkle:version>
+      <sparkle:shortVersionString>0.116.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>What&apos;s new: a row at the bottom of the sidebar on Mac, iPhone and iPad (in the chat switcher on iPhone) opens the server&apos;s release notes in a sheet, newest first, with the release the server runs marked Running. On the web, What&apos;s new at the foot of the rail opens the same notes (#138).</li><li>New route GET /app/v1/changelog (tag, day, title, notes, running); an older server answers &quot;update the server&quot;.</li><li>A tag&apos;s summary (&quot;v0.112.0: pop out artifacts&quot;) is the release&apos;s title and is no longer repeated as the first line of its notes.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.115.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.115.0.dmg" length="14192351" type="application/octet-stream" sparkle:edSignature="ryuvk/NYuhwbekiLuA/p0Wvn6SKb3Vod7mejK3VAjM62JjOL2/5qCyMQukuvi/SMiZ+xENJ/fcwTUuCuF6BPCg=="></enclosure>
+      <description><![CDATA[<p>Each instance&apos;s settings show what its model consumed and what its provider says is left.</p><ul><li>Usage: today, 7 and 30 days of the instance&apos;s own model calls: calls, tokens in (cached share), tokens out, cost, errors, per model when more than one ran. Plan calls read as &quot;plan calls, not billed&quot;, with their API-price equivalent where known.</li><li>Allowance: the Codex and Claude Code plans&apos; 5-hour and weekly windows with their resets; an OpenRouter key&apos;s credit left and spend.</li><li>Apps: a Usage section in the instance&apos;s Model pane; web: &quot;Model usage&quot; on the Access page; API: GET /app/v1/usage/&lt;n&gt;.</li><li>Fix: opening an instance&apos;s settings could fail once with FileNotFoundError when two first requests rewrote the service record at the same time.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.116.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.116.0.dmg" length="14338284" type="application/octet-stream" sparkle:edSignature="swMoXIGEdrWWknxvRPohc8RCE0q4DyMTSqUHTZqCRfQq6bOkhiK7rWgRk0S6ot93tFuZAfzgV3HbN7zerTj5Cg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: xvI4N/tSLcN3cG4Zdx8Uzrv/XCiMWx/gdDm77ZOmVQJpx1qh3JViEgvkBXr7vKosLmoKRO/3vjIF3yR3z8LqCw==
-length: 1745
+edSignature: FlFSMR/vnQplh0JE8i4momecpRSK2AUIZzQiYYHNGLID+OjhgsYHzXm9irKuFJiM/vO1m79PkH+jR1f/bUXeDw==
+length: 1972
 -->
