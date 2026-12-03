@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.114.0</title>
-      <pubDate>Thu, 03 Dec 2026 16:47:19 +0000</pubDate>
-      <sparkle:version>1830</sparkle:version>
-      <sparkle:shortVersionString>0.114.0</sparkle:shortVersionString>
+      <title>SHAFT 0.115.0</title>
+      <pubDate>Thu, 03 Dec 2026 17:13:09 +0000</pubDate>
+      <sparkle:version>1835</sparkle:version>
+      <sparkle:shortVersionString>0.115.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Pin a thread to keep it at the top of its instance&apos;s group in the sidebar; the other threads follow by last update, newest first. Pins are kept on the server and show the same on Mac, iPhone, iPad and web (#141).</li><li>Mac: Pin Thread / Unpin Thread in the thread menu and the menu bar; iPhone and iPad: the menu or a swipe right; web: Pin to top / Unpin in the row menu.</li><li>The hand order of threads (drag to reorder) is gone; instances keep theirs.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.114.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.114.0.dmg" length="14129213" type="application/octet-stream" sparkle:edSignature="StuTqZN27ZoNSxWPg8JvJTwoqehn8wxYI29LP8Wsr3SfaLIIUSxNCFQ3i0/J3yVmaWbB3n3hLJsazQ8eWmpDDw=="></enclosure>
+      <description><![CDATA[<ul><li>What&apos;s new: a row at the bottom of the sidebar on Mac, iPhone and iPad (in the chat switcher on iPhone) opens the server&apos;s release notes in a sheet, newest first, with the release the server runs marked Running. On the web, What&apos;s new at the foot of the rail opens the same notes (#138).</li><li>New route GET /app/v1/changelog (tag, day, title, notes, running); an older server answers &quot;update the server&quot;.</li><li>A tag&apos;s summary (&quot;v0.112.0: pop out artifacts&quot;) is the release&apos;s title and is no longer repeated as the first line of its notes.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.115.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.115.0.dmg" length="14192351" type="application/octet-stream" sparkle:edSignature="ryuvk/NYuhwbekiLuA/p0Wvn6SKb3Vod7mejK3VAjM62JjOL2/5qCyMQukuvi/SMiZ+xENJ/fcwTUuCuF6BPCg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: WPYxJcXN6MSAmIv0OI8TOfZTukeu0YVOH8BGpy8BVpmCTZ9jo3lnJeehk2s+MHrKYTus/seslmbDya1rePDYDQ==
-length: 1618
+edSignature: xvI4N/tSLcN3cG4Zdx8Uzrv/XCiMWx/gdDm77ZOmVQJpx1qh3JViEgvkBXr7vKosLmoKRO/3vjIF3yR3z8LqCw==
+length: 1745
 -->
