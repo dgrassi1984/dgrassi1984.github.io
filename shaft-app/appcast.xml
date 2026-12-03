@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.110.0</title>
-      <pubDate>Thu, 03 Dec 2026 09:16:41 +0000</pubDate>
-      <sparkle:version>1803</sparkle:version>
-      <sparkle:shortVersionString>0.110.0</sparkle:shortVersionString>
+      <title>SHAFT 0.111.0</title>
+      <pubDate>Thu, 03 Dec 2026 12:02:44 +0000</pubDate>
+      <sparkle:version>1806</sparkle:version>
+      <sparkle:shortVersionString>0.111.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>App Settings: one pane per job in a sidebar (Mac, with search; 760x560, resizable) or a pushed list (iOS).</li><li>Appearance: live preview, theme, text size, typeface, reading width and message spacing for chat and documents.</li><li>Instance settings: General, Model, Voice, Access, Watches and Server panes in a wide resizable sheet.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.110.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.110.0.dmg" length="14002779" type="application/octet-stream" sparkle:edSignature="+gfNJwJeLLgxhFEju+rtBaeBDva5M4I83r5/mxxvpG0oqAhV4pK8t9HeF/8D0NDaMYmc9TBTVom1k+a3KXGfAg=="></enclosure>
+      <description><![CDATA[<ul><li>Composer + → Folder…: share folders with the instance, read-only, there and then, and name each in the message as shared/&lt;label&gt;/ (open panel on the server Mac; on iPhone, iPad or a remote Mac, the folders already shared or a server path).</li><li>The access answer to a folder grant names the folder it granted (granted: label, path), so the message never names the wrong one.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.111.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.111.0.dmg" length="14090826" type="application/octet-stream" sparkle:edSignature="PIxqalKb9FTQtnMX6eQoJxCFRIO9Z8QCP/fn6OA87EFbeysBJxk9em1lWLhCgWzxikMRaDlhj0aHocUx+fS9CA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: SRR0B7/H8i68fcLrfOGo3rNtvRxTP2//9+zHgRzdQDmJhLjUwWRMbq8EUMdiaVWlLlVtFocvUIGjlzqaFKLFCg==
-length: 1492
+edSignature: JHdliyiPN7RrwzxCderfOD1X/6eCDoEbN463Ee4ItnAhy0Sl9Yzv/A8obAf5H393zXBxzEILRjtbnGbuqRO6AA==
+length: 1543
 -->
