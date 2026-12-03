@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.111.0</title>
-      <pubDate>Thu, 03 Dec 2026 12:02:44 +0000</pubDate>
-      <sparkle:version>1806</sparkle:version>
-      <sparkle:shortVersionString>0.111.0</sparkle:shortVersionString>
+      <title>SHAFT 0.112.0</title>
+      <pubDate>Thu, 03 Dec 2026 12:42:18 +0000</pubDate>
+      <sparkle:version>1809</sparkle:version>
+      <sparkle:shortVersionString>0.112.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Composer + → Folder…: share folders with the instance, read-only, there and then, and name each in the message as shared/&lt;label&gt;/ (open panel on the server Mac; on iPhone, iPad or a remote Mac, the folders already shared or a server path).</li><li>The access answer to a folder grant names the folder it granted (granted: label, path), so the message never names the wrong one.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.111.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.111.0.dmg" length="14090826" type="application/octet-stream" sparkle:edSignature="PIxqalKb9FTQtnMX6eQoJxCFRIO9Z8QCP/fn6OA87EFbeysBJxk9em1lWLhCgWzxikMRaDlhj0aHocUx+fS9CA=="></enclosure>
+      <description><![CDATA[<ul><li>Artifacts pop out instead of going full screen: a window of their own on the Mac (full screen from its toolbar, the green button or ⌃⌘F, and it stays open after), a sheet with a Full Screen cover on iPhone and iPad, a popup window on the web (a new tab where popups are blocked).</li><li>Each chat (Main and every thread) remembers the artifact its side panel showed on this device and opens it again when you come back to the chat.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.112.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.112.0.dmg" length="14088734" type="application/octet-stream" sparkle:edSignature="IM2ueA8hwt461ts+vHhLxA3Y1N2UdDnZbfrWRRbbspTaU72giy1d9kkFBVjJ/4LJWLOgHe1VIEufMb/zynPgDA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: JHdliyiPN7RrwzxCderfOD1X/6eCDoEbN463Ee4ItnAhy0Sl9Yzv/A8obAf5H393zXBxzEILRjtbnGbuqRO6AA==
-length: 1543
+edSignature: eF2jAp45Qq1SYjrI2xdUmJSFBA7twOTon443A34WwG0KWdHbSvuC36bVOzY8PqEx4GI6fbcKQb+W4eylj34BCA==
+length: 1592
 -->
