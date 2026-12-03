@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.113.0</title>
-      <pubDate>Thu, 03 Dec 2026 16:26:16 +0000</pubDate>
-      <sparkle:version>1826</sparkle:version>
-      <sparkle:shortVersionString>0.113.0</sparkle:shortVersionString>
+      <title>SHAFT 0.114.0</title>
+      <pubDate>Thu, 03 Dec 2026 16:47:19 +0000</pubDate>
+      <sparkle:version>1830</sparkle:version>
+      <sparkle:shortVersionString>0.114.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Folder… (composer + menu) and Settings → Access → Add Folder… open the folder picker on the Mac that runs the server, whatever address the app is paired at (it pairs at the tailnet address, so before it always showed the path field) (#140).</li><li>Meetings: delete old meetings, and a deleted meeting takes back what reached instances; a repeated delete finishes what a cut-short one left (#139).</li><li>Judges lend the instance to a reply while they are asked, and every reply logs what it waited for (#137).</li><li>Docs: README and docs match v0.112.0 (#136).</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.113.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.113.0.dmg" length="14116741" type="application/octet-stream" sparkle:edSignature="skOOYznhyRtoWr5g2y/ByxB3jdhidx37xcgaqfB9ryhiHGhdKqvFALK3/ras9N2OgipeQspY1BzUAcwA3gCBDA=="></enclosure>
+      <description><![CDATA[<ul><li>Pin a thread to keep it at the top of its instance&apos;s group in the sidebar; the other threads follow by last update, newest first. Pins are kept on the server and show the same on Mac, iPhone, iPad and web (#141).</li><li>Mac: Pin Thread / Unpin Thread in the thread menu and the menu bar; iPhone and iPad: the menu or a swipe right; web: Pin to top / Unpin in the row menu.</li><li>The hand order of threads (drag to reorder) is gone; instances keep theirs.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.114.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.114.0.dmg" length="14129213" type="application/octet-stream" sparkle:edSignature="StuTqZN27ZoNSxWPg8JvJTwoqehn8wxYI29LP8Wsr3SfaLIIUSxNCFQ3i0/J3yVmaWbB3n3hLJsazQ8eWmpDDw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: zCxF4geJjTL4AFNOK+A7ChGngntvnoaU+hgFJH+8aD6cTMeUEKbisH7LV3kdFUPT4g/VlHdioY5ZXZTDIFRUCg==
-length: 1728
+edSignature: WPYxJcXN6MSAmIv0OI8TOfZTukeu0YVOH8BGpy8BVpmCTZ9jo3lnJeehk2s+MHrKYTus/seslmbDya1rePDYDQ==
+length: 1618
 -->
