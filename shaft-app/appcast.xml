@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.128.0</title>
-      <pubDate>Fri, 04 Dec 2026 16:54:32 +0000</pubDate>
-      <sparkle:version>1914</sparkle:version>
-      <sparkle:shortVersionString>0.128.0</sparkle:shortVersionString>
+      <title>SHAFT 0.128.1</title>
+      <pubDate>Fri, 04 Dec 2026 17:06:47 +0000</pubDate>
+      <sparkle:version>1918</sparkle:version>
+      <sparkle:shortVersionString>0.128.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Threads that are not pinned can be put in your own order again, on Mac, iPhone, iPad and web:</p><ul><li>Drag a thread, or use Move to Top, Move Up and Move Down from its menu (⌥⌘↑ and ⌥⌘↓ on Mac and web).</li><li>Pinned threads stay on top, then the threads of upcoming calendar events, then the rest.</li><li>Until you move one, the rest follow their last update. Once you do, they keep the order you gave them: new threads come on top and activity no longer moves them.</li><li>Sort by Last Update (in a thread&apos;s menu, and Window → Sort Threads by Last Update on Mac) goes back to the order by last update.</li><li>The order is the same on every device.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.128.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.128.0.dmg" length="15121787" type="application/octet-stream" sparkle:edSignature="Di9vOazxK9dGvV/n0aoZR0WB25ZNxvR+ZExK67TFs67RKcTcZcEw9PA/FqhDUgrEEBsGbcTG+bQatgeL2vrICg=="></enclosure>
+      <description><![CDATA[<ul><li>A meeting recorded on the Mac crashed the app as the time reached 1:00:00. The recording time now keeps the same width from 0:00:00 to 9:59:59 and no longer moves the window&apos;s columns.</li><li>What was recorded up to the crash was kept and sent, as before.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.128.1">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.128.1.dmg" length="15124172" type="application/octet-stream" sparkle:edSignature="y/ZCFw5A5hN+ct95DnN/p4s0rvazIwgKVCgniqdn4i4wn1bjdLEV/AGEi8I2oJ44CCrcYS6mmsmy3/gBbNsBBw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: XoS8BVK7A1g4QEfWzoL4ydWzENhwwDq8Yo+J1XsGB5ObXLpiL0bBeAiXG8Xr6lW/Xn7MkylCcXrNArM0QYk4BA==
-length: 1826
+edSignature: ywfvxI+csn9I7VO6/hR0yUExm1J9C9M6Mzj6NsJUA5TxCFXO45kWFnYSTq/Gw8lnXZBR1VEzRf/WrL2uRk9tAQ==
+length: 1417
 -->
