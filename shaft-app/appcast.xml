@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.123.0</title>
-      <pubDate>Fri, 04 Dec 2026 10:54:54 +0000</pubDate>
-      <sparkle:version>1892</sparkle:version>
-      <sparkle:shortVersionString>0.123.0</sparkle:shortVersionString>
+      <title>SHAFT 0.124.0</title>
+      <pubDate>Fri, 04 Dec 2026 12:15:46 +0000</pubDate>
+      <sparkle:version>1895</sparkle:version>
+      <sparkle:shortVersionString>0.124.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>The Meetings row in the sidebar (Mac, iPad, iPhone) now shows two marks:</p><ul><li>A small spinner while a meeting is queued or being transcribed, with the number beside it when there are more.</li><li>A count of transcribed meetings that no account holds yet, the ones still to file. Filing a meeting under an account takes it off the count.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.123.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.123.0.dmg" length="14870701" type="application/octet-stream" sparkle:edSignature="mI58zy+SL2vjobmh4z4a1szbhrbBEfWyDVJKx7F73yQbHvMZhDzQ1S6BSy+rlVXcPiOl8zSwtuHO8/mlVbkDBA=="></enclosure>
+      <description><![CDATA[<p>An instance&apos;s Access settings (Mac, iPad, iPhone) no longer run every account&apos;s rows together:</p><ul><li>Each Google account is a card of its own: its initial, its name and address, and a line saying what it grants (for example &quot;Whole mailbox + drafts · Drive: its own files · Google Chat&quot;). Tap it to open Mail, Drafts, Calendar, Drive, Google Chat and Meetings for that account alone. With more than one account the cards start folded, and each stays as you left it.</li><li>Below them: Personal (event threads, reminders, your location, meetings without an account, notes from Claude), Shared folders and Shortcuts, each with a line saying what it allows.</li><li>An account no longer signed in that still holds grants keeps its card (&quot;Not signed in&quot;), so you can revoke them.</li></ul><p>The web Access page follows the same order: a panel per account with its grants and sign-in, then Personal.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.124.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.124.0.dmg" length="14911538" type="application/octet-stream" sparkle:edSignature="8bLsi5/yO15DWdqaIIceOr6jC6vI2cLXeHdK6a1FY1Xw/a0tevOG8gOZOps+xhQYfF1+Tm+1uo7NiOcuOL/+CA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Zfrl7NAYU5Jr3gCciog02QMBQtiGXRaJSzBlIIROFhfFY1sBvyGej+NuZtEaXOZlCql1fZSNOS2Hj+XXrISCAg==
-length: 1494
+edSignature: p6Xvj7HdbPZsRGhg7lsKEzK1go4YPFvL99rZ5UrmxTrQ9m+iwfxJPsUEnoShF9ocCMAXnAIo9OfQP7PNOOPxCg==
+length: 2077
 -->
