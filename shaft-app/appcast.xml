@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.119.0</title>
-      <pubDate>Fri, 04 Dec 2026 09:31:45 +0000</pubDate>
-      <sparkle:version>1862</sparkle:version>
-      <sparkle:shortVersionString>0.119.0</sparkle:shortVersionString>
+      <title>SHAFT 0.117.1</title>
+      <pubDate>Fri, 04 Dec 2026 09:09:51 +0000</pubDate>
+      <sparkle:version>1849</sparkle:version>
+      <sparkle:shortVersionString>0.117.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>The iPhone app can share your location with the instances you choose.</p><ul><li>iPhone: Settings › Location › Share my location (allow location Always). It sends the places you arrive at and leave, and larger moves, named on the phone; never continuous GPS. Turning it off deletes what the server kept, retried until the server confirms. Reports that could not be sent wait on the phone and go when it can.</li><li>Each instance has a &quot;Your location&quot; switch in its Access settings (apps and web), off by default, or `shaft location &lt;name&gt; on`. An instance with it on sees your last place, its age and the places of the last 12 hours as context, told it is private; a conversation hears it once and again when you move, and is told when you stop sharing.</li><li>The server keeps reports SHAFT_LOCATION_DAYS (7) and never logs a place or coordinate. `shaft location` shows the switches and the last report; `shaft location forget` deletes everything. API: /app/v1/location (GET, POST, DELETE); access gains location.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.119.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.119.0.dmg" length="14494830" type="application/octet-stream" sparkle:edSignature="LmATjFmfxOpnC5kUI5CADbQzLKZnT6v+EaxB0BqWGFLNW0pTPVdpf5uHtOwyp7hk+mBh1N1x8YQcfOgbNCzDDw=="></enclosure>
+      <description><![CDATA[<ul><li>Closing the thread on screen, from its ⋯ menu or the sidebar, now opens the instance&apos;s Main. Before, the screen stayed on &quot;Earlier chat&quot; over &quot;Loading the chat…&quot; for good (#149).</li><li>A thread closed elsewhere (another device, the instance) while on screen shows as an earlier chat with its messages.</li><li>Apps only (no server change).</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.117.1">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.117.1.dmg" length="14348181" type="application/octet-stream" sparkle:edSignature="iEHIBjnAVQCWUmuMmurIg0mL86ywm+bDrY97oEZoCEz3yqFi+ksc8iZLY4jeum3c/WpR9RohAj4N4OpyREh+Dw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: AhdeV2yDPU7Nn/S3pNoLOQWGb0D5SL/NDeokEevuPyFHeJ3LexoUVzbXA0wWGCxNDSFwv1KqwsVwM1zd7NJkCA==
-length: 2187
+edSignature: aNcOfI4HBgzlQZwRyrdzDgeaU/UXTrnNPV9yiEngbo3H884YQfQPdMkC7z0bIcyefP/BFGTx0+9F5/wEbX+dDA==
+length: 1526
 -->
