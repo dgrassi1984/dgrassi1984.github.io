@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.127.0</title>
-      <pubDate>Fri, 04 Dec 2026 16:16:04 +0000</pubDate>
-      <sparkle:version>1910</sparkle:version>
-      <sparkle:shortVersionString>0.127.0</sparkle:shortVersionString>
+      <title>SHAFT 0.128.0</title>
+      <pubDate>Fri, 04 Dec 2026 16:54:32 +0000</pubDate>
+      <sparkle:version>1914</sparkle:version>
+      <sparkle:shortVersionString>0.128.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Settings → Instances in the Mac app now runs the instances on this Mac:</p><ul><li>New Instance… opens the setup steps for one more instance: its name, backend and model (from the server&apos;s own list), access and the first hello. Cancel leaves nothing behind; Close opens the new instance&apos;s chat.</li><li>Every instance, paused ones included, is listed with Pause or Resume. When everything is paused at once, the list says so instead.</li><li>Delete… asks you to type the instance&apos;s name, stops it, and keeps an archive with RESTORE.md beside the other archives. It works only on the Mac that runs SHAFT.</li><li>An instance&apos;s settings (model, effort and the rest) open from its row.</li><li>Archives never overwrite each other, and a second delete of the same instance is refused instead of archiving an empty folder.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.127.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.127.0.dmg" length="15040067" type="application/octet-stream" sparkle:edSignature="3koBVpEPBLNYzl69UuTNkLEMby26Z+yJCd/Ir5cpGxRrUNUkzoEfh9v+If/TfptclkBMZS3wxkhwuacUxSAWAA=="></enclosure>
+      <description><![CDATA[<p>Threads that are not pinned can be put in your own order again, on Mac, iPhone, iPad and web:</p><ul><li>Drag a thread, or use Move to Top, Move Up and Move Down from its menu (⌥⌘↑ and ⌥⌘↓ on Mac and web).</li><li>Pinned threads stay on top, then the threads of upcoming calendar events, then the rest.</li><li>Until you move one, the rest follow their last update. Once you do, they keep the order you gave them: new threads come on top and activity no longer moves them.</li><li>Sort by Last Update (in a thread&apos;s menu, and Window → Sort Threads by Last Update on Mac) goes back to the order by last update.</li><li>The order is the same on every device.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.128.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.128.0.dmg" length="15121787" type="application/octet-stream" sparkle:edSignature="Di9vOazxK9dGvV/n0aoZR0WB25ZNxvR+ZExK67TFs67RKcTcZcEw9PA/FqhDUgrEEBsGbcTG+bQatgeL2vrICg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: HPyE+yXo+SDc0QmlorPNPgbz9WXVlozQXbc2oA6HI+1YPIrAzqJvwIs8gro+lvj0gvZcyF10zqz0NKqk0E/YBg==
-length: 1994
+edSignature: XoS8BVK7A1g4QEfWzoL4ydWzENhwwDq8Yo+J1XsGB5ObXLpiL0bBeAiXG8Xr6lW/Xn7MkylCcXrNArM0QYk4BA==
+length: 1826
 -->
