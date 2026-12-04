@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.128.1</title>
-      <pubDate>Fri, 04 Dec 2026 17:06:47 +0000</pubDate>
-      <sparkle:version>1918</sparkle:version>
-      <sparkle:shortVersionString>0.128.1</sparkle:shortVersionString>
+      <title>SHAFT 0.129.0</title>
+      <pubDate>Fri, 04 Dec 2026 17:09:29 +0000</pubDate>
+      <sparkle:version>1921</sparkle:version>
+      <sparkle:shortVersionString>0.129.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>A meeting recorded on the Mac crashed the app as the time reached 1:00:00. The recording time now keeps the same width from 0:00:00 to 9:59:59 and no longer moves the window&apos;s columns.</li><li>What was recorded up to the crash was kept and sent, as before.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.128.1">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.128.1.dmg" length="15124172" type="application/octet-stream" sparkle:edSignature="y/ZCFw5A5hN+ct95DnN/p4s0rvazIwgKVCgniqdn4i4wn1bjdLEV/AGEi8I2oJ44CCrcYS6mmsmy3/gBbNsBBw=="></enclosure>
+      <description><![CDATA[<ul><li>Switching on an instance&apos;s &quot;Your location&quot; (instance Settings › Access) now shares this device&apos;s location and asks for location access when it hasn&apos;t been granted yet. SHAFT then appears in the iPhone&apos;s Location Services settings.</li><li>The Mac shares its location too: Settings › Location, the same switch as on iPhone. It reports when the Mac moves a good distance.</li><li>If access was denied, Settings › Location and the Access row explain it and open the system settings. &quot;Allow location access&quot; asks again when it hasn&apos;t been asked.</li><li>Instances read a Mac report as where the Mac is, not where you are. Your iPhone&apos;s report comes first.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.129.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.129.0.dmg" length="15238381" type="application/octet-stream" sparkle:edSignature="QOODWC4dGcjsajHI7AqN8M1C5bTYZTRP5AZU9ZK7KoYVqhS7uyL8qKualIVLZidKpAhCuVlfXdDlABrk948OCg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ywfvxI+csn9I7VO6/hR0yUExm1J9C9M6Mzj6NsJUA5TxCFXO45kWFnYSTq/Gw8lnXZBR1VEzRf/WrL2uRk9tAQ==
-length: 1417
+edSignature: 3hiqPvYh9wjtrM7R7ftxbwGB4dcBkHX1sdgGIRrMF3nSs7rrvnl/cnLhariO0QCaIaEAbqvBagns5lBkUKOUCA==
+length: 1863
 -->
