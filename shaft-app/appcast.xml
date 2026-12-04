@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.125.0</title>
-      <pubDate>Fri, 04 Dec 2026 12:30:20 +0000</pubDate>
-      <sparkle:version>1898</sparkle:version>
-      <sparkle:shortVersionString>0.125.0</sparkle:shortVersionString>
+      <title>SHAFT 0.125.1</title>
+      <pubDate>Fri, 04 Dec 2026 14:23:53 +0000</pubDate>
+      <sparkle:version>1903</sparkle:version>
+      <sparkle:shortVersionString>0.125.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>The blue number on the sidebar&apos;s Meetings row now leads somewhere:</p><ul><li>The Meetings list opens with &quot;In Progress&quot; (recording or transcribing) and &quot;To File&quot; (ready, with no account yet), then the days as before. A section with nothing in it is not shown.</li><li>A meeting in To File reads &quot;Needs an account&quot; in blue.</li><li>Right-click (or press and hold) a meeting → File Under: the suggested account first, then every account, with a check on the current one. Once filed, the meeting moves to its day and the sidebar number drops.</li><li>Mac: filtering for &quot;Needs an account&quot; finds those meetings.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.125.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.125.0.dmg" length="14926882" type="application/octet-stream" sparkle:edSignature="8pSIWKIWuD/XQyj0Uh4l9HRaDZZWr7+RVeOEBsjfMarYuL1NsOjTc9bUjTrhrKLTdG2wcg9OXEhuofG2A8GSDA=="></enclosure>
+      <description><![CDATA[<ul><li>Mac: showing Meetings in a narrow main window (about 780 pt wide) with the sidebar open no longer closes the app. The sidebar kept hiding and coming back until macOS stopped the app; now the window keeps its layout.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.125.1">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.125.1.dmg" length="14927180" type="application/octet-stream" sparkle:edSignature="GVXmnq4Xi5WbGa1IQSDVWARVIMg+v/kSukT2hRUcFAjlAlGQJamS9ABtGjK+4UDTuAHUebQSQ3mLcwr/BZaaDg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: lcV/+gM2hX+dYiDyzzZcwroU/A81jio/HQ/V88HW6L/TECYs3txtN5uFARSp0UFwGLFDROfsqyxvkxohpJFNBw==
-length: 1806
+edSignature: STOvxtKWUUxHd/mAkQPBUJ1BXQ8dr+kbfVM3D2kwNVGu1keFKLtL9Mwo29TodmzaL4e6eEgkyYxTxOol1dy9Bw==
+length: 1371
 -->
