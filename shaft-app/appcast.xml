@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.126.0</title>
-      <pubDate>Fri, 04 Dec 2026 15:50:46 +0000</pubDate>
-      <sparkle:version>1906</sparkle:version>
-      <sparkle:shortVersionString>0.126.0</sparkle:shortVersionString>
+      <title>SHAFT 0.127.0</title>
+      <pubDate>Fri, 04 Dec 2026 16:16:04 +0000</pubDate>
+      <sparkle:version>1910</sparkle:version>
+      <sparkle:shortVersionString>0.127.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>The Mac&apos;s floating suggestion to record a calendar meeting now offers Join &amp; Record when the meeting has a join link:</p><ul><li>Join &amp; Record opens the meeting&apos;s Google Meet, Zoom, Teams or Webex link (in its app, or the browser) and starts the online recording, as Record does. Record and Not Now stay beside it.</li><li>The button shows only when the invitation carries a link to the meeting itself; a meeting with none looks as before. If the link cannot be opened, nothing is recorded and the window says so.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.126.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.126.0.dmg" length="14935700" type="application/octet-stream" sparkle:edSignature="mWOBTTUC11s7mZ2m/h38shUe39sNED2pZJgfO41F6ecr5C0YZFtBYJgqza4i5ZIbjijcMkRXBgk3z1xpLWACAA=="></enclosure>
+      <description><![CDATA[<p>Settings → Instances in the Mac app now runs the instances on this Mac:</p><ul><li>New Instance… opens the setup steps for one more instance: its name, backend and model (from the server&apos;s own list), access and the first hello. Cancel leaves nothing behind; Close opens the new instance&apos;s chat.</li><li>Every instance, paused ones included, is listed with Pause or Resume. When everything is paused at once, the list says so instead.</li><li>Delete… asks you to type the instance&apos;s name, stops it, and keeps an archive with RESTORE.md beside the other archives. It works only on the Mac that runs SHAFT.</li><li>An instance&apos;s settings (model, effort and the rest) open from its row.</li><li>Archives never overwrite each other, and a second delete of the same instance is refused instead of archiving an empty folder.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.127.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.127.0.dmg" length="15040067" type="application/octet-stream" sparkle:edSignature="3koBVpEPBLNYzl69UuTNkLEMby26Z+yJCd/Ir5cpGxRrUNUkzoEfh9v+If/TfptclkBMZS3wxkhwuacUxSAWAA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: t3xDrea5TmyzqgDKK7fp4yKsJTFXCx9R/BCDfnMt+1r5Bcl7+F/CO2ZFfb+Kup1JPb9KhDiV3wJh/U94YrM0Bw==
-length: 1682
+edSignature: HPyE+yXo+SDc0QmlorPNPgbz9WXVlozQXbc2oA6HI+1YPIrAzqJvwIs8gro+lvj0gvZcyF10zqz0NKqk0E/YBg==
+length: 1994
 -->
