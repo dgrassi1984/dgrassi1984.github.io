@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.118.0</title>
-      <pubDate>Fri, 04 Dec 2026 09:15:13 +0000</pubDate>
-      <sparkle:version>1856</sparkle:version>
-      <sparkle:shortVersionString>0.118.0</sparkle:shortVersionString>
+      <title>SHAFT 0.119.0</title>
+      <pubDate>Fri, 04 Dec 2026 09:31:45 +0000</pubDate>
+      <sparkle:version>1862</sparkle:version>
+      <sparkle:shortVersionString>0.119.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>An instance&apos;s Model pane now picks the backend first, then a model of it.</p><ul><li>Backend: Codex plan, Claude Code plan, OpenRouter, Claude API and the rest, plans first; the models of the chosen backend under it. Choosing a backend switches the instance to its first model. The web config page groups the models the same way. API: GET /app/v1/settings adds model.backend, model.backends and each choice&apos;s backend.</li><li>Usage shows every plan you could switch to, not only the one in use: the Claude Code plan&apos;s windows on an instance running Codex, and the other way round (marked &quot;not in use&quot;). API: GET /app/v1/usage adds allowances.</li><li>Fix: the Claude Code channel failed every cycle with Claude Code 2.1.332 when the model called one of SHAFT&apos;s tools by its bare name; that call is now answered as an unknown tool and the cycle goes on.</li><li>A Claude Code plan backend runs on your own subscription and counts against its limits; an instance waking every few minutes can spend the weekly allowance, so watch Usage after a switch.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.118.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.118.0.dmg" length="14384086" type="application/octet-stream" sparkle:edSignature="/i5cHVAVp0numMozJpEDjQ4izvfOK4/yCKaUE2N/J+83OnN74l3WTvfrUzVFgy5vzZW0IGgIKRB7W+8X1GuaCA=="></enclosure>
+      <description><![CDATA[<p>The iPhone app can share your location with the instances you choose.</p><ul><li>iPhone: Settings › Location › Share my location (allow location Always). It sends the places you arrive at and leave, and larger moves, named on the phone; never continuous GPS. Turning it off deletes what the server kept, retried until the server confirms. Reports that could not be sent wait on the phone and go when it can.</li><li>Each instance has a &quot;Your location&quot; switch in its Access settings (apps and web), off by default, or `shaft location &lt;name&gt; on`. An instance with it on sees your last place, its age and the places of the last 12 hours as context, told it is private; a conversation hears it once and again when you move, and is told when you stop sharing.</li><li>The server keeps reports SHAFT_LOCATION_DAYS (7) and never logs a place or coordinate. `shaft location` shows the switches and the last report; `shaft location forget` deletes everything. API: /app/v1/location (GET, POST, DELETE); access gains location.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.119.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.119.0.dmg" length="14494830" type="application/octet-stream" sparkle:edSignature="LmATjFmfxOpnC5kUI5CADbQzLKZnT6v+EaxB0BqWGFLNW0pTPVdpf5uHtOwyp7hk+mBh1N1x8YQcfOgbNCzDDw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: wxR8spvQLFtK9QUm1fpGutEp7yVZzX+aZaEjBqyGxsKw0Mro8oZ7BfhMgjggStwWXik9iIw+txSFVVWZwqlJDA==
-length: 2229
+edSignature: AhdeV2yDPU7Nn/S3pNoLOQWGb0D5SL/NDeokEevuPyFHeJ3LexoUVzbXA0wWGCxNDSFwv1KqwsVwM1zd7NJkCA==
+length: 2187
 -->
