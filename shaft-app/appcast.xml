@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.116.0</title>
-      <pubDate>Thu, 03 Dec 2026 17:51:33 +0000</pubDate>
-      <sparkle:version>1840</sparkle:version>
-      <sparkle:shortVersionString>0.116.0</sparkle:shortVersionString>
+      <title>SHAFT 0.116.1</title>
+      <pubDate>Fri, 04 Dec 2026 08:59:53 +0000</pubDate>
+      <sparkle:version>1843</sparkle:version>
+      <sparkle:shortVersionString>0.116.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Each instance&apos;s settings show what its model consumed and what its provider says is left.</p><ul><li>Usage: today, 7 and 30 days of the instance&apos;s own model calls: calls, tokens in (cached share), tokens out, cost, errors, per model when more than one ran. Plan calls read as &quot;plan calls, not billed&quot;, with their API-price equivalent where known.</li><li>Allowance: the Codex and Claude Code plans&apos; 5-hour and weekly windows with their resets; an OpenRouter key&apos;s credit left and spend.</li><li>Apps: a Usage section in the instance&apos;s Model pane; web: &quot;Model usage&quot; on the Access page; API: GET /app/v1/usage/&lt;n&gt;.</li><li>Fix: opening an instance&apos;s settings could fail once with FileNotFoundError when two first requests rewrote the service record at the same time.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.116.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.116.0.dmg" length="14338284" type="application/octet-stream" sparkle:edSignature="swMoXIGEdrWWknxvRPohc8RCE0q4DyMTSqUHTZqCRfQq6bOkhiK7rWgRk0S6ot93tFuZAfzgV3HbN7zerTj5Cg=="></enclosure>
+      <description><![CDATA[<ul><li>Say hello, the Mac setup&apos;s last page, lists where things are in the app: threads and Pin Thread, + → Folder…, dictation and voice mode (CarPlay too), Artifacts and Open in New Window, the instance&apos;s Settings (Access, Model → Usage), Appearance and What&apos;s new.</li><li>Access: the folder row says it appears as shared/&lt;folder name&gt; and that + → Folder… shares more; the mail row says Settings can grant the whole mailbox later.</li><li>README: an After setup paragraph (What&apos;s new, pins, Usage, Delete Old Meetings) (#147).</li><li>Apps only (no server change).</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.116.1">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.116.1.dmg" length="14344283" type="application/octet-stream" sparkle:edSignature="MeTlPIDKmmRgUXjKhXhRhjG9CInsPUQ3OgHq/zOd665Hk4/a0MjOpkwIx2316Th+AedQC7fq9vH+yRc3/D1LAg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FlFSMR/vnQplh0JE8i4momecpRSK2AUIZzQiYYHNGLID+OjhgsYHzXm9irKuFJiM/vO1m79PkH+jR1f/bUXeDw==
-length: 1972
+edSignature: 48UTxxdE8VUCXbZzo39F2QrDJF5wLdCoHsyAeMZXd6WXOLMcaAKr8wkgsyDXGbvk1HBrLDsdUG5gDwmP0yIuAg==
+length: 1752
 -->
