@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.116.1</title>
-      <pubDate>Fri, 04 Dec 2026 08:59:53 +0000</pubDate>
-      <sparkle:version>1843</sparkle:version>
-      <sparkle:shortVersionString>0.116.1</sparkle:shortVersionString>
+      <title>SHAFT 0.118.0</title>
+      <pubDate>Fri, 04 Dec 2026 09:15:13 +0000</pubDate>
+      <sparkle:version>1856</sparkle:version>
+      <sparkle:shortVersionString>0.118.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Say hello, the Mac setup&apos;s last page, lists where things are in the app: threads and Pin Thread, + → Folder…, dictation and voice mode (CarPlay too), Artifacts and Open in New Window, the instance&apos;s Settings (Access, Model → Usage), Appearance and What&apos;s new.</li><li>Access: the folder row says it appears as shared/&lt;folder name&gt; and that + → Folder… shares more; the mail row says Settings can grant the whole mailbox later.</li><li>README: an After setup paragraph (What&apos;s new, pins, Usage, Delete Old Meetings) (#147).</li><li>Apps only (no server change).</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.116.1">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.116.1.dmg" length="14344283" type="application/octet-stream" sparkle:edSignature="MeTlPIDKmmRgUXjKhXhRhjG9CInsPUQ3OgHq/zOd665Hk4/a0MjOpkwIx2316Th+AedQC7fq9vH+yRc3/D1LAg=="></enclosure>
+      <description><![CDATA[<p>An instance&apos;s Model pane now picks the backend first, then a model of it.</p><ul><li>Backend: Codex plan, Claude Code plan, OpenRouter, Claude API and the rest, plans first; the models of the chosen backend under it. Choosing a backend switches the instance to its first model. The web config page groups the models the same way. API: GET /app/v1/settings adds model.backend, model.backends and each choice&apos;s backend.</li><li>Usage shows every plan you could switch to, not only the one in use: the Claude Code plan&apos;s windows on an instance running Codex, and the other way round (marked &quot;not in use&quot;). API: GET /app/v1/usage adds allowances.</li><li>Fix: the Claude Code channel failed every cycle with Claude Code 2.1.332 when the model called one of SHAFT&apos;s tools by its bare name; that call is now answered as an unknown tool and the cycle goes on.</li><li>A Claude Code plan backend runs on your own subscription and counts against its limits; an instance waking every few minutes can spend the weekly allowance, so watch Usage after a switch.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.118.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.118.0.dmg" length="14384086" type="application/octet-stream" sparkle:edSignature="/i5cHVAVp0numMozJpEDjQ4izvfOK4/yCKaUE2N/J+83OnN74l3WTvfrUzVFgy5vzZW0IGgIKRB7W+8X1GuaCA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 48UTxxdE8VUCXbZzo39F2QrDJF5wLdCoHsyAeMZXd6WXOLMcaAKr8wkgsyDXGbvk1HBrLDsdUG5gDwmP0yIuAg==
-length: 1752
+edSignature: wxR8spvQLFtK9QUm1fpGutEp7yVZzX+aZaEjBqyGxsKw0Mro8oZ7BfhMgjggStwWXik9iIw+txSFVVWZwqlJDA==
+length: 2229
 -->
