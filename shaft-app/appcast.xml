@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.125.1</title>
-      <pubDate>Fri, 04 Dec 2026 14:23:53 +0000</pubDate>
-      <sparkle:version>1903</sparkle:version>
-      <sparkle:shortVersionString>0.125.1</sparkle:shortVersionString>
+      <title>SHAFT 0.126.0</title>
+      <pubDate>Fri, 04 Dec 2026 15:50:46 +0000</pubDate>
+      <sparkle:version>1906</sparkle:version>
+      <sparkle:shortVersionString>0.126.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Mac: showing Meetings in a narrow main window (about 780 pt wide) with the sidebar open no longer closes the app. The sidebar kept hiding and coming back until macOS stopped the app; now the window keeps its layout.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.125.1">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.125.1.dmg" length="14927180" type="application/octet-stream" sparkle:edSignature="GVXmnq4Xi5WbGa1IQSDVWARVIMg+v/kSukT2hRUcFAjlAlGQJamS9ABtGjK+4UDTuAHUebQSQ3mLcwr/BZaaDg=="></enclosure>
+      <description><![CDATA[<p>The Mac&apos;s floating suggestion to record a calendar meeting now offers Join &amp; Record when the meeting has a join link:</p><ul><li>Join &amp; Record opens the meeting&apos;s Google Meet, Zoom, Teams or Webex link (in its app, or the browser) and starts the online recording, as Record does. Record and Not Now stay beside it.</li><li>The button shows only when the invitation carries a link to the meeting itself; a meeting with none looks as before. If the link cannot be opened, nothing is recorded and the window says so.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.126.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.126.0.dmg" length="14935700" type="application/octet-stream" sparkle:edSignature="mWOBTTUC11s7mZ2m/h38shUe39sNED2pZJgfO41F6ecr5C0YZFtBYJgqza4i5ZIbjijcMkRXBgk3z1xpLWACAA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: STOvxtKWUUxHd/mAkQPBUJ1BXQ8dr+kbfVM3D2kwNVGu1keFKLtL9Mwo29TodmzaL4e6eEgkyYxTxOol1dy9Bw==
-length: 1371
+edSignature: t3xDrea5TmyzqgDKK7fp4yKsJTFXCx9R/BCDfnMt+1r5Bcl7+F/CO2ZFfb+Kup1JPb9KhDiV3wJh/U94YrM0Bw==
+length: 1682
 -->
