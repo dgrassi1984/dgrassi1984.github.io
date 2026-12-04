@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.121.0</title>
-      <pubDate>Fri, 04 Dec 2026 09:51:31 +0000</pubDate>
-      <sparkle:version>1883</sparkle:version>
-      <sparkle:shortVersionString>0.121.0</sparkle:shortVersionString>
+      <title>SHAFT 0.122.0</title>
+      <pubDate>Fri, 04 Dec 2026 09:57:16 +0000</pubDate>
+      <sparkle:version>1887</sparkle:version>
+      <sparkle:shortVersionString>0.122.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>An instance can open a thread in your sidebar for each relevant calendar event and prepare it, so you can write there</p><p>with the context already in place.</p><ul><li>Relevant means a timed event on a calendar granted to the instance, not declined, with at least one other person invited (no focus time, out of office, working location or birthdays). The same event on two calendars is one thread.</li><li>The thread opens a day ahead. The instance gets a note in it asking for a brief (who is coming, related mail, notes, past meetings) and answers there.</li><li>In the sidebar, upcoming event threads come right after the pinned ones, by start time, with a calendar mark and the start time (&quot;14:00&quot; today, otherwise &quot;Fri 09:30&quot;). A cancelled or declined event is struck through, and the instance is told; a moved one updates its time and the instance is told too.</li><li>12 hours after the event, a thread you never wrote in (and did not pin) closes by itself. One you wrote in stays. One you closed is never reopened.</li><li>When a recording named from the event is ready, the instance is asked in the same thread for outcomes and actions.</li><li>Off for each instance until you switch it on: Access → Event threads (apps, web), or `shaft event-threads &lt;name&gt; on`. It needs a calendar grant.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.121.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.121.0.dmg" length="14751686" type="application/octet-stream" sparkle:edSignature="3nBfyNt8N2NfhBNqNLhPO8Jk6QWqoYiCu7z3HliOYx7Q9+edN1k6efkH/kgmEyQsHDF/oE5Ozx/tZ1M1Jv4/AA=="></enclosure>
+      <description><![CDATA[<p>The Mac app can offer to record a meeting, in a small floating window at the top right of the screen with Record and</p><p>Not Now. It never takes the keyboard from the app in front.</p><ul><li>Before calendar meetings: from a minute before a meeting with other people on your Google calendars starts, until ten minutes after. The server reads the primary calendar of every signed-in account and keeps the same meetings as event threads do (timed, not declined, someone else invited).</li><li>When a call starts: once Zoom, Teams, Webex, FaceTime, Slack, Discord, WhatsApp, Signal, Telegram or Skype has held the microphone for 5 seconds, or a browser (Meet and other web calls) for 30. SHAFT only notes which app holds the microphone, never what it hears.</li><li>Record starts an online recording, as Record Online Meeting. Each meeting and each call is suggested once, nothing while a recording runs, and answering one answers the calendar meeting under way.</li><li>Off until you switch it on: Settings → Meetings, on the Mac.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.122.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.122.0.dmg" length="14859543" type="application/octet-stream" sparkle:edSignature="08ba+mrElF61CSL2OQVVdikP+cRpeu1FgxYEVkljB+T0Vgq3QuvgaOfs3QHgWB0ooi+/rKeTVg+ZRubrS+AwAw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: U0oljnij5+3+aMyYctXx5bGq39bnbLmOfQiiGRqZq/laYIODrXtMj25WrsDd/ZdX4SHo0qWQ9VoOk9pgMBnnAQ==
-length: 2480
+edSignature: MWfiZfQd9AEVS9AZmHjK4OKAG2FeSVHi7OQtxd1JQMQJZ5PodO1LZvafXNNoZ44aV3TvkdYb2Ykwqf9KHz4KAA==
+length: 2183
 -->
