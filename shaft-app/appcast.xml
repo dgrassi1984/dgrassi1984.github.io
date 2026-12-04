@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.124.0</title>
-      <pubDate>Fri, 04 Dec 2026 12:15:46 +0000</pubDate>
-      <sparkle:version>1895</sparkle:version>
-      <sparkle:shortVersionString>0.124.0</sparkle:shortVersionString>
+      <title>SHAFT 0.125.0</title>
+      <pubDate>Fri, 04 Dec 2026 12:30:20 +0000</pubDate>
+      <sparkle:version>1898</sparkle:version>
+      <sparkle:shortVersionString>0.125.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>An instance&apos;s Access settings (Mac, iPad, iPhone) no longer run every account&apos;s rows together:</p><ul><li>Each Google account is a card of its own: its initial, its name and address, and a line saying what it grants (for example &quot;Whole mailbox + drafts · Drive: its own files · Google Chat&quot;). Tap it to open Mail, Drafts, Calendar, Drive, Google Chat and Meetings for that account alone. With more than one account the cards start folded, and each stays as you left it.</li><li>Below them: Personal (event threads, reminders, your location, meetings without an account, notes from Claude), Shared folders and Shortcuts, each with a line saying what it allows.</li><li>An account no longer signed in that still holds grants keeps its card (&quot;Not signed in&quot;), so you can revoke them.</li></ul><p>The web Access page follows the same order: a panel per account with its grants and sign-in, then Personal.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.124.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.124.0.dmg" length="14911538" type="application/octet-stream" sparkle:edSignature="8bLsi5/yO15DWdqaIIceOr6jC6vI2cLXeHdK6a1FY1Xw/a0tevOG8gOZOps+xhQYfF1+Tm+1uo7NiOcuOL/+CA=="></enclosure>
+      <description><![CDATA[<p>The blue number on the sidebar&apos;s Meetings row now leads somewhere:</p><ul><li>The Meetings list opens with &quot;In Progress&quot; (recording or transcribing) and &quot;To File&quot; (ready, with no account yet), then the days as before. A section with nothing in it is not shown.</li><li>A meeting in To File reads &quot;Needs an account&quot; in blue.</li><li>Right-click (or press and hold) a meeting → File Under: the suggested account first, then every account, with a check on the current one. Once filed, the meeting moves to its day and the sidebar number drops.</li><li>Mac: filtering for &quot;Needs an account&quot; finds those meetings.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.125.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.125.0.dmg" length="14926882" type="application/octet-stream" sparkle:edSignature="8pSIWKIWuD/XQyj0Uh4l9HRaDZZWr7+RVeOEBsjfMarYuL1NsOjTc9bUjTrhrKLTdG2wcg9OXEhuofG2A8GSDA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: p6Xvj7HdbPZsRGhg7lsKEzK1go4YPFvL99rZ5UrmxTrQ9m+iwfxJPsUEnoShF9ocCMAXnAIo9OfQP7PNOOPxCg==
-length: 2077
+edSignature: lcV/+gM2hX+dYiDyzzZcwroU/A81jio/HQ/V88HW6L/TECYs3txtN5uFARSp0UFwGLFDROfsqyxvkxohpJFNBw==
+length: 1806
 -->
