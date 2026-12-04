@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.120.0</title>
-      <pubDate>Fri, 04 Dec 2026 09:41:42 +0000</pubDate>
-      <sparkle:version>1872</sparkle:version>
-      <sparkle:shortVersionString>0.120.0</sparkle:shortVersionString>
+      <title>SHAFT 0.121.0</title>
+      <pubDate>Fri, 04 Dec 2026 09:51:31 +0000</pubDate>
+      <sparkle:version>1883</sparkle:version>
+      <sparkle:shortVersionString>0.121.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Each instance&apos;s model usage now has its own Usage pane in its settings (apps), and the same layout on the web&apos;s</p><p>Access page, in light and dark.</p><ul><li>Plans: a card per plan the server reports (Codex, Claude Code, OpenRouter credit), marked In use or Not in use. Each window (5 hours, week) shows the share used, a bar with a tick for how much of the window has gone by, when it resets, and whether use is on pace or ahead of it.</li><li>Today, 7 days or 30 days: tiles for calls (with average time and failures), tokens, cache hit and cost.</li><li>A chart over the period: tokens or calls stacked by model, the cache hit as a line, or failures. Hover on the Mac and the web, tap on iPhone and iPad, to read one hour or day.</li><li>By model: each model&apos;s share of the tokens, its calls, cache hit, average time and cost. A model keeps its colour whatever the period or chart; past four models the rest are grouped as Other.</li><li>If a refresh fails, the pane says so above the figures it still shows and how old they are.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.120.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.120.0.dmg" length="14722278" type="application/octet-stream" sparkle:edSignature="ZDj6aoPdseNRx3tyEOKeO8jskb5gJCIuLOYrp4lmXT/MGsYzZcGqzY3WyX4ly54qxYaJgT9mm1Rb3vy4iU1WBA=="></enclosure>
+      <description><![CDATA[<p>An instance can open a thread in your sidebar for each relevant calendar event and prepare it, so you can write there</p><p>with the context already in place.</p><ul><li>Relevant means a timed event on a calendar granted to the instance, not declined, with at least one other person invited (no focus time, out of office, working location or birthdays). The same event on two calendars is one thread.</li><li>The thread opens a day ahead. The instance gets a note in it asking for a brief (who is coming, related mail, notes, past meetings) and answers there.</li><li>In the sidebar, upcoming event threads come right after the pinned ones, by start time, with a calendar mark and the start time (&quot;14:00&quot; today, otherwise &quot;Fri 09:30&quot;). A cancelled or declined event is struck through, and the instance is told; a moved one updates its time and the instance is told too.</li><li>12 hours after the event, a thread you never wrote in (and did not pin) closes by itself. One you wrote in stays. One you closed is never reopened.</li><li>When a recording named from the event is ready, the instance is asked in the same thread for outcomes and actions.</li><li>Off for each instance until you switch it on: Access → Event threads (apps, web), or `shaft event-threads &lt;name&gt; on`. It needs a calendar grant.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.121.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.121.0.dmg" length="14751686" type="application/octet-stream" sparkle:edSignature="3nBfyNt8N2NfhBNqNLhPO8Jk6QWqoYiCu7z3HliOYx7Q9+edN1k6efkH/kgmEyQsHDF/oE5Ozx/tZ1M1Jv4/AA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: x8/w0CudK0m90BFdpD+01qoKJTKPshiLqJTB0yfnq5Unm3a+EZk0etqD4l5yc/lU2UN3/yC51X4+2GZnsY+fAA==
-length: 2201
+edSignature: U0oljnij5+3+aMyYctXx5bGq39bnbLmOfQiiGRqZq/laYIODrXtMj25WrsDd/ZdX4SHo0qWQ9VoOk9pgMBnnAQ==
+length: 2480
 -->
