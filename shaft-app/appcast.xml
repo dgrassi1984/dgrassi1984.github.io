@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.129.0</title>
-      <pubDate>Fri, 04 Dec 2026 17:09:29 +0000</pubDate>
-      <sparkle:version>1921</sparkle:version>
-      <sparkle:shortVersionString>0.129.0</sparkle:shortVersionString>
+      <title>SHAFT 0.129.1</title>
+      <pubDate>Sun, 06 Dec 2026 10:46:35 +0000</pubDate>
+      <sparkle:version>1923</sparkle:version>
+      <sparkle:shortVersionString>0.129.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Switching on an instance&apos;s &quot;Your location&quot; (instance Settings › Access) now shares this device&apos;s location and asks for location access when it hasn&apos;t been granted yet. SHAFT then appears in the iPhone&apos;s Location Services settings.</li><li>The Mac shares its location too: Settings › Location, the same switch as on iPhone. It reports when the Mac moves a good distance.</li><li>If access was denied, Settings › Location and the Access row explain it and open the system settings. &quot;Allow location access&quot; asks again when it hasn&apos;t been asked.</li><li>Instances read a Mac report as where the Mac is, not where you are. Your iPhone&apos;s report comes first.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.129.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.129.0.dmg" length="15238381" type="application/octet-stream" sparkle:edSignature="QOODWC4dGcjsajHI7AqN8M1C5bTYZTRP5AZU9ZK7KoYVqhS7uyL8qKualIVLZidKpAhCuVlfXdDlABrk948OCg=="></enclosure>
+      <description><![CDATA[<ul><li>Dictating a message gives the phone no touches, so it locked itself after the auto-lock time and the dictation stopped. The screen now stays on while dictation is running and goes back to its usual auto-lock when it ends.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.129.1">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.129.1.dmg" length="15243240" type="application/octet-stream" sparkle:edSignature="mNDs3q7YRMe4F8RvbnWvxIsbDpYB39FwjjhnsB5RSNAqEjHLkv+PX7rwApshYt+CrptqBjpYSvWNeiTjm9iqDg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 3hiqPvYh9wjtrM7R7ftxbwGB4dcBkHX1sdgGIRrMF3nSs7rrvnl/cnLhariO0QCaIaEAbqvBagns5lBkUKOUCA==
-length: 1863
+edSignature: BNVB5A7Yq4uFnRrx8jZIfbQBAa/FOCLiAuzWULmNjvubKu1n3r+6/870yglP+iDRPYGXySyfAlczUqXxgd2gDA==
+length: 1377
 -->
