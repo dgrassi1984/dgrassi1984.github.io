@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.129.1</title>
-      <pubDate>Sun, 06 Dec 2026 10:46:35 +0000</pubDate>
-      <sparkle:version>1923</sparkle:version>
-      <sparkle:shortVersionString>0.129.1</sparkle:shortVersionString>
+      <title>SHAFT 0.130.0</title>
+      <pubDate>Sun, 06 Dec 2026 11:22:56 +0000</pubDate>
+      <sparkle:version>1926</sparkle:version>
+      <sparkle:shortVersionString>0.130.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Dictating a message gives the phone no touches, so it locked itself after the auto-lock time and the dictation stopped. The screen now stays on while dictation is running and goes back to its usual auto-lock when it ends.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.129.1">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.129.1.dmg" length="15243240" type="application/octet-stream" sparkle:edSignature="mNDs3q7YRMe4F8RvbnWvxIsbDpYB39FwjjhnsB5RSNAqEjHLkv+PX7rwApshYt+CrptqBjpYSvWNeiTjm9iqDg=="></enclosure>
+      <description><![CDATA[<ul><li>When a reminder that belongs to an instance falls due, SHAFT opens a thread for it in the sidebar (⏰ and its title). The instance is told there, does whatever part it can with its tools, and then writes to you in that thread. Its message is the notification you get.</li><li>If the instance hasn&apos;t written within 10 minutes (paused, busy, model down), SHAFT sends you the usual reminder notification instead, so a reminder is never lost. Reminders without an instance notify you directly, as before.</li><li>A snoozed reminder that falls due again is told in the same thread. An untouched thread closes 12 hours after its reminder is done or cancelled.</li><li>Reminders shows Open Thread for a reminder with a thread, in the apps and on the web.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.130.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.130.0.dmg" length="15252124" type="application/octet-stream" sparkle:edSignature="LIfPzOnXm+S2vIGNMDzQhNEC7ugbVHLcuzZhmydg6UCJXXH/pRuh0IBXuVu5wsKtJAKro0o9ohH3CR1nkhxmDQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: BNVB5A7Yq4uFnRrx8jZIfbQBAa/FOCLiAuzWULmNjvubKu1n3r+6/870yglP+iDRPYGXySyfAlczUqXxgd2gDA==
-length: 1377
+edSignature: Yno2LCW47LJMLatd9aQjB8XiUsnZvnOEzZIGZq5mRsg2plzr9HeVg38r1nfQ3+B8PNSRaoStyDFTy4E58v+3DQ==
+length: 1909
 -->
