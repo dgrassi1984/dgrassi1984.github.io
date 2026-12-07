@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.131.0</title>
-      <pubDate>Mon, 07 Dec 2026 11:05:01 +0000</pubDate>
-      <sparkle:version>1938</sparkle:version>
-      <sparkle:shortVersionString>0.131.0</sparkle:shortVersionString>
+      <title>SHAFT 0.132.0</title>
+      <pubDate>Mon, 07 Dec 2026 11:21:11 +0000</pubDate>
+      <sparkle:version>1942</sparkle:version>
+      <sparkle:shortVersionString>0.132.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Access → Tailnet hosts: see, grant and revoke the tailnet hosts an instance may call, with the names of the keys that may go there (apps and web). `shaft tailnet` does the same from a terminal.</li><li>Settings → Supervisor: the supervisor&apos;s settings, read and changed from the apps as on the web Settings page.</li><li>Mac comment sheet: compact and sized to its content; the title lines up with the fields; the text box grows as you write and Return starts a new line; &quot;Send to&quot; and its choices sit on one row; ⌘↩ sends, Esc cancels.</li><li>iOS comment sheet: a larger text box with a focus ring; ⌘↩ sends from a hardware keyboard.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.131.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.131.0.dmg" length="15445162" type="application/octet-stream" sparkle:edSignature="Ki47Mvfxln1XzTDdbf+TWXwG/GeGMVrjSKIdYXVCN7tQRdg3HbJTf6Ui5bEJZy0COBtaJaoCk4ILMEASy66vAg=="></enclosure>
+      <description><![CDATA[<ul><li>Documents pop out: on the Mac, &quot;Open in New Window&quot; in the inspector opens a document in a window of its own (full screen, Copy Markdown, Download); on iPhone and iPad, &quot;Pop Out&quot; opens it in a sheet with Full Screen and Download; on the web, the drawer&apos;s &quot;Pop out&quot; opens it in a window of its own with Download.</li><li>Pop outs follow the instance&apos;s writes every 3 s, and say so when the document is deleted.</li><li>Artifact pop outs (Mac window, iOS sheet, web stage) gained Download: the page as shown, one self-contained HTML file.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.132.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.132.0.dmg" length="15501245" type="application/octet-stream" sparkle:edSignature="Y7k46EIisF26Gkl5J3OkqYyK+K+FLvXAsU4HoyGNszPzcKxIwLuBruB639KbjpBN27rnCeWtYXB9hVwEsrfBCw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: EJMQho/YiB/RGoEv4bkP6VKJDggwPUndMTO+Zikd8o1TnfDvf89TTEcoSoDAmQYyxgGTcPFOXBdkZK6uOqdxDw==
-length: 1817
+edSignature: lRppmSWysG50tXvq/iRBOEe4iMm/wdk94qdwJvs+0Njpqh4++KsOsYCmYtgJjGyCZQZYjrJey/reUtvMrpu9Dg==
+length: 1732
 -->
