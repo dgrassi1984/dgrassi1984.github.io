@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.132.1</title>
-      <pubDate>Tue, 08 Dec 2026 11:54:09 +0000</pubDate>
-      <sparkle:version>1945</sparkle:version>
-      <sparkle:shortVersionString>0.132.1</sparkle:shortVersionString>
+      <title>SHAFT 0.134.0</title>
+      <pubDate>Wed, 09 Dec 2026 13:49:34 +0000</pubDate>
+      <sparkle:version>1954</sparkle:version>
+      <sparkle:shortVersionString>0.134.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>iPhone, iPad and Mac: with an artifact open in the side panel, opening another (a pinned one in the sidebar, a chip, a comment link) showed a spinner forever. It now opens at once. The web was not affected.</li><li>An artifact no longer shows the warning of the one open before it.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.132.1">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.132.1.dmg" length="15501188" type="application/octet-stream" sparkle:edSignature="CtlDBpifBM0NAr+F3zbI0Xm86/cJ96VRGkMFxw/i1dL2whGVRbsr183C4yYOKXMYFKCHr7JEWER3enO6VCjyDQ=="></enclosure>
+      <description><![CDATA[<ul><li>Meetings → Delete Old Meetings (the trash menu) now offers Older Than a Week, above Older Than a Month, with its count, on Mac, iPhone and iPad.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.134.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.134.0.dmg" length="15506391" type="application/octet-stream" sparkle:edSignature="ZtZ9rSNjRlnmGWdiM/E6NUgqMlKyjripwd1VwKNHa+qH8Ns2uBgVmWEayV9wSYhkoSvrgSh9NSr01ONLeGvUDQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: D7VOaZTGfdZ8D12BTSyxN+l2B6B8BoYqDg4uwywgCEXS/szl0WqrnAMtQe+JSe8wJN1jXaysXC8T9BHXM+2hCQ==
-length: 1437
+edSignature: lZUFkctIVN/tiigACQo1OLZvU8aO5SHq/TVTNu5YTllXs+WSkuU/gB3i2/cBDBPFZkLG5VIVAnTOgyAw8Y5nDw==
+length: 1302
 -->
