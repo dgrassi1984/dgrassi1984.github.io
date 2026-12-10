@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.142.0</title>
-      <pubDate>Thu, 10 Dec 2026 15:21:06 +0000</pubDate>
-      <sparkle:version>2027</sparkle:version>
-      <sparkle:shortVersionString>0.142.0</sparkle:shortVersionString>
+      <title>SHAFT 0.143.0</title>
+      <pubDate>Thu, 10 Dec 2026 16:27:08 +0000</pubDate>
+      <sparkle:version>2037</sparkle:version>
+      <sparkle:shortVersionString>0.143.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Reminders without a date: turn Date off in New Reminder (on the web, leave the time empty). They have their own No Date list and never notify you. Remind Me gives one a date later. Your instances can set them too.</li></ul><p>Needs the server updated to this version.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.142.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.142.0.dmg" length="16522029" type="application/octet-stream" sparkle:edSignature="RYDJKN/K0kflTlDa6pxPEXtw4TiCpJ2fUXfeCWLfyvcpB7mFVjFl3dFetckq+8v5ijgorq5Fp9PT2mH3AsMbBA=="></enclosure>
+      <description><![CDATA[<ul><li>Voices from your server&apos;s Mac: 27 Italian ones from Pocket TTS, and six from ZONOS3-Mini in Italian and English. They sound the same on every device. Choose one per instance in Settings → Voice, with a preview. Voice mode, CarPlay and read aloud use it, and a voice of the device speaks when the server cannot.</li><li>The server reads numbers, dates and prices out in words.</li></ul><p>Needs the server updated to this version, then `shaft speech on` in its folder (`--zonos` adds the ZONOS voices).</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.143.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.143.0.dmg" length="16620962" type="application/octet-stream" sparkle:edSignature="nlsIHpjaRuyeKtIj5pTBTrosdYH8NV11hVqpa1ux3aYjMa6DSbOD09zSjdaeYebh+maqc/WRfzPGjzx8auIiAA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: WEnDDrULnnk7EWjMO+HYBY3mKgcxYm9yocpZq0nGiIsqlsgwTYlhJBZR4UnYJ4cnA2iRZthuoPqUerOqFELLBg==
-length: 1417
+edSignature: UNURx5XfawEMJtCl5DiLMh6nCRPF1lFkrvabdzu3swtHYVT5kIVN7XOY79/nebzoEpTBViKG9uRLSP0qLCVWAw==
+length: 1658
 -->
