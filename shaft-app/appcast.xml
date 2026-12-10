@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.143.0</title>
-      <pubDate>Thu, 10 Dec 2026 16:27:08 +0000</pubDate>
-      <sparkle:version>2037</sparkle:version>
-      <sparkle:shortVersionString>0.143.0</sparkle:shortVersionString>
+      <title>SHAFT 0.144.1</title>
+      <pubDate>Thu, 10 Dec 2026 17:31:23 +0000</pubDate>
+      <sparkle:version>2043</sparkle:version>
+      <sparkle:shortVersionString>0.144.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Voices from your server&apos;s Mac: 27 Italian ones from Pocket TTS, and six from ZONOS3-Mini in Italian and English. They sound the same on every device. Choose one per instance in Settings → Voice, with a preview. Voice mode, CarPlay and read aloud use it, and a voice of the device speaks when the server cannot.</li><li>The server reads numbers, dates and prices out in words.</li></ul><p>Needs the server updated to this version, then `shaft speech on` in its folder (`--zonos` adds the ZONOS voices).</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.143.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.143.0.dmg" length="16620962" type="application/octet-stream" sparkle:edSignature="nlsIHpjaRuyeKtIj5pTBTrosdYH8NV11hVqpa1ux3aYjMa6DSbOD09zSjdaeYebh+maqc/WRfzPGjzx8auIiAA=="></enclosure>
+      <description><![CDATA[<ul><li>Cycles: on a cycle&apos;s page and in Its plans (goals, improvement plan) you can now select text. On the Mac a selection has Reply beside it, as in the chat. On every device, Select text opens the whole page&apos;s text, and Reply takes a passage into your message.</li><li>Cycles: write feedback at the bottom of those pages. The instance reads it in its next cycle, and until then you can cancel it from the chat. The web&apos;s Cycles pages have the same box once the server runs this version.</li><li>Mac: a cycle&apos;s page and Its plans have a Back button to the list.</li></ul><p>The tag v0.144.0 was pushed by mistake before these changes were merged: it holds the same code as v0.143.0.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.144.1">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.144.1.dmg" length="16720517" type="application/octet-stream" sparkle:edSignature="kC1bfM0HsKiSQNIVsdw8Q06OFVjOvGF00gOlakxLhBvxJ/2nAMPpBL0S8yrFLi8MotxurGy2gaOx1e+hh4PvCQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: UNURx5XfawEMJtCl5DiLMh6nCRPF1lFkrvabdzu3swtHYVT5kIVN7XOY79/nebzoEpTBViKG9uRLSP0qLCVWAw==
-length: 1658
+edSignature: rGSwER2hmb51EkU92mb3ByYE+6lMpibdVmTv0xiVdpL8kG50qAFk18f02bGulcrMWbAQwUXMhTT5/aFdkM8HAQ==
+length: 1847
 -->
