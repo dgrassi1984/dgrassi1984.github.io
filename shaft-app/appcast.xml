@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.140.0</title>
-      <pubDate>Thu, 10 Dec 2026 13:51:05 +0000</pubDate>
-      <sparkle:version>2013</sparkle:version>
-      <sparkle:shortVersionString>0.140.0</sparkle:shortVersionString>
+      <title>SHAFT 0.141.0</title>
+      <pubDate>Thu, 10 Dec 2026 14:37:53 +0000</pubDate>
+      <sparkle:version>2022</sparkle:version>
+      <sparkle:shortVersionString>0.141.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Cycles: give a thumbs up or down to any cycle, sleep or reflection, in the list or on its page, in the Mac, iPhone and iPad apps and on the web. It works as on a reply: up saves at once, down asks what was wrong, and Send delivers it to the instance, which reads it in its next cycle. The apps show the thumbs once the server runs this version.</li><li>A cycle with a thumbs down is left out of the examples the instance&apos;s own model is trained on.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.140.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.140.0.dmg" length="16045724" type="application/octet-stream" sparkle:edSignature="5YG+yjf/9azX/xvPBny4W4yEv/n6iADpPLkYVNpkL/tqAf3booJdtlM3mM9P1w+zvtJER62TDQ4Fd62/2k0TAQ=="></enclosure>
+      <description><![CDATA[<ul><li>Apple Watch without iPhone: the watch can talk with your instances while the iPhone is away. It leaves encrypted messages in your own iCloud, and SHAFT on your Mac picks them up and sends back the reply. Turn it on in the Mac&apos;s Settings → Services → Apple Watch without iPhone, then open SHAFT once on the iPhone with the watch nearby. Meeting recordings still travel through the iPhone.</li><li>Apple Watch: a reply is always the one to your own message, also when others follow it closely.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.141.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.141.0.dmg" length="16518427" type="application/octet-stream" sparkle:edSignature="dy3zTiHDyoQ/6A2aTc7wK8/xmrux9rtDJyBUZYt4o44/xpbVmGH/OglQkF+Njsd4WpD5WO4lSWQAst1EhwtCDQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: xJamqkOssUlLIEYIpauDbutq5/507JOS8RXaXroaU1YSDSmc3wZSGRIaSgORympJ3EcML5fkkdJTJ1H1dTA1DA==
-length: 1608
+edSignature: WHA685ySzOhunGm/hGWnN5D5ar/K/j6CcU7JM54dK77FBSAH6L41UhioS5dUh3OzFZwXP3LksLn10+Wa3YguBQ==
+length: 1656
 -->
