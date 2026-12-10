@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.145.0</title>
-      <pubDate>Thu, 10 Dec 2026 17:56:37 +0000</pubDate>
-      <sparkle:version>2052</sparkle:version>
-      <sparkle:shortVersionString>0.145.0</sparkle:shortVersionString>
+      <title>SHAFT 0.146.0</title>
+      <pubDate>Thu, 10 Dec 2026 21:05:37 +0000</pubDate>
+      <sparkle:version>2062</sparkle:version>
+      <sparkle:shortVersionString>0.146.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Approvals: when an instance wants to invite someone or change an event other people would hear about, approve or decline it in the app. Find it in the sidebar, in a line above that instance&apos;s chat, or on the notification itself.</li><li>The approval notice now comes to one place, the app or Telegram, where that instance already reaches you. It used to go to both.</li><li>A decision shows in the chat by name, for example &quot;Approved: Invite …&quot;, instead of &quot;calendar approval&quot;.</li><li>iPhone and iPad: opening a notification, or using one of its buttons, no longer closes the app.</li></ul><p>Needs the server updated to this version.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.145.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.145.0.dmg" length="16912570" type="application/octet-stream" sparkle:edSignature="K8r/MnjhDkk/6YIwlfgg2WhtVogFZPP0pkJwfGh2VMhxlU2qTZFmVTX6v4Q2eCqnK/3MqOj7lPHtS2pMGG0iAQ=="></enclosure>
+      <description><![CDATA[<ul><li>Restart Server: restart every SHAFT service from the Mac, iPhone or iPad, in Settings → Services. It waits for no one to be replying, and the scheduler restarts once its runs end.</li><li>What&apos;s new: when the server is too old to show its notes, the window now offers Restart Server and, on the server&apos;s own Mac, Update server. It also says when the server was updated but still runs the old version.</li><li>Update server: it no longer fails at its Update step on a Mac without developer tools. It shows which instance it is testing and about how long that takes, and a refusal names what failed.</li></ul><p>Needs the server updated to this version. On the server&apos;s own Mac, the new buttons also work with an older server.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.146.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.146.0.dmg" length="17052996" type="application/octet-stream" sparkle:edSignature="jVqaveYGz45iZeU7eX3d6B89kGJfojYjaDDR8GSdOZ8Sz4lFoOKRUPtKIxP61LXqT1Krey/jgqBM3jZ9RAKICw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: qZfPko3L+2NTyQGjTGa7zhmQxYGxo1UXUl0wk9SfM/vxH46QnSUVjsHbPcdtwQFK0alG6gPJDsnS77kiSnTkDA==
-length: 1812
+edSignature: vrd2L9HHDGycV9uFQBm3H0bV/LyX7m1q4P7ODFRWSoBwSumsWdGD7kELFfoU9I8rYQuJPvkF5Rnj8g9gWGEHAA==
+length: 1891
 -->
