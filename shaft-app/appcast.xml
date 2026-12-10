@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.137.0</title>
-      <pubDate>Thu, 10 Dec 2026 10:55:55 +0000</pubDate>
-      <sparkle:version>1991</sparkle:version>
-      <sparkle:shortVersionString>0.137.0</sparkle:shortVersionString>
+      <title>SHAFT 0.138.0</title>
+      <pubDate>Thu, 10 Dec 2026 11:11:19 +0000</pubDate>
+      <sparkle:version>1999</sparkle:version>
+      <sparkle:shortVersionString>0.138.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Signal and WhatsApp, read-only: choose which conversations an instance may read, or all of them, in its Settings › Access. It can search, read and download attachments, and never sends or marks anything as read. SHAFT reads the Signal and WhatsApp apps on the Mac that runs it: nothing new is linked to your phone.</li><li>The first use needs two permissions on that Mac, with a button for each in Access: Full Disk Access for WhatsApp, and Always Allow for Signal&apos;s key. The setup wizard offers them too.</li><li>New messages can reach an instance&apos;s inbox, or wake it: Settings › Watches › Signal and WhatsApp. Off until you turn it on.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.137.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.137.0.dmg" length="15889188" type="application/octet-stream" sparkle:edSignature="1DhhauvWfx0mL/aS+cTVfJ6moQ6Cnf2GMVqzTOnftQDG8eO16Ck/V9cIAnxr0rhwJ911D5IpRGfKQQmAPc9ADg=="></enclosure>
+      <description><![CDATA[<ul><li>Reminders: links open. A web address in a reminder can be tapped, and a button under the text (&quot;Open example.com&quot;) opens it even when the text is cut off. With several links the button is a menu. On Mac, iPhone, iPad and the web page.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.138.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.138.0.dmg" length="15922617" type="application/octet-stream" sparkle:edSignature="NzKn/BX8CBPxLbvM07K2H8rHFfQltQ/Uv+fsGwAWv5bRy/we9vNVrHzMuk5nkRfQQ/YWYS9IrzI2l7yKiIdBCg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: gl+1eFcHZCjeW6qmgvbjaafL2i7SUoExznqVFUof500fLGMARDTEwkTPMNIaSl8/ozwEEcBHJ2cUkSjOTkfOAQ==
-length: 1809
+edSignature: R/RPoJu2Ol4pUHn9rCLesybx2l2dJJfSOw7VocLIeBtuvgwuCq3uYIej46VBAyqsttjmT4oxtiuR6QKfJm+GDg==
+length: 1400
 -->
