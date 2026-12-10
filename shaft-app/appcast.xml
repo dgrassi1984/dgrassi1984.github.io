@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.134.0</title>
-      <pubDate>Wed, 09 Dec 2026 13:49:34 +0000</pubDate>
-      <sparkle:version>1954</sparkle:version>
-      <sparkle:shortVersionString>0.134.0</sparkle:shortVersionString>
+      <title>SHAFT 0.135.0</title>
+      <pubDate>Thu, 10 Dec 2026 09:42:34 +0000</pubDate>
+      <sparkle:version>1957</sparkle:version>
+      <sparkle:shortVersionString>0.135.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Meetings → Delete Old Meetings (the trash menu) now offers Older Than a Week, above Older Than a Month, with its count, on Mac, iPhone and iPad.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.134.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.134.0.dmg" length="15506391" type="application/octet-stream" sparkle:edSignature="ZtZ9rSNjRlnmGWdiM/E6NUgqMlKyjripwd1VwKNHa+qH8Ns2uBgVmWEayV9wSYhkoSvrgSh9NSr01ONLeGvUDQ=="></enclosure>
+      <description><![CDATA[<ul><li>Apple Watch: Record Meeting records an in-person meeting on the watch, even with the iPhone away. When you stop, the recording goes to the iPhone, which sends it to be transcribed; the watch keeps its copy until the iPhone has it. The first time you open SHAFT on the watch it asks for the microphone.</li><li>iPhone and iPad: a meeting recording keeps uploading when you leave SHAFT or lock the screen.</li><li>A recording sent twice no longer becomes two meetings.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.135.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.135.0.dmg" length="15661730" type="application/octet-stream" sparkle:edSignature="7/X2QiJ11ux4+LunghvQxnHwp74YUfdNxNOXXZRqCRo7TYm2gS3IUQqoYGWkzpifhKTXfbpNbO0m4Z9XOyGXDA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: lZUFkctIVN/tiigACQo1OLZvU8aO5SHq/TVTNu5YTllXs+WSkuU/gB3i2/cBDBPFZkLG5VIVAnTOgyAw8Y5nDw==
-length: 1302
+edSignature: RlCJFfFtHJSfZi87fkKj9Ij45KGRpHAOTdYC6jzl07yd5mQlEfNHeDlQNzJwr2TRIUx2sys++GM9FBYC3sevCQ==
+length: 1622
 -->
