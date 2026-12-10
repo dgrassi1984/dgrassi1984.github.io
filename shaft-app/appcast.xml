@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.147.0</title>
-      <pubDate>Thu, 10 Dec 2026 21:35:27 +0000</pubDate>
-      <sparkle:version>2086</sparkle:version>
-      <sparkle:shortVersionString>0.147.0</sparkle:shortVersionString>
+      <title>SHAFT 0.148.0</title>
+      <pubDate>Thu, 10 Dec 2026 22:16:07 +0000</pubDate>
+      <sparkle:version>2098</sparkle:version>
+      <sparkle:shortVersionString>0.148.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Slides: ask an instance for a presentation and it appears in Artifacts, on the web, Mac, iPhone and iPad. Page through it, see all slides, present it full screen, with a window for your notes on the Mac and the web.</li><li>Comment on one thing on a slide: a text, a table, a chart, a picture. The instance gets the slide, the object and its words, and answers in that comment. Messages also carry the slide you are looking at, so &quot;this slide&quot; works; the chip above the message removes it.</li><li>Edit by hand: texts, positions, colours, chart data, the order of the slides, with undo. If you and the instance change the same slide, you choose which version to keep. History restores one slide or the whole deck.</li><li>Export to PowerPoint, with texts, tables and charts still editable, or to PDF, PNG and HTML. Moving and resizing objects is off on the iPhone.</li><li>Export to Google Slides creates an editable copy in your Drive. It needs one new permission: add the drive.file scope in your Google project, then log in again in Settings. Everything else works without it.</li><li>On the web, an artifact beside the chat no longer reloads when one of its comments changes.</li></ul><p>Needs the server updated to this version.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.147.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.147.0.dmg" length="17779728" type="application/octet-stream" sparkle:edSignature="Yg55MG36QAT6rrQ/AQnKyJdiW7uQ0DkYmQqJvjS7WbsUq+zyD6lgc3ujCuqSWWFf4R5V9JT2pGE9+rbZ8/q5CQ=="></enclosure>
+      <description><![CDATA[<ul><li>Pinned cards: an instance can keep a short card at the top of a chat, such as the table of books it found, so the result stays in sight while you talk about it. Up to four per chat, on the web, Mac, iPhone and iPad.</li><li>The instance reads the cards in every reply, so &quot;replace the second one&quot; works, and it updates the card in place. A dot marks a card that changed.</li><li>Reply to a whole card, or select part of it and quote that. Close it with the cross, with Undo; closed cards are in the chat&apos;s menu. The instance does not bring back a card you closed unless you ask.</li><li>Clear conversation closes the chat&apos;s cards. Telegram, the watch and CarPlay do not show cards.</li></ul><p>Needs the server updated to this version.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.148.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.148.0.dmg" length="18016738" type="application/octet-stream" sparkle:edSignature="TMDrtMNDPXWeBrTkiX35kii/Rbc02GV+zUM6qz9KeBf+Am/rtIuo7eWA607oDGlTpNe6sN3xH/i8xMI5fpxMAQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: zugK6soFGQtyUblrwQIrMKH6hcu/IQ9wMfE/HeQFAlCLnGJXhwIQjv4Ntx3rUKLABFg3vwXU+ap4QToCjVxFCg==
-length: 2393
+edSignature: a3JJwFK13/ypmRQ9jWmBt4KITdLN2L/+jcxh3rvNFtJrPdI8zMEv2tbF6bipftg9OrIv1Kj32/5qv3+p6ti8Dw==
+length: 1905
 -->
