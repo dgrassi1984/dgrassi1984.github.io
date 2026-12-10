@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.135.0</title>
-      <pubDate>Thu, 10 Dec 2026 09:42:34 +0000</pubDate>
-      <sparkle:version>1957</sparkle:version>
-      <sparkle:shortVersionString>0.135.0</sparkle:shortVersionString>
+      <title>SHAFT 0.137.0</title>
+      <pubDate>Thu, 10 Dec 2026 10:55:55 +0000</pubDate>
+      <sparkle:version>1991</sparkle:version>
+      <sparkle:shortVersionString>0.137.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Apple Watch: Record Meeting records an in-person meeting on the watch, even with the iPhone away. When you stop, the recording goes to the iPhone, which sends it to be transcribed; the watch keeps its copy until the iPhone has it. The first time you open SHAFT on the watch it asks for the microphone.</li><li>iPhone and iPad: a meeting recording keeps uploading when you leave SHAFT or lock the screen.</li><li>A recording sent twice no longer becomes two meetings.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.135.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.135.0.dmg" length="15661730" type="application/octet-stream" sparkle:edSignature="7/X2QiJ11ux4+LunghvQxnHwp74YUfdNxNOXXZRqCRo7TYm2gS3IUQqoYGWkzpifhKTXfbpNbO0m4Z9XOyGXDA=="></enclosure>
+      <description><![CDATA[<ul><li>Signal and WhatsApp, read-only: choose which conversations an instance may read, or all of them, in its Settings › Access. It can search, read and download attachments, and never sends or marks anything as read. SHAFT reads the Signal and WhatsApp apps on the Mac that runs it: nothing new is linked to your phone.</li><li>The first use needs two permissions on that Mac, with a button for each in Access: Full Disk Access for WhatsApp, and Always Allow for Signal&apos;s key. The setup wizard offers them too.</li><li>New messages can reach an instance&apos;s inbox, or wake it: Settings › Watches › Signal and WhatsApp. Off until you turn it on.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.137.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.137.0.dmg" length="15889188" type="application/octet-stream" sparkle:edSignature="1DhhauvWfx0mL/aS+cTVfJ6moQ6Cnf2GMVqzTOnftQDG8eO16Ck/V9cIAnxr0rhwJ911D5IpRGfKQQmAPc9ADg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: RlCJFfFtHJSfZi87fkKj9Ij45KGRpHAOTdYC6jzl07yd5mQlEfNHeDlQNzJwr2TRIUx2sys++GM9FBYC3sevCQ==
-length: 1622
+edSignature: gl+1eFcHZCjeW6qmgvbjaafL2i7SUoExznqVFUof500fLGMARDTEwkTPMNIaSl8/ozwEEcBHJ2cUkSjOTkfOAQ==
+length: 1809
 -->
