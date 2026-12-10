@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.138.0</title>
-      <pubDate>Thu, 10 Dec 2026 11:11:19 +0000</pubDate>
-      <sparkle:version>1999</sparkle:version>
-      <sparkle:shortVersionString>0.138.0</sparkle:shortVersionString>
+      <title>SHAFT 0.139.0</title>
+      <pubDate>Thu, 10 Dec 2026 12:09:54 +0000</pubDate>
+      <sparkle:version>2006</sparkle:version>
+      <sparkle:shortVersionString>0.139.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Reminders: links open. A web address in a reminder can be tapped, and a button under the text (&quot;Open example.com&quot;) opens it even when the text is cut off. With several links the button is a menu. On Mac, iPhone, iPad and the web page.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.138.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.138.0.dmg" length="15922617" type="application/octet-stream" sparkle:edSignature="NzKn/BX8CBPxLbvM07K2H8rHFfQltQ/Uv+fsGwAWv5bRy/we9vNVrHzMuk5nkRfQQ/YWYS9IrzI2l7yKiIdBCg=="></enclosure>
+      <description><![CDATA[<ul><li>Voice mode and CarPlay: add to a reply without stopping it. Tap Add while the instance thinks or speaks, or begin with &quot;add&quot; (&quot;aggiungi&quot; in Italian). The speech waits while you talk, then goes on, and the instance takes what you said into account. Anything else you say over a reply still stops it.</li><li>Voice mode: a sentence prepared while a call interrupted the audio no longer holds up the ones after it.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.139.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.139.0.dmg" length="15935980" type="application/octet-stream" sparkle:edSignature="0KMEfKwRJmzd1GkKXMKLP5VwDhSvvnNAx/nlULzT4RzecoialKYCGLxfjW50bCtT54XUhzNmp10jUd6A1XelBg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: R/RPoJu2Ol4pUHn9rCLesybx2l2dJJfSOw7VocLIeBtuvgwuCq3uYIej46VBAyqsttjmT4oxtiuR6QKfJm+GDg==
-length: 1400
+edSignature: 7OcErF0KUg03zfNym5khjiZqf7U+FiCjwDu7HTpV5Prha8reqQFa2RKXCu3C5nERJFHt09CxYrAx3cL9jQu9Cg==
+length: 1587
 -->
