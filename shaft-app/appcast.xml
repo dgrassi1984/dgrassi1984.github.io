@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.144.1</title>
-      <pubDate>Thu, 10 Dec 2026 17:31:23 +0000</pubDate>
-      <sparkle:version>2043</sparkle:version>
-      <sparkle:shortVersionString>0.144.1</sparkle:shortVersionString>
+      <title>SHAFT 0.145.0</title>
+      <pubDate>Thu, 10 Dec 2026 17:56:37 +0000</pubDate>
+      <sparkle:version>2052</sparkle:version>
+      <sparkle:shortVersionString>0.145.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Cycles: on a cycle&apos;s page and in Its plans (goals, improvement plan) you can now select text. On the Mac a selection has Reply beside it, as in the chat. On every device, Select text opens the whole page&apos;s text, and Reply takes a passage into your message.</li><li>Cycles: write feedback at the bottom of those pages. The instance reads it in its next cycle, and until then you can cancel it from the chat. The web&apos;s Cycles pages have the same box once the server runs this version.</li><li>Mac: a cycle&apos;s page and Its plans have a Back button to the list.</li></ul><p>The tag v0.144.0 was pushed by mistake before these changes were merged: it holds the same code as v0.143.0.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.144.1">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.144.1.dmg" length="16720517" type="application/octet-stream" sparkle:edSignature="kC1bfM0HsKiSQNIVsdw8Q06OFVjOvGF00gOlakxLhBvxJ/2nAMPpBL0S8yrFLi8MotxurGy2gaOx1e+hh4PvCQ=="></enclosure>
+      <description><![CDATA[<ul><li>Approvals: when an instance wants to invite someone or change an event other people would hear about, approve or decline it in the app. Find it in the sidebar, in a line above that instance&apos;s chat, or on the notification itself.</li><li>The approval notice now comes to one place, the app or Telegram, where that instance already reaches you. It used to go to both.</li><li>A decision shows in the chat by name, for example &quot;Approved: Invite …&quot;, instead of &quot;calendar approval&quot;.</li><li>iPhone and iPad: opening a notification, or using one of its buttons, no longer closes the app.</li></ul><p>Needs the server updated to this version.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.145.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.145.0.dmg" length="16912570" type="application/octet-stream" sparkle:edSignature="K8r/MnjhDkk/6YIwlfgg2WhtVogFZPP0pkJwfGh2VMhxlU2qTZFmVTX6v4Q2eCqnK/3MqOj7lPHtS2pMGG0iAQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: rGSwER2hmb51EkU92mb3ByYE+6lMpibdVmTv0xiVdpL8kG50qAFk18f02bGulcrMWbAQwUXMhTT5/aFdkM8HAQ==
-length: 1847
+edSignature: qZfPko3L+2NTyQGjTGa7zhmQxYGxo1UXUl0wk9SfM/vxH46QnSUVjsHbPcdtwQFK0alG6gPJDsnS77kiSnTkDA==
+length: 1812
 -->
