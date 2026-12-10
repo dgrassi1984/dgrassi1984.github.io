@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.141.0</title>
-      <pubDate>Thu, 10 Dec 2026 14:37:53 +0000</pubDate>
-      <sparkle:version>2022</sparkle:version>
-      <sparkle:shortVersionString>0.141.0</sparkle:shortVersionString>
+      <title>SHAFT 0.142.0</title>
+      <pubDate>Thu, 10 Dec 2026 15:21:06 +0000</pubDate>
+      <sparkle:version>2027</sparkle:version>
+      <sparkle:shortVersionString>0.142.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Apple Watch without iPhone: the watch can talk with your instances while the iPhone is away. It leaves encrypted messages in your own iCloud, and SHAFT on your Mac picks them up and sends back the reply. Turn it on in the Mac&apos;s Settings → Services → Apple Watch without iPhone, then open SHAFT once on the iPhone with the watch nearby. Meeting recordings still travel through the iPhone.</li><li>Apple Watch: a reply is always the one to your own message, also when others follow it closely.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.141.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.141.0.dmg" length="16518427" type="application/octet-stream" sparkle:edSignature="dy3zTiHDyoQ/6A2aTc7wK8/xmrux9rtDJyBUZYt4o44/xpbVmGH/OglQkF+Njsd4WpD5WO4lSWQAst1EhwtCDQ=="></enclosure>
+      <description><![CDATA[<ul><li>Reminders without a date: turn Date off in New Reminder (on the web, leave the time empty). They have their own No Date list and never notify you. Remind Me gives one a date later. Your instances can set them too.</li></ul><p>Needs the server updated to this version.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.142.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.142.0.dmg" length="16522029" type="application/octet-stream" sparkle:edSignature="RYDJKN/K0kflTlDa6pxPEXtw4TiCpJ2fUXfeCWLfyvcpB7mFVjFl3dFetckq+8v5ijgorq5Fp9PT2mH3AsMbBA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: WHA685ySzOhunGm/hGWnN5D5ar/K/j6CcU7JM54dK77FBSAH6L41UhioS5dUh3OzFZwXP3LksLn10+Wa3YguBQ==
-length: 1656
+edSignature: WEnDDrULnnk7EWjMO+HYBY3mKgcxYm9yocpZq0nGiIsqlsgwTYlhJBZR4UnYJ4cnA2iRZthuoPqUerOqFELLBg==
+length: 1417
 -->
