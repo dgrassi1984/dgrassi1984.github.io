@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.151.1</title>
-      <pubDate>Fri, 11 Dec 2026 11:37:41 +0000</pubDate>
-      <sparkle:version>2175</sparkle:version>
-      <sparkle:shortVersionString>0.151.1</sparkle:shortVersionString>
+      <title>SHAFT 0.151.3</title>
+      <pubDate>Fri, 11 Dec 2026 14:20:27 +0000</pubDate>
+      <sparkle:version>2183</sparkle:version>
+      <sparkle:shortVersionString>0.151.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Meetings on the iPhone: playing a speaker&apos;s voice, to know who to name, is heard even with the phone on silent.</li><li>Voices from meetings recorded on an iPhone play at a normal volume. They were about 26 dB quieter than those recorded on the Mac.</li><li>The play button becomes a stop button while the voice plays, and is easier to tap on the iPhone. If a voice cannot play, the app says why.</li></ul><p>The volume needs the server updated to this version; the rest needs the new app.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.151.1">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.151.1.dmg" length="19236601" type="application/octet-stream" sparkle:edSignature="ehXwQCdNBvhPEIJAiNb36tCPMDYaJii2sBv8vVgYooBJSlFpMvqFA8uF/MDgFHpDY9tPxIzkHHV6jXPZVyNvCQ=="></enclosure>
+      <description><![CDATA[<ul><li>Dictate your answer when you reply to a selection or a message: the reply&apos;s field has its own microphone, like the main one.</li><li>The microphone is also beside comments on documents and artifacts, the Cycles feedback, the reason for a thumb, a question&apos;s Other answer and, in the apps, messages to contacts.</li><li>One field listens at a time: start in another and the first stops, keeping its words. On the Mac, ⇧⌘D dictates into the reply you are typing in.</li></ul><p>The apps need this version. The web page needs the server updated to it.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.151.3">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.151.3.dmg" length="19252210" type="application/octet-stream" sparkle:edSignature="3cIBrWWCmTXsXb6RnMbOzcWQKcRF0YrMasCYnJLO2jzoMX3ITXeOJ+ELrWDGl95GZMWw08t8wgqK6D/lXMKdBg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: xtWdjwig+WoBvXVXc5+/GUFr3ppoaED86toyTF5PNXQrCEpscch/6tR8dhas/VV/kbK9sdPLSjkLy75QDISzBA==
-length: 1644
+edSignature: SFPX1AGegcCVryB8lkenrYkj7PWxnxKRiigAvId/Z1/8XPUbT4N1B3etnatTAc+F8gvl9rND3PwmetzUFMNHDQ==
+length: 1712
 -->
