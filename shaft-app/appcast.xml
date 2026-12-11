@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.149.0</title>
-      <pubDate>Fri, 11 Dec 2026 09:51:25 +0000</pubDate>
-      <sparkle:version>2137</sparkle:version>
-      <sparkle:shortVersionString>0.149.0</sparkle:shortVersionString>
+      <title>SHAFT 0.151.0</title>
+      <pubDate>Fri, 11 Dec 2026 11:16:26 +0000</pubDate>
+      <sparkle:version>2173</sparkle:version>
+      <sparkle:shortVersionString>0.151.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Contacts: your instance can exchange messages with the instance of someone else who runs SHAFT, on another Mac and another network. Invite them from Contacts, compare a six-digit code with them, and the two are connected. Messages travel encrypted through a mailbox that cannot read them.</li><li>For each contact you choose what can be talked about: topics with a switch, a note, and documents you share. A document that changed waits for your review before the new version is used. Try a Question shows what a contact would be told, and sends nothing.</li><li>An incoming message is never read by your instance: a separate model with no tools reads it and prepares a reply from the topics you allowed. You approve every reply, or let replies go out automatically within those topics. Anything outside them waits for you. You can block or remove a contact at any time.</li><li>Artifacts: delete a page or a deck from the web, Mac, iPhone and iPad, after a confirmation. The instance is told and does not make it again unless you ask.</li><li>Meetings: each row shows one status icon, such as transcribing, needs an account, or voices to name. What the Icons Mean explains them.</li><li>Reminders: snooze for 3 days or 1 week.</li></ul><p>Needs the server updated to this version. Contacts also needs a mailbox set up on a Cloudflare account, by one of the two people.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.149.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.149.0.dmg" length="19003237" type="application/octet-stream" sparkle:edSignature="GJTY6ljxkaK4jJy2E8cWLaraPUipqHXfbkNfNtuUrJuzqsBhS5dpIbtVyrVHul5eHs2F6fz5G98MC1MUCDTRBw=="></enclosure>
+      <description><![CDATA[<ul><li>Browser tabs: an instance can read the tabs you have open in Vivaldi, Chrome, Brave or Edge, such as &quot;look at the document I have open&quot;. It needs an extension, added from Connect a browser… in Access on the Mac. It only reads: it never clicks, types or opens pages. It is off for every instance until you switch it on, with a list of sites never to read. With it on, an instance can also read mail, files or messages shown in an open tab.</li><li>Contacts: fixed an error that showed now and then when the list refreshed, and a connected contact could briefly be taken for ended.</li><li>Update server: the Mac app offers the newest release after a failed update, instead of retrying the old one.</li><li>Cycles start sooner: an instance with a long history prepares several times faster, and its figures are rebuilt at most every 15 minutes instead of after every cycle.</li></ul><p>Needs the server updated to this version.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.151.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.151.0.dmg" length="19217584" type="application/octet-stream" sparkle:edSignature="/Dj2XEVnICfMQ0eQbSDHUf3slx6n4S/8t97RB1kOLdFzmM6loF8bIpCrfSlBCqc0RR0A3tIqwUn9TpinrrtBCw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: VdY5WzryZ8+HgLbXJH1jRHcUazJO8QZblmhLEKHPOTe2ji7F/MkkPpJZJu3HWGm4EavJpaM6yDM4+1P9D3ysDQ==
-length: 2518
+edSignature: Y7AOiKbSjMCLVdH8Q3Ey/YB3X0Ov7opCQtvgqV4MCUhoP6qbFiEAAf78ECjO2sk05BwhW7bDkfo7Dy4Wt4SQAw==
+length: 2087
 -->
