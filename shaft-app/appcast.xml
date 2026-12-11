@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.148.0</title>
-      <pubDate>Thu, 10 Dec 2026 22:16:07 +0000</pubDate>
-      <sparkle:version>2098</sparkle:version>
-      <sparkle:shortVersionString>0.148.0</sparkle:shortVersionString>
+      <title>SHAFT 0.149.0</title>
+      <pubDate>Fri, 11 Dec 2026 09:51:25 +0000</pubDate>
+      <sparkle:version>2137</sparkle:version>
+      <sparkle:shortVersionString>0.149.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Pinned cards: an instance can keep a short card at the top of a chat, such as the table of books it found, so the result stays in sight while you talk about it. Up to four per chat, on the web, Mac, iPhone and iPad.</li><li>The instance reads the cards in every reply, so &quot;replace the second one&quot; works, and it updates the card in place. A dot marks a card that changed.</li><li>Reply to a whole card, or select part of it and quote that. Close it with the cross, with Undo; closed cards are in the chat&apos;s menu. The instance does not bring back a card you closed unless you ask.</li><li>Clear conversation closes the chat&apos;s cards. Telegram, the watch and CarPlay do not show cards.</li></ul><p>Needs the server updated to this version.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.148.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.148.0.dmg" length="18016738" type="application/octet-stream" sparkle:edSignature="TMDrtMNDPXWeBrTkiX35kii/Rbc02GV+zUM6qz9KeBf+Am/rtIuo7eWA607oDGlTpNe6sN3xH/i8xMI5fpxMAQ=="></enclosure>
+      <description><![CDATA[<ul><li>Contacts: your instance can exchange messages with the instance of someone else who runs SHAFT, on another Mac and another network. Invite them from Contacts, compare a six-digit code with them, and the two are connected. Messages travel encrypted through a mailbox that cannot read them.</li><li>For each contact you choose what can be talked about: topics with a switch, a note, and documents you share. A document that changed waits for your review before the new version is used. Try a Question shows what a contact would be told, and sends nothing.</li><li>An incoming message is never read by your instance: a separate model with no tools reads it and prepares a reply from the topics you allowed. You approve every reply, or let replies go out automatically within those topics. Anything outside them waits for you. You can block or remove a contact at any time.</li><li>Artifacts: delete a page or a deck from the web, Mac, iPhone and iPad, after a confirmation. The instance is told and does not make it again unless you ask.</li><li>Meetings: each row shows one status icon, such as transcribing, needs an account, or voices to name. What the Icons Mean explains them.</li><li>Reminders: snooze for 3 days or 1 week.</li></ul><p>Needs the server updated to this version. Contacts also needs a mailbox set up on a Cloudflare account, by one of the two people.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.149.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.149.0.dmg" length="19003237" type="application/octet-stream" sparkle:edSignature="GJTY6ljxkaK4jJy2E8cWLaraPUipqHXfbkNfNtuUrJuzqsBhS5dpIbtVyrVHul5eHs2F6fz5G98MC1MUCDTRBw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: a3JJwFK13/ypmRQ9jWmBt4KITdLN2L/+jcxh3rvNFtJrPdI8zMEv2tbF6bipftg9OrIv1Kj32/5qv3+p6ti8Dw==
-length: 1905
+edSignature: VdY5WzryZ8+HgLbXJH1jRHcUazJO8QZblmhLEKHPOTe2ji7F/MkkPpJZJu3HWGm4EavJpaM6yDM4+1P9D3ysDQ==
+length: 2518
 -->
