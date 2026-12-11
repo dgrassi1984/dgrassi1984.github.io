@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.151.0</title>
-      <pubDate>Fri, 11 Dec 2026 11:16:26 +0000</pubDate>
-      <sparkle:version>2173</sparkle:version>
-      <sparkle:shortVersionString>0.151.0</sparkle:shortVersionString>
+      <title>SHAFT 0.151.1</title>
+      <pubDate>Fri, 11 Dec 2026 11:37:41 +0000</pubDate>
+      <sparkle:version>2175</sparkle:version>
+      <sparkle:shortVersionString>0.151.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Browser tabs: an instance can read the tabs you have open in Vivaldi, Chrome, Brave or Edge, such as &quot;look at the document I have open&quot;. It needs an extension, added from Connect a browser… in Access on the Mac. It only reads: it never clicks, types or opens pages. It is off for every instance until you switch it on, with a list of sites never to read. With it on, an instance can also read mail, files or messages shown in an open tab.</li><li>Contacts: fixed an error that showed now and then when the list refreshed, and a connected contact could briefly be taken for ended.</li><li>Update server: the Mac app offers the newest release after a failed update, instead of retrying the old one.</li><li>Cycles start sooner: an instance with a long history prepares several times faster, and its figures are rebuilt at most every 15 minutes instead of after every cycle.</li></ul><p>Needs the server updated to this version.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.151.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.151.0.dmg" length="19217584" type="application/octet-stream" sparkle:edSignature="/Dj2XEVnICfMQ0eQbSDHUf3slx6n4S/8t97RB1kOLdFzmM6loF8bIpCrfSlBCqc0RR0A3tIqwUn9TpinrrtBCw=="></enclosure>
+      <description><![CDATA[<ul><li>Meetings on the iPhone: playing a speaker&apos;s voice, to know who to name, is heard even with the phone on silent.</li><li>Voices from meetings recorded on an iPhone play at a normal volume. They were about 26 dB quieter than those recorded on the Mac.</li><li>The play button becomes a stop button while the voice plays, and is easier to tap on the iPhone. If a voice cannot play, the app says why.</li></ul><p>The volume needs the server updated to this version; the rest needs the new app.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.151.1">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.151.1.dmg" length="19236601" type="application/octet-stream" sparkle:edSignature="ehXwQCdNBvhPEIJAiNb36tCPMDYaJii2sBv8vVgYooBJSlFpMvqFA8uF/MDgFHpDY9tPxIzkHHV6jXPZVyNvCQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Y7AOiKbSjMCLVdH8Q3Ey/YB3X0Ov7opCQtvgqV4MCUhoP6qbFiEAAf78ECjO2sk05BwhW7bDkfo7Dy4Wt4SQAw==
-length: 2087
+edSignature: xtWdjwig+WoBvXVXc5+/GUFr3ppoaED86toyTF5PNXQrCEpscch/6tR8dhas/VV/kbK9sdPLSjkLy75QDISzBA==
+length: 1644
 -->
