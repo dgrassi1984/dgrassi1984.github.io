@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.151.3</title>
-      <pubDate>Fri, 11 Dec 2026 14:20:27 +0000</pubDate>
-      <sparkle:version>2183</sparkle:version>
-      <sparkle:shortVersionString>0.151.3</sparkle:shortVersionString>
+      <title>SHAFT 0.152.0</title>
+      <pubDate>Fri, 11 Dec 2026 14:38:15 +0000</pubDate>
+      <sparkle:version>2188</sparkle:version>
+      <sparkle:shortVersionString>0.152.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Dictate your answer when you reply to a selection or a message: the reply&apos;s field has its own microphone, like the main one.</li><li>The microphone is also beside comments on documents and artifacts, the Cycles feedback, the reason for a thumb, a question&apos;s Other answer and, in the apps, messages to contacts.</li><li>One field listens at a time: start in another and the first stops, keeping its words. On the Mac, ⇧⌘D dictates into the reply you are typing in.</li></ul><p>The apps need this version. The web page needs the server updated to it.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.151.3">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.151.3.dmg" length="19252210" type="application/octet-stream" sparkle:edSignature="3cIBrWWCmTXsXb6RnMbOzcWQKcRF0YrMasCYnJLO2jzoMX3ITXeOJ+ELrWDGl95GZMWw08t8wgqK6D/lXMKdBg=="></enclosure>
+      <description><![CDATA[<ul><li>Turn a card pinned in a chat into an artifact: choose Make artifact on the card (in its ⋯ menu in the apps). The text becomes a page in Artifacts that you can pin, comment on and pop out, and the card stays in the chat as a link to it.</li><li>An instance can do it too, when you ask it to keep a card. From then on it updates the page, not the card.</li><li>A page of text can now be plain Markdown, so an instance keeps it current more easily. On the web its links open in a new tab.</li></ul><p>Needs the server updated to this version, and the new apps for Make artifact on Mac, iPhone and iPad.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.152.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.152.0.dmg" length="19284711" type="application/octet-stream" sparkle:edSignature="xOgr3vxsEJPd5upYP6oQAN5m9W/CDNXh4hWhL4xoPsQ+vZyZgyXEmTbreaPzmWEYTrybezSu2yZE9suZK06LAQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: SFPX1AGegcCVryB8lkenrYkj7PWxnxKRiigAvId/Z1/8XPUbT4N1B3etnatTAc+F8gvl9rND3PwmetzUFMNHDQ==
-length: 1712
+edSignature: +norBi2ZSj2HoPSiXqYBg98cWghNP96e5B2XmYKoqHSkoObsHUt23Cijt1wIsRIkulpvcFVECZirIDEQaNZcAg==
+length: 1751
 -->
