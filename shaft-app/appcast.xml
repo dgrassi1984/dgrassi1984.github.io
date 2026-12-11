@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.152.0</title>
-      <pubDate>Fri, 11 Dec 2026 14:38:15 +0000</pubDate>
-      <sparkle:version>2188</sparkle:version>
-      <sparkle:shortVersionString>0.152.0</sparkle:shortVersionString>
+      <title>SHAFT 0.152.1</title>
+      <pubDate>Fri, 11 Dec 2026 14:58:03 +0000</pubDate>
+      <sparkle:version>2194</sparkle:version>
+      <sparkle:shortVersionString>0.152.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Turn a card pinned in a chat into an artifact: choose Make artifact on the card (in its ⋯ menu in the apps). The text becomes a page in Artifacts that you can pin, comment on and pop out, and the card stays in the chat as a link to it.</li><li>An instance can do it too, when you ask it to keep a card. From then on it updates the page, not the card.</li><li>A page of text can now be plain Markdown, so an instance keeps it current more easily. On the web its links open in a new tab.</li></ul><p>Needs the server updated to this version, and the new apps for Make artifact on Mac, iPhone and iPad.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.152.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.152.0.dmg" length="19284711" type="application/octet-stream" sparkle:edSignature="xOgr3vxsEJPd5upYP6oQAN5m9W/CDNXh4hWhL4xoPsQ+vZyZgyXEmTbreaPzmWEYTrybezSu2yZE9suZK06LAQ=="></enclosure>
+      <description><![CDATA[<ul><li>The foot of the sidebar shows a heartbeat for each active instance, on Mac, iPhone, iPad and the web: a ring that fills since its last cycle, how often it runs one, a chart of the last 24 hours, and the tokens it read and wrote.</li><li>Choose the row for the detail: cycles in 24 hours, the last one, and the tokens of the last hour, 24 hours and 7 days. Tokens read include those from the cache; the detail says how many.</li></ul><p>Needs the server updated to this version, and the new apps on Mac, iPhone and iPad.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.152.1">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.152.1.dmg" length="19424575" type="application/octet-stream" sparkle:edSignature="+L2Km5eipUZ2MZfBqY5rgg+u/C74kbta7I1HtLDcbD9zQgXE7983IIazAPdX1Ed6NkRWnchvpzMFe3zrAm4wAQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +norBi2ZSj2HoPSiXqYBg98cWghNP96e5B2XmYKoqHSkoObsHUt23Cijt1wIsRIkulpvcFVECZirIDEQaNZcAg==
-length: 1751
+edSignature: K8Qg9G07+fffbisIXxBDRiulsD4J5p/37aChexEykGsg6gj6u370VtrTrsEd7Mx0OHv+VMjwTCST/N/jLXenCg==
+length: 1669
 -->
