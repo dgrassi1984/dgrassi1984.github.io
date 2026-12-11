@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.154.0</title>
-      <pubDate>Fri, 11 Dec 2026 17:48:35 +0000</pubDate>
-      <sparkle:version>2222</sparkle:version>
-      <sparkle:shortVersionString>0.154.0</sparkle:shortVersionString>
+      <title>SHAFT 0.154.1</title>
+      <pubDate>Fri, 11 Dec 2026 18:36:18 +0000</pubDate>
+      <sparkle:version>2230</sparkle:version>
+      <sparkle:shortVersionString>0.154.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Artifacts can be printed, from the Mac (⌘P), iPhone, iPad and the web. Only the artifact is printed, as it shows, with long tables whole and presentations one slide per page.</li><li>Artifact pages follow the text size chosen in Appearance, in the side panel, popped out and in full screen.</li><li>Zoom In, Zoom Out and Actual Size change one artifact, and the device remembers it (⌘+, ⌘- and ⌘0 on the Mac). Slides already fit their window.</li></ul><p>Needs the server updated to this version, and the new apps on Mac, iPhone and iPad.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.154.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.154.0.dmg" length="19749291" type="application/octet-stream" sparkle:edSignature="o6PxQl2z6V9U4iJkpHaLF/A5kFZgCsHHP+jFdf1dOAOjLAEhkpLJ36babi1j/FgNZYotdrb/Ndb7I5qoKotSAw=="></enclosure>
+      <description><![CDATA[<ul><li>&quot;New below&quot; no longer stays on at the end of a chat, over its last lines.</li><li>A tap on &quot;New below&quot; or &quot;Latest&quot; goes all the way to the last message. On iPhone it could stop a paragraph short.</li><li>A reply that arrives while your finger rests on the chat no longer moves it.</li></ul><p>Only the apps changed. The server does not need an update.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.154.1">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.154.1.dmg" length="19791529" type="application/octet-stream" sparkle:edSignature="VJtCCm3rKPsMBqcA/VbrFTdwv6UCRiUaMJTHzW2DzGdWcp2eJh9DC5nZd0DCiM47GTYUM9fyYKyJAA/DQxIzCQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: tu+xxE8okwQO7e0+v+QqtQFPEHJH14IfV5hNdxXW7wUiGW6zPhRAexx/WnJBoHQoX/nguHH74i3mnDCUigeWAw==
-length: 1696
+edSignature: EfIqAFXM6FSwrCZIkRIuGcqsJY/vl3jFEL+1TQC8R7QubHWMndeUSFTidSMGShCmq8fnwNxYplPPWuChqBk3Dg==
+length: 1531
 -->
