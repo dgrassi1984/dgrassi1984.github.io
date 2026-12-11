@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.153.0</title>
-      <pubDate>Fri, 11 Dec 2026 16:01:37 +0000</pubDate>
-      <sparkle:version>2213</sparkle:version>
-      <sparkle:shortVersionString>0.153.0</sparkle:shortVersionString>
+      <title>SHAFT 0.154.0</title>
+      <pubDate>Fri, 11 Dec 2026 17:48:35 +0000</pubDate>
+      <sparkle:version>2222</sparkle:version>
+      <sparkle:shortVersionString>0.154.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Documents: an instance can propose a change to the text for you to accept or reject, shown in place in its comment, what goes in red and what comes in green. Accept one, or all of them.</li><li>Documents: History lists a document&apos;s versions, who wrote each and what changed, and restores one. Versions are kept from this release on.</li><li>Documents: an instance no longer rewrites a document over an edit of yours it has not read, and its cycles hear of your edits too.</li><li>Documents: a popped-out document does everything the side panel does, on the Mac, iPhone, iPad and the web: edit, comment, reply, suggestions, history, download and delete.</li><li>Dictation on the Mac goes on while another window covers SHAFT or another chat is open, and keeps writing into the chat where it started. A capsule under the header says where it is writing and stops it.</li></ul><p>Needs the server updated to this version, and the new apps on Mac, iPhone and iPad.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.153.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.153.0.dmg" length="19680416" type="application/octet-stream" sparkle:edSignature="+2IeKZz+6igeJ3/SpNnTQlr0ehVtrixeZ0IfScfwkq5KlJRfuoY66GG2joZHhLWe1OcllFSylLKk9I/K7j+/CA=="></enclosure>
+      <description><![CDATA[<ul><li>Artifacts can be printed, from the Mac (⌘P), iPhone, iPad and the web. Only the artifact is printed, as it shows, with long tables whole and presentations one slide per page.</li><li>Artifact pages follow the text size chosen in Appearance, in the side panel, popped out and in full screen.</li><li>Zoom In, Zoom Out and Actual Size change one artifact, and the device remembers it (⌘+, ⌘- and ⌘0 on the Mac). Slides already fit their window.</li></ul><p>Needs the server updated to this version, and the new apps on Mac, iPhone and iPad.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.154.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.154.0.dmg" length="19749291" type="application/octet-stream" sparkle:edSignature="o6PxQl2z6V9U4iJkpHaLF/A5kFZgCsHHP+jFdf1dOAOjLAEhkpLJ36babi1j/FgNZYotdrb/Ndb7I5qoKotSAw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 471XDiVJ9leQw2oVaLZ+8PH2x0Kw86MjhBuHvfHccEam6Lj3W7ohp+2/aSU13E2zRB+Jos4uroSFOUZvwUVMCQ==
-length: 2115
+edSignature: tu+xxE8okwQO7e0+v+QqtQFPEHJH14IfV5hNdxXW7wUiGW6zPhRAexx/WnJBoHQoX/nguHH74i3mnDCUigeWAw==
+length: 1696
 -->
