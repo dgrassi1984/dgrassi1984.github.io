@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.154.1</title>
-      <pubDate>Fri, 11 Dec 2026 18:36:18 +0000</pubDate>
-      <sparkle:version>2230</sparkle:version>
-      <sparkle:shortVersionString>0.154.1</sparkle:shortVersionString>
+      <title>SHAFT 0.154.3</title>
+      <pubDate>Sat, 12 Dec 2026 19:46:17 +0000</pubDate>
+      <sparkle:version>2238</sparkle:version>
+      <sparkle:shortVersionString>0.154.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>&quot;New below&quot; no longer stays on at the end of a chat, over its last lines.</li><li>A tap on &quot;New below&quot; or &quot;Latest&quot; goes all the way to the last message. On iPhone it could stop a paragraph short.</li><li>A reply that arrives while your finger rests on the chat no longer moves it.</li></ul><p>Only the apps changed. The server does not need an update.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.154.1">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.154.1.dmg" length="19791529" type="application/octet-stream" sparkle:edSignature="VJtCCm3rKPsMBqcA/VbrFTdwv6UCRiUaMJTHzW2DzGdWcp2eJh9DC5nZd0DCiM47GTYUM9fyYKyJAA/DQxIzCQ=="></enclosure>
+      <description><![CDATA[<p>Only the apps changed. The server does not need an update.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.154.3">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.154.3.dmg" length="19789483" type="application/octet-stream" sparkle:edSignature="GpcAbm4Sex5/B+I9TZiplqXmkvTxQ2k5/qYLDBIDgZTHN+/YFNtAdaQIxr7TyNiA+mJZBxaWyEJCgCaUx5AMCw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: EfIqAFXM6FSwrCZIkRIuGcqsJY/vl3jFEL+1TQC8R7QubHWMndeUSFTidSMGShCmq8fnwNxYplPPWuChqBk3Dg==
-length: 1531
+edSignature: HnC2g2UALEXHqpM3/f8ti+V1SV5dxDCdKkZ3pT2NPIQyX64QMiFfp43+zDWabf07SH5c75tAGHv/db2uQquUAg==
+length: 1203
 -->
