@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.3</title>
-      <pubDate>Mon, 14 Dec 2026 17:05:05 +0000</pubDate>
-      <sparkle:version>2363</sparkle:version>
-      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <title>SHAFT 1.0.4</title>
+      <pubDate>Mon, 14 Dec 2026 18:10:39 +0000</pubDate>
+      <sparkle:version>2369</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Mac app: a chat no longer freezes on &quot;Loading the chat…&quot; when a quote runs into a table. The typesetter used to retry that table forever.</li><li>Calendar: Mute Series says which series was muted or unmuted, every occurrence follows at once, and the week grid shows the muted bell.</li><li>Settings: the mail label lists fold into one row naming the chosen labels, with a filter past eight labels.</li></ul><p>Only the apps changed: update the apps; the server needs nothing.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.3">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.3.dmg" length="23064541" type="application/octet-stream" sparkle:edSignature="K77JCtqksNx+59sgpEEa0Qoax48ghkON7BnEF5hz91d4Dy7iKm1UEkiOHhlGCA4oA/xxqeMics9z2R6yHrBtDw=="></enclosure>
+      <description><![CDATA[<ul><li>Co-work: the shortcuts can be remapped, a banner stays on screen as long as it listens, and done lines are spoken.</li><li>Dictation keeps the last words: Send waits for Whisper&apos;s refined text, and Co-work requests go through Whisper too.</li><li>Mac: a long chat that opens on an empty feed now logs the state it was left in, for diagnosis.</li></ul><p>Only the apps changed: update the apps; the server needs nothing.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.4">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.4.dmg" length="23231047" type="application/octet-stream" sparkle:edSignature="FioRcL5ZyO2B8t4TIzC31cSVY23zq74FzFnP1YK4bO9s0hjhwrSIEAcKj+1MD9MGQMLJLxTZq/8OaWN3ow/ZCQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: bZYTqN5RvLyLuV7xGUXi5cXdybXg6Hjm/Aym4+X10Io+6itXJAMwx+4XV0FrdawhCmh5LnIiVrtbsmuS4i6eBw==
-length: 1629
+edSignature: fkzghOYr1NESctyLxwCNTmduc+wBHoDEEry9L56/ugFtZvG3lxW9A30/FcFZMmSGh5StNti245VL8LGTlRqYAg==
+length: 1566
 -->
