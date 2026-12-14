@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.154.3</title>
-      <pubDate>Sat, 12 Dec 2026 19:46:17 +0000</pubDate>
-      <sparkle:version>2238</sparkle:version>
-      <sparkle:shortVersionString>0.154.3</sparkle:shortVersionString>
+      <title>SHAFT 0.155.0</title>
+      <pubDate>Mon, 14 Dec 2026 09:06:07 +0000</pubDate>
+      <sparkle:version>2247</sparkle:version>
+      <sparkle:shortVersionString>0.155.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Only the apps changed. The server does not need an update.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.154.3">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.154.3.dmg" length="19789483" type="application/octet-stream" sparkle:edSignature="GpcAbm4Sex5/B+I9TZiplqXmkvTxQ2k5/qYLDBIDgZTHN+/YFNtAdaQIxr7TyNiA+mJZBxaWyEJCgCaUx5AMCw=="></enclosure>
+      <description><![CDATA[<ul><li>Documents in a pop out (Mac, iPhone, iPad, web): zoom the text with A− / A+ (⌘− ⌘0 ⌘+, pinch on iPhone and iPad); the size is kept.</li><li>Edit a document where it reads (pencil, ⌘E): what you see is what you edit. Only the parts you change are rewritten; Edit Markdown is still there.</li><li>Comments beside the document: click a highlighted passage to see its thread, click a comment&apos;s quote to jump to the passage.</li><li>Resolve a comment with the ✓ beside Reply.</li><li>Download a document as Word, or export it to Google Docs, from its … menu.</li></ul><p>The server and the apps both changed: update the server, then the apps.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.155.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.155.0.dmg" length="20155835" type="application/octet-stream" sparkle:edSignature="bbz4KOz5GAAdjdDMYUbWXd7EPc7Sjm3NzUuzBx5d4r7kTT6NhsnNy/qoapp8UPN4HJiN99uJjyYlPoKPN3sxDg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: HnC2g2UALEXHqpM3/f8ti+V1SV5dxDCdKkZ3pT2NPIQyX64QMiFfp43+zDWabf07SH5c75tAGHv/db2uQquUAg==
-length: 1203
+edSignature: NfUE91NwQ52CSULGrjNeKyusdO75kAToG+gR8ygGvCCMQrYVsvs9LY2OMWVAK+oqnrpu1KBZjpXpPradh+cDAw==
+length: 1808
 -->
