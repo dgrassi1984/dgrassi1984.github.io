@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.0</title>
-      <pubDate>Mon, 14 Dec 2026 14:47:16 +0000</pubDate>
-      <sparkle:version>2326</sparkle:version>
-      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <title>SHAFT 1.0.1</title>
+      <pubDate>Mon, 14 Dec 2026 15:28:21 +0000</pubDate>
+      <sparkle:version>2341</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Calendar in the apps: each instance&apos;s agenda, prepare a meeting, join and record, transcript and proposals.</li><li>Waiting for you: the sidebar lists what each instance is waiting on you for.</li><li>Chat: while its tools run, the instance says in one line what it is about to do.</li><li>Documents: pin a document to the sidebar beside the artifacts; reference links, front matter and the pop out on iPad.</li><li>Contacts: a redesigned page, and Invite Again for an ended contact.</li><li>Usage split by source: conversations versus autonomous runs.</li><li>Mail watch: choose which labels it reports, apart from what the instance reads.</li><li>Restart Now in the apps forces a server restart.</li><li>An instance can look at the screen of the Mac that runs SHAFT (screen_look), when you allow it.</li></ul><p>The server and the apps both changed: update the server, then the apps.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.0.dmg" length="21441258" type="application/octet-stream" sparkle:edSignature="7roy591Bz8uIuHInN/McKJ/IWP1VcVYqPzVqrUynUwmyyUUZh4qe0oKtoY8/snlNnBf11xJC3eGqnWU3MsH2AQ=="></enclosure>
+      <description><![CDATA[<ul><li>Co-work on the Mac: an always-listening mode. Say an instance&apos;s name, then what you need; only what is addressed to it is sent. It answers with a sound, a short spoken reply when the room is quiet, or a note. Auto mode sends after a pause, Manual mode waits for ⌥⏎ or &quot;&lt;name&gt;, vai&quot;; hold ⌥Space to talk without the name, ⌃⌥⌘C turns it on or off. It pauses while another app uses the microphone, while a meeting is recorded and while the screen is locked. Each day&apos;s requests go to a Co-work thread.</li><li>Waiting for you: Ignore a question (button, menu or swipe), or all questions older than a day or a week. Questions leave on their own after 7 days or once you write in their chat.</li><li>Calendar: a Week view beside the Agenda, with a switch between them.</li><li>An open pinned card&apos;s text can be selected.</li></ul><p>The server and the apps both changed: update the server, then the apps.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.1">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.1.dmg" length="22925969" type="application/octet-stream" sparkle:edSignature="g5Ks4174iwMKWeMTDyTO6eTXB9IDJVm3ai999GafwylArjRYoo++DXtrSLSFUhlvKnxhvHSR6Ktqwk+jCEi/Dw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: RawGJ4xT4vFgpcxcbA0FMfRrzUdSV0ug37TQLhfKgkITCdQdW9X82Nona94q4FzZMtdhgNZnejjIUhpgbUIvAw==
-length: 2032
+edSignature: WP0T4Syh2FeNZGl99IA4ijz1UTDAT+f3jtHkLqYWx3DHuu6/aLliMuyHHp7rYXLBekm6FKYtRPM0AIVx7i6UDw==
+length: 2084
 -->
