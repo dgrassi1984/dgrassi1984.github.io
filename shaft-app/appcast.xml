@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.2</title>
-      <pubDate>Mon, 14 Dec 2026 16:12:40 +0000</pubDate>
-      <sparkle:version>2357</sparkle:version>
-      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <title>SHAFT 1.0.3</title>
+      <pubDate>Mon, 14 Dec 2026 17:05:05 +0000</pubDate>
+      <sparkle:version>2363</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Co-work: a sound and a small &quot;listening&quot; panel when a request begins, and another with its first words when it is sent. New mode &quot;Only while I hold the key&quot;: the microphone opens only while ⌥Space is held. A short plain answer is spoken even without a delivery tag; Italian tags work too.</li><li>Dictation on Mac and iPhone is refined on the server Mac with Whisper when you stop: the better text replaces what Apple heard, unless you already edited it. On by default (General settings); if the server does not answer, Apple&apos;s text stays.</li><li>Faster replies: replies in different threads run at the same time.</li></ul><p>The server and the apps both changed: update the server, then the apps.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.2">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.2.dmg" length="23042807" type="application/octet-stream" sparkle:edSignature="MRwysYBs/2Q94dzqnFodei7Mz+dEF+Oc4k3R5R/M463mE9/OwWf12BOGClVXSdMIpnF8sn9ICKQRCkprTw1sCg=="></enclosure>
+      <description><![CDATA[<ul><li>Mac app: a chat no longer freezes on &quot;Loading the chat…&quot; when a quote runs into a table. The typesetter used to retry that table forever.</li><li>Calendar: Mute Series says which series was muted or unmuted, every occurrence follows at once, and the week grid shows the muted bell.</li><li>Settings: the mail label lists fold into one row naming the chosen labels, with a filter past eight labels.</li></ul><p>Only the apps changed: update the apps; the server needs nothing.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.3">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.3.dmg" length="23064541" type="application/octet-stream" sparkle:edSignature="K77JCtqksNx+59sgpEEa0Qoax48ghkON7BnEF5hz91d4Dy7iKm1UEkiOHhlGCA4oA/xxqeMics9z2R6yHrBtDw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: qIqSj9bs5ndPR2R9LHI1O6YT/2ZggR0SNUfRKuxMJpK3urdk/pXhUIhmELQajsKw/CUjEZfm8sRsYP6a35RxBw==
-length: 1867
+edSignature: bZYTqN5RvLyLuV7xGUXi5cXdybXg6Hjm/Aym4+X10Io+6itXJAMwx+4XV0FrdawhCmh5LnIiVrtbsmuS4i6eBw==
+length: 1629
 -->
