@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.5</title>
-      <pubDate>Mon, 14 Dec 2026 20:52:35 +0000</pubDate>
-      <sparkle:version>2371</sparkle:version>
-      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <title>SHAFT 1.0.6</title>
+      <pubDate>Mon, 14 Dec 2026 21:22:01 +0000</pubDate>
+      <sparkle:version>2373</sparkle:version>
+      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>iPhone and iPad: links to artifacts and documents in a chat or a document now open them in the app, including a document&apos;s relative links (../meetings/a.md), which used to do nothing or open the wrong place.</li></ul><p>Only the apps changed: update the apps; the server needs nothing.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.5">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.5.dmg" length="23242443" type="application/octet-stream" sparkle:edSignature="h+3sO6LJijEr2WyoBitulmE+EK5pcEtAg5YcOQDoRVHbS3G1e4t23+BpH737FRmlb9rjStWVujixw4n+e+Q1Dg=="></enclosure>
+      <description><![CDATA[<ul><li>iPhone and iPad: + → Take Photo in the composer attaches a photo from the camera. The first time it asks for camera access; with access off, it offers Settings.</li></ul><p>Only the apps changed: update the apps; the server needs nothing.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.6">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.6.dmg" length="23242379" type="application/octet-stream" sparkle:edSignature="6B0t40fivkzH1LsOOW0bTYZb4lWP/lVQaGgN8dWypjVUFLwmsxrEHlwxWzkbJlbeOP157DGW+ghEwYrooN/IBg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: NQJlUe+gRmG312kprmCb/LYM4MNJGfnQRGOPLq5RnvlfcckiQxu3ZSAgFivdHvecm/zcNgjDkcZIDxnFTR4CDQ==
-length: 1432
+edSignature: KU7CNhKtoPMg1Uy1dLkrkCSGyZdALVMhd6AvApYMv/4d8O0HQbuHR8Nlps4cJEt0DrmfXCYctZBVjbFLgG4sBg==
+length: 1382
 -->
