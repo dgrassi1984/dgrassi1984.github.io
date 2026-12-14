@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.155.0</title>
-      <pubDate>Mon, 14 Dec 2026 09:06:07 +0000</pubDate>
-      <sparkle:version>2247</sparkle:version>
-      <sparkle:shortVersionString>0.155.0</sparkle:shortVersionString>
+      <title>SHAFT 0.156.0</title>
+      <pubDate>Mon, 14 Dec 2026 10:43:10 +0000</pubDate>
+      <sparkle:version>2271</sparkle:version>
+      <sparkle:shortVersionString>0.156.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Documents in a pop out (Mac, iPhone, iPad, web): zoom the text with A− / A+ (⌘− ⌘0 ⌘+, pinch on iPhone and iPad); the size is kept.</li><li>Edit a document where it reads (pencil, ⌘E): what you see is what you edit. Only the parts you change are rewritten; Edit Markdown is still there.</li><li>Comments beside the document: click a highlighted passage to see its thread, click a comment&apos;s quote to jump to the passage.</li><li>Resolve a comment with the ✓ beside Reply.</li><li>Download a document as Word, or export it to Google Docs, from its … menu.</li></ul><p>The server and the apps both changed: update the server, then the apps.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.155.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.155.0.dmg" length="20155835" type="application/octet-stream" sparkle:edSignature="bbz4KOz5GAAdjdDMYUbWXd7EPc7Sjm3NzUuzBx5d4r7kTT6NhsnNy/qoapp8UPN4HJiN99uJjyYlPoKPN3sxDg=="></enclosure>
+      <description><![CDATA[<ul><li>Favorite documents (Mac, iPhone, iPad, web): star a document with the ☆ at the end of its row (also in its menu, or a swipe on iPhone and iPad); ★ Favorites beside Sort lists every starred document, whatever its folder. Stars are the same on every device.</li><li>Documents in a pop out: View, Edit and Suggest. Suggestions show inline as tracked changes; the instance decides on yours.</li><li>Documents: Ignore on the &quot;lines you saved were dropped&quot; notice.</li><li>Artifacts: Download PDF on Mac, iPhone, iPad and web.</li><li>A lively chat no longer restarts a cycle that is still preparing.</li><li>Experiments: one paired test of all self-awareness add-ons together.</li><li>Learning progress measured on hidden fixed probes; quote replies sent with Reply count as offers; the unused predict tool is removed.</li></ul><p>The server and the apps both changed: update the server, then the apps.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.156.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.156.0.dmg" length="20332028" type="application/octet-stream" sparkle:edSignature="TgdOYS4pnQuNE+kJ4q6d1wBXErd9sm9fCZ9DjslHEJPZOaTS83y8RrtD+I7+fILRTGLeRdb5iLqrsOlJYcD1Cw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: NfUE91NwQ52CSULGrjNeKyusdO75kAToG+gR8ygGvCCMQrYVsvs9LY2OMWVAK+oqnrpu1KBZjpXpPradh+cDAw==
-length: 1808
+edSignature: n/e/bATliUWvj8yuXPRXxW18nBYy89NoSjeTQ3i3Ra1VidkKBnSRJ0LOe3+EPDxbJo+Mr7/ip4Wn+ER4qSnYAQ==
+length: 2061
 -->
