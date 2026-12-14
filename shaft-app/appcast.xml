@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.156.0</title>
-      <pubDate>Mon, 14 Dec 2026 10:43:10 +0000</pubDate>
-      <sparkle:version>2271</sparkle:version>
-      <sparkle:shortVersionString>0.156.0</sparkle:shortVersionString>
+      <title>SHAFT 0.157.0</title>
+      <pubDate>Mon, 14 Dec 2026 13:14:15 +0000</pubDate>
+      <sparkle:version>2287</sparkle:version>
+      <sparkle:shortVersionString>0.157.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Favorite documents (Mac, iPhone, iPad, web): star a document with the ☆ at the end of its row (also in its menu, or a swipe on iPhone and iPad); ★ Favorites beside Sort lists every starred document, whatever its folder. Stars are the same on every device.</li><li>Documents in a pop out: View, Edit and Suggest. Suggestions show inline as tracked changes; the instance decides on yours.</li><li>Documents: Ignore on the &quot;lines you saved were dropped&quot; notice.</li><li>Artifacts: Download PDF on Mac, iPhone, iPad and web.</li><li>A lively chat no longer restarts a cycle that is still preparing.</li><li>Experiments: one paired test of all self-awareness add-ons together.</li><li>Learning progress measured on hidden fixed probes; quote replies sent with Reply count as offers; the unused predict tool is removed.</li></ul><p>The server and the apps both changed: update the server, then the apps.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.156.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.156.0.dmg" length="20332028" type="application/octet-stream" sparkle:edSignature="TgdOYS4pnQuNE+kJ4q6d1wBXErd9sm9fCZ9DjslHEJPZOaTS83y8RrtD+I7+fILRTGLeRdb5iLqrsOlJYcD1Cw=="></enclosure>
+      <description><![CDATA[<ul><li>Sidebar: click an instance&apos;s row to see how much of its plan is left (5 hours and week), with a bar and when each resets (Mac, iPhone, iPad, web).</li><li>Google refusals now show their fix steps as buttons (open the Google page, log in again) on Mac, iPhone, iPad and web.</li><li>Documents export: Word and Google Docs files look native.</li><li>Documents editor: fixes from a full check of the visual editor.</li><li>Mac chat: an empty table cell no longer shifts its row left; table columns in docs never break inside a word.</li></ul><p>The server and the apps both changed: update the server, then the apps.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.157.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.157.0.dmg" length="20491079" type="application/octet-stream" sparkle:edSignature="O6G4eJz39YbC6b6PZZ8EM7VQHHxhHIOrmszSMVwLbOjSI566AHCSsFCI9lMDmZ1Iahnb4lvj+T7HeFqVO5rvCg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: n/e/bATliUWvj8yuXPRXxW18nBYy89NoSjeTQ3i3Ra1VidkKBnSRJ0LOe3+EPDxbJo+Mr7/ip4Wn+ER4qSnYAQ==
-length: 2061
+edSignature: i/viz8jYRIR8e9g1eALHyfx/jhmV1FcsZRmBNq6N9oCPzNhn+JWtS1wsrTe3JyBSSh5FjMac/I2WrF/olsEjAw==
+length: 1768
 -->
