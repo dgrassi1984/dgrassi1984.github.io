@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 0.157.0</title>
-      <pubDate>Mon, 14 Dec 2026 13:14:15 +0000</pubDate>
-      <sparkle:version>2287</sparkle:version>
-      <sparkle:shortVersionString>0.157.0</sparkle:shortVersionString>
+      <title>SHAFT 1.0.0</title>
+      <pubDate>Mon, 14 Dec 2026 14:47:16 +0000</pubDate>
+      <sparkle:version>2326</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Sidebar: click an instance&apos;s row to see how much of its plan is left (5 hours and week), with a bar and when each resets (Mac, iPhone, iPad, web).</li><li>Google refusals now show their fix steps as buttons (open the Google page, log in again) on Mac, iPhone, iPad and web.</li><li>Documents export: Word and Google Docs files look native.</li><li>Documents editor: fixes from a full check of the visual editor.</li><li>Mac chat: an empty table cell no longer shifts its row left; table columns in docs never break inside a word.</li></ul><p>The server and the apps both changed: update the server, then the apps.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v0.157.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-0.157.0.dmg" length="20491079" type="application/octet-stream" sparkle:edSignature="O6G4eJz39YbC6b6PZZ8EM7VQHHxhHIOrmszSMVwLbOjSI566AHCSsFCI9lMDmZ1Iahnb4lvj+T7HeFqVO5rvCg=="></enclosure>
+      <description><![CDATA[<ul><li>Calendar in the apps: each instance&apos;s agenda, prepare a meeting, join and record, transcript and proposals.</li><li>Waiting for you: the sidebar lists what each instance is waiting on you for.</li><li>Chat: while its tools run, the instance says in one line what it is about to do.</li><li>Documents: pin a document to the sidebar beside the artifacts; reference links, front matter and the pop out on iPad.</li><li>Contacts: a redesigned page, and Invite Again for an ended contact.</li><li>Usage split by source: conversations versus autonomous runs.</li><li>Mail watch: choose which labels it reports, apart from what the instance reads.</li><li>Restart Now in the apps forces a server restart.</li><li>An instance can look at the screen of the Mac that runs SHAFT (screen_look), when you allow it.</li></ul><p>The server and the apps both changed: update the server, then the apps.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.0.dmg" length="21441258" type="application/octet-stream" sparkle:edSignature="7roy591Bz8uIuHInN/McKJ/IWP1VcVYqPzVqrUynUwmyyUUZh4qe0oKtoY8/snlNnBf11xJC3eGqnWU3MsH2AQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: i/viz8jYRIR8e9g1eALHyfx/jhmV1FcsZRmBNq6N9oCPzNhn+JWtS1wsrTe3JyBSSh5FjMac/I2WrF/olsEjAw==
-length: 1768
+edSignature: RawGJ4xT4vFgpcxcbA0FMfRrzUdSV0ug37TQLhfKgkITCdQdW9X82Nona94q4FzZMtdhgNZnejjIUhpgbUIvAw==
+length: 2032
 -->
