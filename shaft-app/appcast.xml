@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.14</title>
-      <pubDate>Tue, 15 Dec 2026 14:33:34 +0000</pubDate>
-      <sparkle:version>2415</sparkle:version>
-      <sparkle:shortVersionString>1.0.14</sparkle:shortVersionString>
+      <title>SHAFT 1.0.15</title>
+      <pubDate>Tue, 15 Dec 2026 15:02:16 +0000</pubDate>
+      <sparkle:version>2417</sparkle:version>
+      <sparkle:shortVersionString>1.0.15</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Comment on selected text in artifacts and documents: a Comment button under the selection on the Mac, the first item of the selection menu on iPhone and iPad.</li><li>Printing and PDFs follow the text size you choose.</li><li>Replies no longer wait for the supervisor&apos;s shared tests: an instance&apos;s change is held and tested after the reply.</li></ul><p>The server and the apps both changed: update the server, then the apps.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.14">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.14.dmg" length="23805006" type="application/octet-stream" sparkle:edSignature="//TsFxiFfsSyJVYLpeeLeLrFjerU/DL3G/K9cf4H5iS/ne6VbjraKMEJKrDxpG8OpoQ8an0nBj0mHagxQ4boDA=="></enclosure>
+      <description><![CDATA[<ul><li>Meetings: a recording still being made is never sent half-way. On iPad the upload used to send the first minutes as a finished meeting and then fail; a recording that changed since is now uploaded again as a new meeting.</li></ul><p>Only the apps changed: update the apps; the server needs nothing.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.15">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.15.dmg" length="23809514" type="application/octet-stream" sparkle:edSignature="hc5tGSDKOJOYU0cFv2WVoms0JJl6ktN29WYvNwnSgIvnJe7YwDiTjyU+l9kPs8fj3hl6dIujtGbwoS2TSTFxAg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: RTuLCGzscGOKZIPOeQTfXaqYp1zzU+3MFmtZANZVyEfiHwGeY7qihq4wcSpguOsxzZvdDI2r/pJHV2igkV3lDA==
-length: 1580
+edSignature: yq+M9AqmosgTSjVn3cx/YJ2U9f1KTRbyGmlugkdeZCJzjxydJ4xFslPOpBwJ+nr408Iww/2eUyvfi3v0KyH3Bg==
+length: 1444
 -->
