@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.12</title>
-      <pubDate>Tue, 15 Dec 2026 13:32:01 +0000</pubDate>
-      <sparkle:version>2403</sparkle:version>
-      <sparkle:shortVersionString>1.0.12</sparkle:shortVersionString>
+      <title>SHAFT 1.0.14</title>
+      <pubDate>Tue, 15 Dec 2026 14:33:34 +0000</pubDate>
+      <sparkle:version>2415</sparkle:version>
+      <sparkle:shortVersionString>1.0.14</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Chat list: threads grouped by kind, with Older, Archive and search; quiet threads are archived on their own.</li><li>Voice speed per instance: one Speaking speed setting, kept by the server, used by every device and voice (voice mode, CarPlay, read aloud, Co-work, Apple Watch).</li><li>Printing: the printed page&apos;s colours come from the design system.</li></ul><p>The server and the apps both changed: update the server, then the apps.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.12">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.12.dmg" length="23777550" type="application/octet-stream" sparkle:edSignature="zqvVvLgJked7hP+DWhOFGKq7qA6lujKZjkUpqZrajZeArylmEn11ZQ7feFSmQ6robqd4Ot2ipedzhGjM/kXGBQ=="></enclosure>
+      <description><![CDATA[<ul><li>Comment on selected text in artifacts and documents: a Comment button under the selection on the Mac, the first item of the selection menu on iPhone and iPad.</li><li>Printing and PDFs follow the text size you choose.</li><li>Replies no longer wait for the supervisor&apos;s shared tests: an instance&apos;s change is held and tested after the reply.</li></ul><p>The server and the apps both changed: update the server, then the apps.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.14">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.14.dmg" length="23805006" type="application/octet-stream" sparkle:edSignature="//TsFxiFfsSyJVYLpeeLeLrFjerU/DL3G/K9cf4H5iS/ne6VbjraKMEJKrDxpG8OpoQ8an0nBj0mHagxQ4boDA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: fY8cyGDj7QZEzs8d0OVOTV/Qbs770hi21QVAQc3RDr+DhUzLOqaQshPmKjKaN5NeHh17sXhA9HhyO+rU3CNCCw==
-length: 1587
+edSignature: RTuLCGzscGOKZIPOeQTfXaqYp1zzU+3MFmtZANZVyEfiHwGeY7qihq4wcSpguOsxzZvdDI2r/pJHV2igkV3lDA==
+length: 1580
 -->
