@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.11</title>
-      <pubDate>Tue, 15 Dec 2026 11:31:50 +0000</pubDate>
-      <sparkle:version>2396</sparkle:version>
-      <sparkle:shortVersionString>1.0.11</sparkle:shortVersionString>
+      <title>SHAFT 1.0.12</title>
+      <pubDate>Tue, 15 Dec 2026 13:32:01 +0000</pubDate>
+      <sparkle:version>2403</sparkle:version>
+      <sparkle:shortVersionString>1.0.12</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Voice: an instance speaks with the same voice on the Mac, the iPhone and the Apple Watch.</li></ul><p>Only the apps changed: update the apps; the server needs nothing.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.11">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.11.dmg" length="23603288" type="application/octet-stream" sparkle:edSignature="+CNDn9pN6U460WNV/mXPb31pr2akeloufr09H9TLdHaqktCq9SQySLr/earodPIu0gWWdaehJ67AHdbGG2ZAAQ=="></enclosure>
+      <description><![CDATA[<ul><li>Chat list: threads grouped by kind, with Older, Archive and search; quiet threads are archived on their own.</li><li>Voice speed per instance: one Speaking speed setting, kept by the server, used by every device and voice (voice mode, CarPlay, read aloud, Co-work, Apple Watch).</li><li>Printing: the printed page&apos;s colours come from the design system.</li></ul><p>The server and the apps both changed: update the server, then the apps.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.12">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.12.dmg" length="23777550" type="application/octet-stream" sparkle:edSignature="zqvVvLgJked7hP+DWhOFGKq7qA6lujKZjkUpqZrajZeArylmEn11ZQ7feFSmQ6robqd4Ot2ipedzhGjM/kXGBQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 2s+525K6UW5ymULQRVQyp0muHkoiOdAoyXeGVoIOWICTvRzNW/GwMce+2XT6GDFaWKuOKIXhZltman5pUNEDAA==
-length: 1313
+edSignature: fY8cyGDj7QZEzs8d0OVOTV/Qbs770hi21QVAQc3RDr+DhUzLOqaQshPmKjKaN5NeHh17sXhA9HhyO+rU3CNCCw==
+length: 1587
 -->
