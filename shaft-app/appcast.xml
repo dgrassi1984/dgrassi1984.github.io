@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.15</title>
-      <pubDate>Tue, 15 Dec 2026 15:02:16 +0000</pubDate>
-      <sparkle:version>2417</sparkle:version>
-      <sparkle:shortVersionString>1.0.15</sparkle:shortVersionString>
+      <title>SHAFT 1.0.16</title>
+      <pubDate>Tue, 15 Dec 2026 15:40:49 +0000</pubDate>
+      <sparkle:version>2419</sparkle:version>
+      <sparkle:shortVersionString>1.0.16</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Meetings: a recording still being made is never sent half-way. On iPad the upload used to send the first minutes as a finished meeting and then fail; a recording that changed since is now uploaded again as a new meeting.</li></ul><p>Only the apps changed: update the apps; the server needs nothing.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.15">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.15.dmg" length="23809514" type="application/octet-stream" sparkle:edSignature="hc5tGSDKOJOYU0cFv2WVoms0JJl6ktN29WYvNwnSgIvnJe7YwDiTjyU+l9kPs8fj3hl6dIujtGbwoS2TSTFxAg=="></enclosure>
+      <description><![CDATA[<ul><li>Slide decks: slide margins come from the deck&apos;s own stylesheet, the toolbar uses icons, and there is one Comment button.</li></ul><p>The server and the apps both changed: update the server, then the apps.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.16">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.16.dmg" length="23809925" type="application/octet-stream" sparkle:edSignature="sniAqmYtF4gCztrKTjZV7LxOuEy0AATS0HZk9EaZxorCEDRr4tmRGHt+ObS69ADmSLev2w/XMOL291xmpzCJDA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: yq+M9AqmosgTSjVn3cx/YJ2U9f1KTRbyGmlugkdeZCJzjxydJ4xFslPOpBwJ+nr408Iww/2eUyvfi3v0KyH3Bg==
-length: 1444
+edSignature: +LQeL6XKSrfCCowNz/ODDHIvapiCHBo404BTwLBp4zIFe3MWz9vgt66qPjQmjwL6oD89FILJtGAWXz2S/b6GBg==
+length: 1355
 -->
