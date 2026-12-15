@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.6</title>
-      <pubDate>Mon, 14 Dec 2026 21:22:01 +0000</pubDate>
-      <sparkle:version>2373</sparkle:version>
-      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+      <title>SHAFT 1.0.7</title>
+      <pubDate>Tue, 15 Dec 2026 08:08:56 +0000</pubDate>
+      <sparkle:version>2381</sparkle:version>
+      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>iPhone and iPad: + → Take Photo in the composer attaches a photo from the camera. The first time it asks for camera access; with access off, it offers Settings.</li></ul><p>Only the apps changed: update the apps; the server needs nothing.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.6">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.6.dmg" length="23242379" type="application/octet-stream" sparkle:edSignature="6B0t40fivkzH1LsOOW0bTYZb4lWP/lVQaGgN8dWypjVUFLwmsxrEHlwxWzkbJlbeOP157DGW+ghEwYrooN/IBg=="></enclosure>
+      <description><![CDATA[<ul><li>Place reminders: a reminder can fire when you arrive somewhere, using the location the iPhone or Mac shares.</li><li>Co-work hold mode: replies are read aloud again, and none starts while the key is still held.</li><li>An ended thread disappears from the sidebar at once.</li></ul><p>The server and the apps both changed: update the server, then the apps.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.7">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.7.dmg" length="23357168" type="application/octet-stream" sparkle:edSignature="5QVDJ7NKfC2BYliHhhcQcKCy+TsMeKdU2UsJZ2l8+wvIOi9JTdbeH0aiPnJ/nOdnkxeMHSOF7JZcelR+ajrnCQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: KU7CNhKtoPMg1Uy1dLkrkCSGyZdALVMhd6AvApYMv/4d8O0HQbuHR8Nlps4cJEt0DrmfXCYctZBVjbFLgG4sBg==
-length: 1382
+edSignature: yAqL0kWql89YkM/l3BhQXjST51mM6BN/XQ9VoZy7wfCSZoNHSgbMbZ8IH2r5hPHp7Mm/otL2/X8U95ex0JcoAA==
+length: 1497
 -->
