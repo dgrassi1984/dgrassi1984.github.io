@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.8</title>
-      <pubDate>Tue, 15 Dec 2026 08:33:49 +0000</pubDate>
-      <sparkle:version>2388</sparkle:version>
-      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+      <title>SHAFT 1.0.9</title>
+      <pubDate>Tue, 15 Dec 2026 08:43:25 +0000</pubDate>
+      <sparkle:version>2391</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Print documents from the apps. Instances can print on your printers too, once you switch Printing on for them under Access.</li><li>Artifacts: Open in Browser, and downloads from an artifact save in the app.</li></ul><p>The server and the apps both changed: update the server, then the apps.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.8">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.8.dmg" length="23380557" type="application/octet-stream" sparkle:edSignature="xre9mYXqWt/HgosjMdZWFx4j4qmCJuiidyEfZwZT5FOn9R27vkFKQKjYoJ+vsIvNfiLYglVdjrlNAaK2M14eBw=="></enclosure>
+      <description><![CDATA[<ul><li>Google Chat: an instance can send a Chat message for you when you ask it to; otherwise it shows you a draft card.</li><li>WhatsApp: an instance can prepare a draft for you to send.</li></ul><p>The server, the instances&apos; template and the apps changed: update the server, then the apps.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.9">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.9.dmg" length="23040674" type="application/octet-stream" sparkle:edSignature="tX5mKAOskkGb65+hNUavOJym2596SzsSizbD4dGGl6ao30WRyqyMSgEyPajUKVPJlkmSWyAOdfaOjxZwabpMCg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: vOnmgMPduKOO8kz2YB1arjAyHvCrrJ73gPBL53VrQKvNxcnfUDeNUFW7Xpy6PqvPICF9BP2itZHP7zv9S4p2CQ==
-length: 1433
+edSignature: be8LB0oiq84adYNJ4kxJd+/mFqAbbFywnMB6boM8euPz4JMl2ut0KOA1FLvSIxCZbu2O56Cu2yUCjmDdpb5SDQ==
+length: 1431
 -->
