@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.10</title>
-      <pubDate>Tue, 15 Dec 2026 09:25:19 +0000</pubDate>
-      <sparkle:version>2393</sparkle:version>
-      <sparkle:shortVersionString>1.0.10</sparkle:shortVersionString>
+      <title>SHAFT 1.0.11</title>
+      <pubDate>Tue, 15 Dec 2026 11:31:50 +0000</pubDate>
+      <sparkle:version>2396</sparkle:version>
+      <sparkle:shortVersionString>1.0.11</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Printing: choose which printers each instance may use, under Access. An instance can now print on an allowed printer without being refused.</li></ul><p>The server and the apps both changed: update the server, then the apps.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.10">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.10.dmg" length="23527837" type="application/octet-stream" sparkle:edSignature="DAOYVFRUFYmXfm6A2bZo79evY76Mk/psYgZr56QI0c2jFkL6THbjH4HgCIiCup7pp+HpqMbjbgVLnPIfYJYHBw=="></enclosure>
+      <description><![CDATA[<ul><li>Voice: an instance speaks with the same voice on the Mac, the iPhone and the Apple Watch.</li></ul><p>Only the apps changed: update the apps; the server needs nothing.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.11">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.11.dmg" length="23603288" type="application/octet-stream" sparkle:edSignature="+CNDn9pN6U460WNV/mXPb31pr2akeloufr09H9TLdHaqktCq9SQySLr/earodPIu0gWWdaehJ67AHdbGG2ZAAQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 7xPKkoF/BScXGJRjxmd0dXMt7AiP/lnxBxwj27v4WYpZ5w/OI1fOLeIF5SVNTQhewdaK2CpBS8vhaQmzhtY2Bw==
-length: 1369
+edSignature: 2s+525K6UW5ymULQRVQyp0muHkoiOdAoyXeGVoIOWICTvRzNW/GwMce+2XT6GDFaWKuOKIXhZltman5pUNEDAA==
+length: 1313
 -->
