@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.21</title>
-      <pubDate>Wed, 16 Dec 2026 09:04:06 +0000</pubDate>
-      <sparkle:version>2446</sparkle:version>
-      <sparkle:shortVersionString>1.0.21</sparkle:shortVersionString>
+      <title>SHAFT 1.0.22</title>
+      <pubDate>Wed, 16 Dec 2026 10:17:09 +0000</pubDate>
+      <sparkle:version>2448</sparkle:version>
+      <sparkle:shortVersionString>1.0.22</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>An instance with browser access can open a page in a background tab of your browser to read it (browser extension 0.2.0, shipped with the Mac app).</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.21">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.21.dmg" length="24080500" type="application/octet-stream" sparkle:edSignature="BK/+t4+HIkf3gIXghuz7qQuUbMq4WkkuxK6RmD7B5ee+2kZIN2g+JdQQXAki8PL2q72b99GGgVbZOxh0MMMeDg=="></enclosure>
+      <description><![CDATA[<ul><li>Unread: a link to a document in a reply opens it in the app (Command-click on the Mac pops it out), instead of an error from Finder.</li></ul><p>Only the apps changed: update the apps; the server needs nothing.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.22">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.22.dmg" length="24097257" type="application/octet-stream" sparkle:edSignature="DLJrq8uoeF/O+b/+y9F3Vd0a2E6v7Dh45GxWjkqdhijnrcJC5QMRCpR4AKeogmoI59Qj9+NKiWXLPlnlH+PLDg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: EnylQ1jSBuK8UhLBfy3OZjxr1S5q5NLPyihcPwEpWdrqySydVEnHG6UKEK+qO6SyCXMMWAC+tcuHxzBsbh9UBg==
-length: 1343
+edSignature: bNUBJ7MMrRx6KFZ5Jc6eqWy2S2SzDhR1ghd3hWPKpDG/Y5IATt363wOL2fwciZmy6gwnHKw33b8GXLKcbp69BA==
+length: 1356
 -->
