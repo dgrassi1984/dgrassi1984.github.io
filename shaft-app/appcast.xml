@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.27</title>
-      <pubDate>Wed, 16 Dec 2026 11:43:12 +0000</pubDate>
-      <sparkle:version>2468</sparkle:version>
-      <sparkle:shortVersionString>1.0.27</sparkle:shortVersionString>
+      <title>SHAFT 1.0.28</title>
+      <pubDate>Wed, 16 Dec 2026 16:24:24 +0000</pubDate>
+      <sparkle:version>2470</sparkle:version>
+      <sparkle:shortVersionString>1.0.28</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Contacts lists people, each with the chats between your instance and theirs. Those chats are read-only: you only approve or stop messages the check held. Contacts have a Person field.</li><li>Empty screens (Unread, Waiting, Reminders and others) are centred.</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.27">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.27.dmg" length="24104120" type="application/octet-stream" sparkle:edSignature="/NCJmYgg5Qj1rWh4y6i1BQcDO6eHTgcDikdFaF/Tj2dfFJlUyaurqvy++kYdWH98+9k6x6iWMN3h15sr0hRkCA=="></enclosure>
+      <description><![CDATA[<ul><li>Documents save themselves as you type: there is no Save button. If the instance changes the same document meanwhile, both edits are kept and merged instead of one overwriting the other.</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.28">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.28.dmg" length="24174589" type="application/octet-stream" sparkle:edSignature="kMMcNHZ66p9nS4fSyIGSvtalmUpni2U5mCgMc5PmSLAh/PiIR5IUink/quFCwl8LLW9Nx6fLfbvy/HRkyBswBA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 6wx0+Vecl27NjjCorYQVY+Lfo9r4xyL7ih7ZW3RfvpeyZ7kDRRQf0nuWuhvVOO3daSww1yrqormhn4XqQyMgDg==
-length: 1454
+edSignature: m/8wwxvTKKpBFALQiF78F6s5lbjsYizZVcF3fHK8PqDH4es/fPQ6c5mIEc0AqO2NHoQCnmm2UGoeFjRHk8KOCQ==
+length: 1381
 -->
