@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.26</title>
-      <pubDate>Wed, 16 Dec 2026 11:17:03 +0000</pubDate>
-      <sparkle:version>2462</sparkle:version>
-      <sparkle:shortVersionString>1.0.26</sparkle:shortVersionString>
+      <title>SHAFT 1.0.27</title>
+      <pubDate>Wed, 16 Dec 2026 11:43:12 +0000</pubDate>
+      <sparkle:version>2468</sparkle:version>
+      <sparkle:shortVersionString>1.0.27</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>A pinned artifact or document opens over the whole page in the apps, with pop out and close.</li></ul><p>Only the apps changed: update the apps; the server needs nothing.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.26">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.26.dmg" length="24134720" type="application/octet-stream" sparkle:edSignature="r/TMS8ME1+VB6kGIKw46UC0LTgN4ULgc3LAfKaqcXIykYA/dZIuVsO59DPt2ZJZmJc62SF47LAVn2wz/APvhCg=="></enclosure>
+      <description><![CDATA[<ul><li>Contacts lists people, each with the chats between your instance and theirs. Those chats are read-only: you only approve or stop messages the check held. Contacts have a Person field.</li><li>Empty screens (Unread, Waiting, Reminders and others) are centred.</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.27">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.27.dmg" length="24104120" type="application/octet-stream" sparkle:edSignature="/NCJmYgg5Qj1rWh4y6i1BQcDO6eHTgcDikdFaF/Tj2dfFJlUyaurqvy++kYdWH98+9k6x6iWMN3h15sr0hRkCA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: IJUZ7A6OBqvm1/iEKFGWVBRbu9fpb4STbcX81lRke4BxXtX8Eq4St1pBhTFVXsnQ/GMYxP4zt3q2VyRig0omCg==
-length: 1316
+edSignature: 6wx0+Vecl27NjjCorYQVY+Lfo9r4xyL7ih7ZW3RfvpeyZ7kDRRQf0nuWuhvVOO3daSww1yrqormhn4XqQyMgDg==
+length: 1454
 -->
