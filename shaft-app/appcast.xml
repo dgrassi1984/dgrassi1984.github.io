@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.17</title>
-      <pubDate>Tue, 15 Dec 2026 15:50:07 +0000</pubDate>
-      <sparkle:version>2421</sparkle:version>
-      <sparkle:shortVersionString>1.0.17</sparkle:shortVersionString>
+      <title>SHAFT 1.0.19</title>
+      <pubDate>Wed, 16 Dec 2026 08:28:00 +0000</pubDate>
+      <sparkle:version>2439</sparkle:version>
+      <sparkle:shortVersionString>1.0.19</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>iPad in landscape: a denser sidebar, contacts open where they should, pop outs fill the screen, and there is a single Done.</li></ul><p>Only the apps changed: update the apps; the server needs nothing.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.17">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.17.dmg" length="23815552" type="application/octet-stream" sparkle:edSignature="c/NzWVZa34b8MLkRGG+EGP2z1MQfIn1RXHxGpuglZkYL4pNK4yo/cool3j3xvk7nG97t9GsDquZ82YiQgPKoAQ=="></enclosure>
+      <description><![CDATA[<ul><li>Voice mode: pressing Mute right after you speak no longer loses what you said; the instance still gets it and replies.</li><li>Mac: Command-click on a document or artifact link opens it in its own window.</li><li>Comments on an artifact go to that artifact&apos;s own thread.</li><li>Dictation: the clean-up wait scales with how long you spoke, so long dictations are not cut short.</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.19">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.19.dmg" length="23866755" type="application/octet-stream" sparkle:edSignature="rcoDucaRxvaw47GJS/CAmNEqiYF+HtCk5qjsvL8FTaZvOR1X7UMqTqZevV8dSDEOTgAd4ak1WgnSC9RjLVxmBw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: rU44amgntmVPtl8CUchOFRAfGOHDcJpcTHXeo9xlGVHXMT4ZOF0BXQLGYYNZCBe52irbt8KlrUoYNUE1T51sBQ==
-length: 1347
+edSignature: jMXLJGVDk0UUv650FEceCJD6JsHKyfc6DX33Ch0xnBBjRyfX16zE44IOor3CSDOSEaUIBlUSYxoJel3FGaEYCg==
+length: 1578
 -->
