@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.20</title>
-      <pubDate>Wed, 16 Dec 2026 08:42:10 +0000</pubDate>
-      <sparkle:version>2442</sparkle:version>
-      <sparkle:shortVersionString>1.0.20</sparkle:shortVersionString>
+      <title>SHAFT 1.0.21</title>
+      <pubDate>Wed, 16 Dec 2026 09:04:06 +0000</pubDate>
+      <sparkle:version>2446</sparkle:version>
+      <sparkle:shortVersionString>1.0.21</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>An Unread row in the sidebar lists every reply you have not read yet, across instances and threads, with Mark All.</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.20">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.20.dmg" length="24079743" type="application/octet-stream" sparkle:edSignature="1eaju/V2iWJVTkIAM91zoelPrxpPH/ZOiHSF26IiwM6R4l72SS4PmH4ydGUKHlPElLRg9wC52COwo9YEKgTtDA=="></enclosure>
+      <description><![CDATA[<ul><li>An instance with browser access can open a page in a background tab of your browser to read it (browser extension 0.2.0, shipped with the Mac app).</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.21">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.21.dmg" length="24080500" type="application/octet-stream" sparkle:edSignature="BK/+t4+HIkf3gIXghuz7qQuUbMq4WkkuxK6RmD7B5ee+2kZIN2g+JdQQXAki8PL2q72b99GGgVbZOxh0MMMeDg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: wEpWLQHWWGnb+p0nci/P4jN8J8qya+GT5AVgKmfONQSROLX77fQkv/NfyNhssF5Mt8spcCTD9fylffZBOP7tBA==
-length: 1310
+edSignature: EnylQ1jSBuK8UhLBfy3OZjxr1S5q5NLPyihcPwEpWdrqySydVEnHG6UKEK+qO6SyCXMMWAC+tcuHxzBsbh9UBg==
+length: 1343
 -->
