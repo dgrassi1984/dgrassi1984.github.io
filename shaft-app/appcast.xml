@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.34</title>
-      <pubDate>Thu, 17 Dec 2026 11:53:07 +0000</pubDate>
-      <sparkle:version>2501</sparkle:version>
-      <sparkle:shortVersionString>1.0.34</sparkle:shortVersionString>
+      <title>SHAFT 1.0.35</title>
+      <pubDate>Thu, 17 Dec 2026 13:04:51 +0000</pubDate>
+      <sparkle:version>2503</sparkle:version>
+      <sparkle:shortVersionString>1.0.35</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>SHAFT Desk for Android: a spare Android phone on its charger becomes a desk screen for SHAFT. It shows your instances and what waits for you, answers approvals and choice questions, talks to an instance by push-to-talk and records meetings at the desk. Pair it from the Mac: the pairing link now also shows as a QR code.</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.34">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.34.dmg" length="24489057" type="application/octet-stream" sparkle:edSignature="7wwi11Ck9JuAqHDpV/qU9caRgkuZvXMzwr7SidKFQr8u3hPkA2qyyD8TO71cRNAmCabtyCB/8s5KgNPcLBu4DA=="></enclosure>
+      <description><![CDATA[<ul><li>SHAFT Desk for Android: Scan the code no longer crashes the app; if the scanner cannot start, it says so and offers pasting the link instead.</li><li>Settings: directions and error messages now name the right pane, Server (it said Services).</li><li>Meetings recorded on the desk app say they came from the Android desk.</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.35">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.35.dmg" length="24489180" type="application/octet-stream" sparkle:edSignature="1Tw8mwp6Z4AC/DXdgLgl/P/G5uKIwOC38fkMDCBaox4HUjhFus2DeoPBV2Z9OdFv8tti3CNhCR52Jv76RMg7DQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: qGtrKnbIWP+I+aqYfYIl20gYxzcnyu+mHYpeGl9Gj1yx91JNTFl7I04kuxGmoQ34OZZ2ZpSJhbwovn8WYS5fCQ==
+edSignature: gvt+jgn+8sVuO5F38xftxpmVoR3pf4476N2Az1lD9wXgSKnBXkMqST3ogm6PzoFGO/RlbWXaxSq3fjKp4aTHDQ==
 length: 1516
 -->
