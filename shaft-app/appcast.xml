@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.33</title>
-      <pubDate>Thu, 17 Dec 2026 11:37:18 +0000</pubDate>
-      <sparkle:version>2495</sparkle:version>
-      <sparkle:shortVersionString>1.0.33</sparkle:shortVersionString>
+      <title>SHAFT 1.0.34</title>
+      <pubDate>Thu, 17 Dec 2026 11:53:07 +0000</pubDate>
+      <sparkle:version>2501</sparkle:version>
+      <sparkle:shortVersionString>1.0.34</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Comment by voice: select text in a document or an artifact and press 🎙 beside Comment to start the comment already dictating (Mac, iPhone, iPad and the web).</li><li>New Thread From Here: start a new thread from any message in a chat; the new thread opens with that message quoted.</li><li>Edit a waiting message: a message still queued for after the current reply, or left for the next cycle, can now be edited as well as cancelled.</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.33">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.33.dmg" length="24486822" type="application/octet-stream" sparkle:edSignature="yhQHgKlTfdDxMVhRnsfKJcJ2uXMD1UQNUJ9KVHzvojobuNU55c7QGDGKYEs0nxkdbOITgG+xTVjwTKQYe8VQAw=="></enclosure>
+      <description><![CDATA[<ul><li>SHAFT Desk for Android: a spare Android phone on its charger becomes a desk screen for SHAFT. It shows your instances and what waits for you, answers approvals and choice questions, talks to an instance by push-to-talk and records meetings at the desk. Pair it from the Mac: the pairing link now also shows as a QR code.</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.34">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.34.dmg" length="24489057" type="application/octet-stream" sparkle:edSignature="7wwi11Ck9JuAqHDpV/qU9caRgkuZvXMzwr7SidKFQr8u3hPkA2qyyD8TO71cRNAmCabtyCB/8s5KgNPcLBu4DA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: wxBmX+hFh5lpFMKjlzurpP0F20uxLKDJThR1higWxRUAHFeBtmMpqKU1jzY/STc/smHFtwFeloMCRHu2oiL/CQ==
-length: 1632
+edSignature: qGtrKnbIWP+I+aqYfYIl20gYxzcnyu+mHYpeGl9Gj1yx91JNTFl7I04kuxGmoQ34OZZ2ZpSJhbwovn8WYS5fCQ==
+length: 1516
 -->
