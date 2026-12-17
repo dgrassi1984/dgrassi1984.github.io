@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.31</title>
-      <pubDate>Thu, 17 Dec 2026 09:46:58 +0000</pubDate>
-      <sparkle:version>2485</sparkle:version>
-      <sparkle:shortVersionString>1.0.31</sparkle:shortVersionString>
+      <title>SHAFT 1.0.33</title>
+      <pubDate>Thu, 17 Dec 2026 11:37:18 +0000</pubDate>
+      <sparkle:version>2495</sparkle:version>
+      <sparkle:shortVersionString>1.0.33</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>reMarkable: your instance can send a PDF or EPUB to your reMarkable tablet and read back what you wrote and highlighted on it. Pair the tablet in Settings → reMarkable on the Mac, then switch it on per instance in its Access settings. Off by default.</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.31">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.31.dmg" length="24312851" type="application/octet-stream" sparkle:edSignature="986TCPAvT/6ohdyYuWpgowTJWweQ1QfvEZIcfnVV9SMiaVDyzHXuFOBo78JqW5qqAJ70eBx38h0qcTwD4BqPAw=="></enclosure>
+      <description><![CDATA[<ul><li>Comment by voice: select text in a document or an artifact and press 🎙 beside Comment to start the comment already dictating (Mac, iPhone, iPad and the web).</li><li>New Thread From Here: start a new thread from any message in a chat; the new thread opens with that message quoted.</li><li>Edit a waiting message: a message still queued for after the current reply, or left for the next cycle, can now be edited as well as cancelled.</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.33">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.33.dmg" length="24486822" type="application/octet-stream" sparkle:edSignature="yhQHgKlTfdDxMVhRnsfKJcJ2uXMD1UQNUJ9KVHzvojobuNU55c7QGDGKYEs0nxkdbOITgG+xTVjwTKQYe8VQAw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: EyRXDR/RvgAzAQ9A3K+1ZSXD84N+y3njf5MGH/4nnTDveyExrzTGjLa2kps0lMd1od3Nzzzce8RxAqMeDB6sAA==
-length: 1448
+edSignature: wxBmX+hFh5lpFMKjlzurpP0F20uxLKDJThR1higWxRUAHFeBtmMpqKU1jzY/STc/smHFtwFeloMCRHu2oiL/CQ==
+length: 1632
 -->
