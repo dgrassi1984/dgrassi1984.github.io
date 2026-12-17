@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.40</title>
-      <pubDate>Thu, 17 Dec 2026 15:01:00 +0000</pubDate>
-      <sparkle:version>2530</sparkle:version>
-      <sparkle:shortVersionString>1.0.40</sparkle:shortVersionString>
+      <title>SHAFT 1.0.41</title>
+      <pubDate>Thu, 17 Dec 2026 16:38:28 +0000</pubDate>
+      <sparkle:version>2533</sparkle:version>
+      <sparkle:shortVersionString>1.0.41</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Documents: a table has an options menu, with Fit to Page to make a wide table fit the page width.</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.40">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.40.dmg" length="24820908" type="application/octet-stream" sparkle:edSignature="Ta5Ef+G5raUTVLHWQnWG0GrehcdqIggvCD55aJx9aTUSA3oBSh27j7wOC9xh1dPfVsT8CV0ksN8spb+415V7DA=="></enclosure>
+      <description><![CDATA[<ul><li>iPad: the sidebar keeps its columns in landscape and portrait: footer marks line up with the rows, unread dots and thread times stay aligned, and the composer&apos;s keyboard no longer lifts the footer over the rows.</li></ul><p>Only the apps changed: update the apps.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.41">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.41.dmg" length="24914824" type="application/octet-stream" sparkle:edSignature="XFNRXEmpBGfpQjffmWECvDMsI8Aw9JyIof054Qn2M6wUO1wmQoVtpETH+bbAEh0KXxGAH10yp2BAdFg7SV0YAQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: t4+FYjYGQ3ksU+0LvDkYeh14ZZ2Vf7ZKrFmm2pwpTUYPgv8vEc+XamGZAUNqVVS9+tHMaseD1Ws2VKusBeN3CA==
-length: 1293
+edSignature: q0JUCHN1hGhKVtnMpDMVsUITYNf0af4/6FdBlEKH8NmJ1s7NQzp1SwBgC8piXs0PnOXEvjIcyCLehnXbb2/NBw==
+length: 1414
 -->
