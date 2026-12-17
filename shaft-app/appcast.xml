@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.38</title>
-      <pubDate>Thu, 17 Dec 2026 14:24:46 +0000</pubDate>
-      <sparkle:version>2525</sparkle:version>
-      <sparkle:shortVersionString>1.0.38</sparkle:shortVersionString>
+      <title>SHAFT 1.0.39</title>
+      <pubDate>Thu, 17 Dec 2026 14:45:53 +0000</pubDate>
+      <sparkle:version>2528</sparkle:version>
+      <sparkle:shortVersionString>1.0.39</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Documents: drag a table&apos;s column borders to set their widths. The widths are saved with the document and kept in exports.</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.38">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.38.dmg" length="24787916" type="application/octet-stream" sparkle:edSignature="9LRFP+vSIfvqVcBuNiqxdN7w3E0nOMM6LyenUy+NImzhBOeenu+U/5V7Spj4mX27+1frggROy2GoCxxvsIfHCQ=="></enclosure>
+      <description><![CDATA[<ul><li>Find in documents and artifacts: ⌘F opens a find bar on the open document or artifact page; ⌘G and ⇧⌘G go to the next and previous match.</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.39">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.39.dmg" length="24818686" type="application/octet-stream" sparkle:edSignature="QHe3ebU4hW7Rde8XHZV697N03jJUgyeKSKKhgwizCc6Ni39YDyIBA/gnzObswjXqP2LxxBCLQW0CcPkwRI2eCA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: dOhB6UhauXS4DaYvE7BVaVSUYSAcO78Bj6t7rNbAyBQ+Z+2+FEPPdfJV81l5rzoPGEwk5fwGbjQVyXBSsf9tDw==
-length: 1322
+edSignature: zW7WmqLV9LfE4sNQGZxPlNY7s7ogoJ7vaRaq1cFuvgnYmZVm+NVOPfrK0mAxvTvu9v1ndT58HyqfNut4tCanAw==
+length: 1341
 -->
