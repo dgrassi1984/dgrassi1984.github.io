@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.39</title>
-      <pubDate>Thu, 17 Dec 2026 14:45:53 +0000</pubDate>
-      <sparkle:version>2528</sparkle:version>
-      <sparkle:shortVersionString>1.0.39</sparkle:shortVersionString>
+      <title>SHAFT 1.0.40</title>
+      <pubDate>Thu, 17 Dec 2026 15:01:00 +0000</pubDate>
+      <sparkle:version>2530</sparkle:version>
+      <sparkle:shortVersionString>1.0.40</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Find in documents and artifacts: ⌘F opens a find bar on the open document or artifact page; ⌘G and ⇧⌘G go to the next and previous match.</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.39">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.39.dmg" length="24818686" type="application/octet-stream" sparkle:edSignature="QHe3ebU4hW7Rde8XHZV697N03jJUgyeKSKKhgwizCc6Ni39YDyIBA/gnzObswjXqP2LxxBCLQW0CcPkwRI2eCA=="></enclosure>
+      <description><![CDATA[<ul><li>Documents: a table has an options menu, with Fit to Page to make a wide table fit the page width.</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.40">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.40.dmg" length="24820908" type="application/octet-stream" sparkle:edSignature="Ta5Ef+G5raUTVLHWQnWG0GrehcdqIggvCD55aJx9aTUSA3oBSh27j7wOC9xh1dPfVsT8CV0ksN8spb+415V7DA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: zW7WmqLV9LfE4sNQGZxPlNY7s7ogoJ7vaRaq1cFuvgnYmZVm+NVOPfrK0mAxvTvu9v1ndT58HyqfNut4tCanAw==
-length: 1341
+edSignature: t4+FYjYGQ3ksU+0LvDkYeh14ZZ2Vf7ZKrFmm2pwpTUYPgv8vEc+XamGZAUNqVVS9+tHMaseD1Ws2VKusBeN3CA==
+length: 1293
 -->
