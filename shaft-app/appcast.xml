@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.37</title>
-      <pubDate>Thu, 17 Dec 2026 14:04:07 +0000</pubDate>
-      <sparkle:version>2521</sparkle:version>
-      <sparkle:shortVersionString>1.0.37</sparkle:shortVersionString>
+      <title>SHAFT 1.0.38</title>
+      <pubDate>Thu, 17 Dec 2026 14:24:46 +0000</pubDate>
+      <sparkle:version>2525</sparkle:version>
+      <sparkle:shortVersionString>1.0.38</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Comments: the comment box closes as soon as you press Send. The comment shows as sending; if it fails it stays, with Retry.</li></ul><p>Apps only: update the apps. The server stays at 1.0.36.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.37">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.37.dmg" length="24788279" type="application/octet-stream" sparkle:edSignature="r3q1IPHaZm8oMX9/qt4vR68GfAB4i7GcVT5oT/aKYFXHPqPRFt7ZEotqY9iumxHwJXNnEMJrz8RBFsjf7/lSCA=="></enclosure>
+      <description><![CDATA[<ul><li>Documents: drag a table&apos;s column borders to set their widths. The widths are saved with the document and kept in exports.</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.38">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.38.dmg" length="24787916" type="application/octet-stream" sparkle:edSignature="9LRFP+vSIfvqVcBuNiqxdN7w3E0nOMM6LyenUy+NImzhBOeenu+U/5V7Spj4mX27+1frggROy2GoCxxvsIfHCQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: g6fguKIFBqkV4cbV7ndsIqWAYIX0bY+PLPxxqR0e0xAfNJOXLs6nR2vYAwjL8BFRZjpG0NkswsX4ZwHWSi99Dw==
-length: 1337
+edSignature: dOhB6UhauXS4DaYvE7BVaVSUYSAcO78Bj6t7rNbAyBQ+Z+2+FEPPdfJV81l5rzoPGEwk5fwGbjQVyXBSsf9tDw==
+length: 1322
 -->
