@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.28</title>
-      <pubDate>Wed, 16 Dec 2026 16:24:24 +0000</pubDate>
-      <sparkle:version>2470</sparkle:version>
-      <sparkle:shortVersionString>1.0.28</sparkle:shortVersionString>
+      <title>SHAFT 1.0.30</title>
+      <pubDate>Thu, 17 Dec 2026 08:39:40 +0000</pubDate>
+      <sparkle:version>2477</sparkle:version>
+      <sparkle:shortVersionString>1.0.30</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Documents save themselves as you type: there is no Save button. If the instance changes the same document meanwhile, both edits are kept and merged instead of one overwriting the other.</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.28">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.28.dmg" length="24174589" type="application/octet-stream" sparkle:edSignature="kMMcNHZ66p9nS4fSyIGSvtalmUpni2U5mCgMc5PmSLAh/PiIR5IUink/quFCwl8LLW9Nx6fLfbvy/HRkyBswBA=="></enclosure>
+      <description><![CDATA[<ul><li>Rename an artifact: right-click it in the sidebar on Mac, long-press it on iPhone and iPad, or use &quot;…&quot; inside the artifact. The name stays even when the instance rewrites the page; clear it to get the instance&apos;s title back.</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.30">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.30.dmg" length="24280413" type="application/octet-stream" sparkle:edSignature="evJNzYhGtCgXM58FrKiwKtpidGjLzFV37GNUs3HnxrBjvUOhYzia+dyWl/O5FemDuBz2TZ6uy/yuuk/LAurjDQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: m/8wwxvTKKpBFALQiF78F6s5lbjsYizZVcF3fHK8PqDH4es/fPQ6c5mIEc0AqO2NHoQCnmm2UGoeFjRHk8KOCQ==
-length: 1381
+edSignature: tT6N7wRyhtxtOYfc+rcwMrLGR8W/Bcuej0UIkwdYcDrfHnjEyUKOGtAbuSWhTBnumv13BscCyA1kKdGzTn2xBg==
+length: 1436
 -->
