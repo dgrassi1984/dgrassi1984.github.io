@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.36</title>
-      <pubDate>Thu, 17 Dec 2026 13:54:45 +0000</pubDate>
-      <sparkle:version>2519</sparkle:version>
-      <sparkle:shortVersionString>1.0.36</sparkle:shortVersionString>
+      <title>SHAFT 1.0.37</title>
+      <pubDate>Thu, 17 Dec 2026 14:04:07 +0000</pubDate>
+      <sparkle:version>2521</sparkle:version>
+      <sparkle:shortVersionString>1.0.37</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Reactions: you and your instance can react to messages with an emoji. Reactions never send a notification.</li><li>Meetings: Download Transcript… saves a meeting&apos;s transcript as a plain .txt file.</li><li>Co-work on the Mac: tap the Talk key (⌥Space) to start listening and tap again to send; holding it still sends when you let go.</li><li>Documents: a document pinned in the sidebar pops out like every other document view.</li><li>iPhone and iPad: a narrow document toolbar (iPad in portrait) keeps its ⋯ menu.</li><li>Google Chat drafts: when Send fails, you see Google&apos;s own error instead of &quot;conversation is not visible to you&quot;.</li><li>SHAFT Desk for Android: tap to talk, tap again to send (it was hold to talk).</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.36">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.36.dmg" length="24745333" type="application/octet-stream" sparkle:edSignature="lDjF2S4PjEUmafDAXMdnqzVCzZnXyrSc31ufqrsVPD4JD/su13/tIPFKMyy2IGjDEmqf5WQYGxaHNCEkLotnAQ=="></enclosure>
+      <description><![CDATA[<ul><li>Comments: the comment box closes as soon as you press Send. The comment shows as sending; if it fails it stays, with Retry.</li></ul><p>Apps only: update the apps. The server stays at 1.0.36.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.37">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.37.dmg" length="24788279" type="application/octet-stream" sparkle:edSignature="r3q1IPHaZm8oMX9/qt4vR68GfAB4i7GcVT5oT/aKYFXHPqPRFt7ZEotqY9iumxHwJXNnEMJrz8RBFsjf7/lSCA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: lyaJeMdvYpNmUp97GgNnVHYfw1q9fSwbkOR/9EvExt+3p6AGFzoJbRKRwLgM5B5Cq2GfMxDhXaZ0NTvHVEDEDA==
-length: 1942
+edSignature: g6fguKIFBqkV4cbV7ndsIqWAYIX0bY+PLPxxqR0e0xAfNJOXLs6nR2vYAwjL8BFRZjpG0NkswsX4ZwHWSi99Dw==
+length: 1337
 -->
