@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.48</title>
-      <pubDate>Fri, 18 Dec 2026 10:10:08 +0000</pubDate>
-      <sparkle:version>2576</sparkle:version>
-      <sparkle:shortVersionString>1.0.48</sparkle:shortVersionString>
+      <title>SHAFT 1.0.49</title>
+      <pubDate>Fri, 18 Dec 2026 10:32:59 +0000</pubDate>
+      <sparkle:version>2578</sparkle:version>
+      <sparkle:shortVersionString>1.0.49</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Mac: a click with the middle mouse button on a tab closes it, pinned tabs too. It asks first when the tab holds edits not saved or suggestions not sent. Shift-Command-T reopens it.</li></ul><p>Only the Mac app changed: the server, iPhone and iPad need no update.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.48">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.48.dmg" length="25558739" type="application/octet-stream" sparkle:edSignature="f7d8S5Q73mZMU/I74+3Bb7YQWijfWPuZWuZENUvNPvUYl3hULIk80GIImJqfKSN/AK/TEAQVooltSKJHn49ADw=="></enclosure>
+      <description><![CDATA[<ul><li>A fork icon, beside Copy and Reply, starts a new thread from that message. Until now this was only in the right-click or long-press menu.</li><li>Mac: it shows on every message with text, yours and the instance&apos;s, while the pointer is over it.</li><li>iPhone and iPad: it is always in view under the last answer and under a question waiting for you. For other messages, press and hold and choose New Thread From Here.</li></ul><p>Only the apps changed: the server needs no update.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.49">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.49.dmg" length="25563623" type="application/octet-stream" sparkle:edSignature="HXg6uze9nhpwFtiPOrvdHsscZmJArP4JemFJ3EBpmTnDBuP/iN9EuVszzw4bPmT8Te6O1dffW+WqaB9enXMHAA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: T++3WQKe/Qf86QEmv9irjamxAPEExHc+pYsqtor2i/3ol38SO4YFuDHp+q+VyTDKEEWz6Iz9cJdfrvktFX+eCw==
-length: 1408
+edSignature: WGQH7YuWPjCx4Y7Rdy55J14Tbgpiuw6cPgdhi+QNBMag+clWjjoZcrWs9TrgAqeYGH9TIRUQIq8WMs/bUXbcBg==
+length: 1631
 -->
