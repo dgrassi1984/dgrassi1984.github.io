@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.46</title>
-      <pubDate>Fri, 18 Dec 2026 09:06:16 +0000</pubDate>
-      <sparkle:version>2559</sparkle:version>
-      <sparkle:shortVersionString>1.0.46</sparkle:shortVersionString>
+      <title>SHAFT 1.0.47</title>
+      <pubDate>Fri, 18 Dec 2026 09:52:52 +0000</pubDate>
+      <sparkle:version>2574</sparkle:version>
+      <sparkle:shortVersionString>1.0.47</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Mac: documents, artifacts and meetings open in tabs, with the chat always in the first one. Command-click opens a tab behind, Option-click a window of its own.</li><li>Mac: split view. Drag a tab onto a side of the page, or press Option-Command-\, to keep the chat beside a document. Links in the chat then open on the document&apos;s side.</li><li>Mac: Command-T finds a chat, document, artifact or meeting by name. Command-W, Shift-Command-T, Command-1 to 9 and Control-Tab work as in a browser. Talk is now Option-Command-T.</li><li>Mac: pin tabs, drag them to reorder or out into a window, and find them again at the next launch. A dot marks a tab that changed while you were elsewhere.</li><li>Mac: closing a tab, the window or the app asks first when edits are not saved or suggestions are not sent.</li><li>Mac: drag chat attachments out of the app, and download from the file preview.</li></ul><p>Server changed too: until it is updated, the dot can miss a comment edited on a document.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.46">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.46.dmg" length="25528518" type="application/octet-stream" sparkle:edSignature="Y4naYhMgbTpn1RvXB7VysD5OzHDoPACBoe86zZn33sar9fzFt8e0ThIYI9uNBMfkQTCbqsxMMXhBLjs7wsFCCw=="></enclosure>
+      <description><![CDATA[<ul><li>iPhone, iPad, Mac: Unread shows the files that come with a message, pictures as previews, and they open with a tap.</li><li>A message no longer shows the paths of its files in its text, in the apps, on the web, on Telegram and in notifications.</li><li>A picture in a chat opens wherever you tap it: a tall one had empty margins beside it that did nothing.</li><li>Google Chat: a new option, off by default, opens each message an instance sends with [Sent by &lt;name&gt;], so people know who wrote it. Turn it on in the instance&apos;s settings: Access, the Google account, Say who sent it (it appears when Chat drafts you send is on).</li><li>Mail: an attachment that Apple Mail sent without its contents is now refused with the reason, instead of being saved as a broken file. Needs the server update.</li></ul><p>Server and apps changed: update the apps first. Until the server is updated, Unread still shows paths instead of files.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.47">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.47.dmg" length="25551856" type="application/octet-stream" sparkle:edSignature="FkDtMX11dYC8EW3Yi5hCBVfTww0M0hrmcnXNDQTtuK5Bt29ZDPFaMwMdVPZ9D8S5gdMZ1c16eclz6uk4XvyMDw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FBmvvB9xC+/tKgfJ8tLHl23PslT5nxjvZnqx1xVBHXyEfrdGrejniNCaebCvDHGFT4hyGLDTXzLvXf6SX24nDQ==
-length: 2140
+edSignature: We/X4sGmqtNQZ9aOhqFKjBJJWA0x76UDw3UEZV5NTKj5fU15Lm1UgWOhHnUOM9Ra8f66m7YEkXtyjyxc9VnKDw==
+length: 2082
 -->
