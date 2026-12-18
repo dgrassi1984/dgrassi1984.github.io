@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.60</title>
-      <pubDate>Fri, 18 Dec 2026 15:47:05 +0000</pubDate>
-      <sparkle:version>2642</sparkle:version>
-      <sparkle:shortVersionString>1.0.60</sparkle:shortVersionString>
+      <title>SHAFT 1.0.61</title>
+      <pubDate>Fri, 18 Dec 2026 15:53:21 +0000</pubDate>
+      <sparkle:version>2644</sparkle:version>
+      <sparkle:shortVersionString>1.0.61</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>What you write takes the whole width of the message field again. The + button, the model&apos;s name, the microphone and Send have a row of their own under it, on the Mac, iPhone and iPad.</li><li>The model&apos;s name now shows on the iPhone too: tap it to choose another model.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.60">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.60.dmg" length="26714045" type="application/octet-stream" sparkle:edSignature="ZTdpGrUc/wme+S69ce1RfRejuSAKWXNIPrNgdel7c7/C0nO9YOIgdit881VNPp4Rmrn/wTbJOn9QusyrbdkHDA=="></enclosure>
+      <description><![CDATA[<ul><li>Mac: press Esc while Co-work listens with the Talk key to cancel. What you said is discarded and nothing is sent. It works from any app, whether you hold the key or tapped it once.</li><li>When Co-work is not listening with the Talk key, Esc goes to the app you are using, as before.</li></ul><p>Only the Mac app changed: the server, iPhone and iPad need no update.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.61">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.61.dmg" length="26634146" type="application/octet-stream" sparkle:edSignature="KfAWWHxyUNxAhsCSzNj1kUp9Fky71LdG5kjywYM2R/ZUr2repxnWS6/SE7OavMu4lVfh5YxeCLJTHm7eptRCAw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: RMlIAgwJYGZzIwdt8KvnSxUiZy9l5HaI/MQBElmN53uRDoUoxlT5+eb7BJpxybWC2xZnyOeZPK4tqqeuXciyDA==
-length: 1431
+edSignature: rKosTsRDN+3qeju7srIEId94HVme+dWfzMLGjbOesYukIaayhn9GsTeTA/vG3dA5MSGWf2+5foAjAJkcm7n2Bw==
+length: 1511
 -->
