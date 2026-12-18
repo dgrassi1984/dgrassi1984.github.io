@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.56</title>
-      <pubDate>Fri, 18 Dec 2026 13:54:37 +0000</pubDate>
-      <sparkle:version>2621</sparkle:version>
-      <sparkle:shortVersionString>1.0.56</sparkle:shortVersionString>
+      <title>SHAFT 1.0.57</title>
+      <pubDate>Fri, 18 Dec 2026 14:02:50 +0000</pubDate>
+      <sparkle:version>2630</sparkle:version>
+      <sparkle:shortVersionString>1.0.57</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Mac: Calendar, Unread, Waiting for You, Contacts, Meetings, Reminders and Approvals open in tabs too. Command-click one in the sidebar for a tab behind, choose Open in New Tab in its menu, or pick it with Command-T. Put one beside the chat as you do with a document.</li><li>Mac: resting the pointer on a tab shows its title at once, so pinned tabs can be told apart.</li><li>Mac: Change Icon… in a tab&apos;s menu gives it an icon and a color from a set, so pinned tabs of the same kind no longer look alike.</li></ul><p>The server needs no update, and there is nothing new to see on iPhone and iPad.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.56">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.56.dmg" length="26705798" type="application/octet-stream" sparkle:edSignature="e9TMEv5QVqTOQTO3YAsywKGmICoekCosovtEYOaJgDHA3btl3tiWq7w33urmOkcgc5kKuuf4kd1kFReg0uN1AQ=="></enclosure>
+      <description><![CDATA[<ul><li>Instances can now organise your reMarkable, not only send to it: make folders, move documents, and rename documents and folders.</li><li>A new version can take the old one&apos;s place, with the same name in the same folder, so V1, V2 and V3 no longer pile up.</li><li>What an instance deletes goes to the tablet&apos;s trash, where you can restore it with everything you wrote on it.</li><li>It tidies what it sent you. It is told to move or delete your other documents only when you ask.</li></ul><p>This needs the server to run this version, and reMarkable to be on for the instance in its Access settings.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.57">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.57.dmg" length="26705762" type="application/octet-stream" sparkle:edSignature="cLP3zMp5/TpMT8fYtOerGq3pS7ZQTvsWRcSq+IFKVohBnknrNG28j8bxihx4haBJzeq35W+PU2Vum8o9FNhGDQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: AEYJefhqSDBRTQPscXhBTw15SN6v1aVDRyZigpAjZlH83E3xGVKL7892FBf/Z1smJNTXhLRB1nWhkEuLoKm/AQ==
-length: 1749
+edSignature: nJn2rrvWwPKi1+n2AJKz8GSmScTAdQoAIbmfk8x1Y+JwdhttlCFPfKAf5akws/ki9kxSxvlEWt1MWwZLAowIBw==
+length: 1755
 -->
