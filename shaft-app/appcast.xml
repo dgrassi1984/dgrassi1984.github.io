@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.64</title>
-      <pubDate>Fri, 18 Dec 2026 16:35:37 +0000</pubDate>
-      <sparkle:version>2701</sparkle:version>
-      <sparkle:shortVersionString>1.0.64</sparkle:shortVersionString>
+      <title>SHAFT 1.0.67</title>
+      <pubDate>Fri, 18 Dec 2026 21:51:44 +0000</pubDate>
+      <sparkle:version>2722</sparkle:version>
+      <sparkle:shortVersionString>1.0.67</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Context, in a group&apos;s menu, holds what all its chats should know: instructions, sources and confirmed decisions. Each chat in the group gets it from its next answer.</li><li>Confirm as Decision, in a message&apos;s menu, saves what was decided for the whole group. You can edit the text first.</li><li>Sources can be a document, an artifact, a file, a path in a shared folder or a link. Adding one gives the instance no new access, and one it can no longer read is marked in every chat of the group.</li><li>Only what you write, add or confirm is in it: nothing is taken from the chats by itself. A chat moved to another group follows that group&apos;s context from its next answer.</li></ul><p>The server, the Mac app and the iPhone and iPad apps change.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.64">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.64.dmg" length="27611184" type="application/octet-stream" sparkle:edSignature="Rv/SOz+tl7ae8Nqs/Ov6FfOn8n1asegwaQdIjw5xOsPqYlB6CThuFx0fLuUUcqXz1/Ts694VzdQPhzu5zwUDAQ=="></enclosure>
+      <description><![CDATA[<ul><li>The dot on an artifact that is new or has changed is now shared. Open the artifact on the Mac and the dot also goes away on the iPhone, the iPad and the web.</li><li>Documents get the same dot, in the sidebar, in the list and on their folders. It stays until you open the latest version. Your own edits never light it.</li><li>In the document list, a document changed in the open chat now shows a ring, because the filled dot means new.</li><li>Dots showing at the moment of the update go away once.</li></ul><p>The server, the Mac app and the iPhone and iPad apps change.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.67">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.67.dmg" length="27700893" type="application/octet-stream" sparkle:edSignature="jwO9UxgW+kN14+9U0Ao3cXmG6FfakgqNw38D5UjTZJ6rf9IKFYNBu+6gWeOTLPoY6/dRKNskYFgyNzSwgLb1CA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: t9VNDsgIuikCbueCL6AiCCKpgaLeIJZgNmWh+dJGih9z0n0z5GeauMfeutYyw34/UF3FI2Wzqja6cQLK9BmSDg==
-length: 1906
+edSignature: 7dU9QHo9noHQVdleBQVPaB5be24Z1YogW7p79o/8wkp8ATQxoXrUcS0qK2o6563k+r8Zo0oIJ9Cy1MRZbGqzCg==
+length: 1718
 -->
