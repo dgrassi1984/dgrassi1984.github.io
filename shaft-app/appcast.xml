@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.50</title>
-      <pubDate>Fri, 18 Dec 2026 10:40:49 +0000</pubDate>
-      <sparkle:version>2581</sparkle:version>
-      <sparkle:shortVersionString>1.0.50</sparkle:shortVersionString>
+      <title>SHAFT 1.0.51</title>
+      <pubDate>Fri, 18 Dec 2026 10:53:04 +0000</pubDate>
+      <sparkle:version>2583</sparkle:version>
+      <sparkle:shortVersionString>1.0.51</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Mac: a thread can have a tab of its own. Command-click it in the sidebar for a tab behind, choose Open in New Tab in its menu, or pick it with Command-T. Going to a thread that has a tab shows that tab, and a dot marks a reply not read.</li><li>Mac: drag a thread&apos;s tab onto a side of the page for two chats side by side. The keyboard, the menus, the sidebar and the side panel follow the one in use.</li><li>Mac: ending a thread in its tab closes the tab. An instance&apos;s main chat stays in the first tab.</li><li>Mac: voice mode stops when its chat goes behind another tab. Since 1.0.46 it kept listening there.</li><li>Mac: in split view, choosing a thread that remembers an artifact no longer ends the split.</li></ul><p>Only the apps changed: the server needs no update. Nothing new to see on iPhone and iPad.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.50">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.50.dmg" length="25631473" type="application/octet-stream" sparkle:edSignature="NxVSZs8VTW727E6LAkjeA3DFCm64zur3Wt/PlB/45ugkkp68B9b2h0emjjisrNrKyOCS0YJ3ZRFMIiehREw3BQ=="></enclosure>
+      <description><![CDATA[<ul><li>Mac: New Thread From Here opens the new thread in a tab of its own, so the chat you started from stays where it is. If you have moved on to something else by then, the tab opens behind.</li></ul><p>Only the Mac app changed: the server, iPhone and iPad need no update.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.51">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.51.dmg" length="25635410" type="application/octet-stream" sparkle:edSignature="CgtXqTNEzTJmEj/SjId0a39OIJaH4PAB9ChdXlBUr5re/6+rt9U7m2YX7XAlgfd8tNGCmENaLrEK4ocnwSedAg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 6V/aM5G073jcfW5nqOhq0tSDHhi0uZtsJyG2tpPTvuaphoCx5NBqJBMkpldVoPr/IdVo1QcURl9hWyAymZ/cAw==
-length: 1968
+edSignature: mX3usR7dTIMkwrgbzoLfZfGl8qzGywonqRenw61TKDU+yk9s1N461ldCTYqTmKSg57vUPiKX9UFsFu8e9XCuBg==
+length: 1413
 -->
