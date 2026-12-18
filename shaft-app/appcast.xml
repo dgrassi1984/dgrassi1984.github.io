@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.63</title>
-      <pubDate>Fri, 18 Dec 2026 16:19:52 +0000</pubDate>
-      <sparkle:version>2690</sparkle:version>
-      <sparkle:shortVersionString>1.0.63</sparkle:shortVersionString>
+      <title>SHAFT 1.0.64</title>
+      <pubDate>Fri, 18 Dec 2026 16:35:37 +0000</pubDate>
+      <sparkle:version>2701</sparkle:version>
+      <sparkle:shortVersionString>1.0.64</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Co-work and voice: an answer now runs beside answers in other chats, up to two at a time. It used to wait for all of them, and they for it.</li><li>Cycles: when you write during a cycle, it pauses after the tool that is running, not after every tool of that step.</li><li>After a cycle: your message no longer waits while the cycle is being measured against the whole history.</li><li>Updates: a server update waits only for an answer being written, not for every open chat to go quiet.</li><li>Start a Cycle and Sleep Now work while a quiet chat is open.</li><li>Telegram: a message sent during a server restart is asked again instead of being lost.</li><li>Mac: files dropped on a chat attach even with another tab open behind it. A picture dragged from a web page attaches, and a folder gets a message instead of a broken file.</li></ul><p>The server and the Mac app change. The iPhone, iPad and Watch apps are rebuilt with the same features as 1.0.62.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.63">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.63.dmg" length="27200645" type="application/octet-stream" sparkle:edSignature="kpm5eKXZvuGD8ExerA5ANwAR8AyCwlmH/OvmAqxbNBhSTlvbW+pi+9RhwEhF/gRY/g1XFzpsZBVAheZY/GV3Bg=="></enclosure>
+      <description><![CDATA[<ul><li>Context, in a group&apos;s menu, holds what all its chats should know: instructions, sources and confirmed decisions. Each chat in the group gets it from its next answer.</li><li>Confirm as Decision, in a message&apos;s menu, saves what was decided for the whole group. You can edit the text first.</li><li>Sources can be a document, an artifact, a file, a path in a shared folder or a link. Adding one gives the instance no new access, and one it can no longer read is marked in every chat of the group.</li><li>Only what you write, add or confirm is in it: nothing is taken from the chats by itself. A chat moved to another group follows that group&apos;s context from its next answer.</li></ul><p>The server, the Mac app and the iPhone and iPad apps change.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.64">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.64.dmg" length="27611184" type="application/octet-stream" sparkle:edSignature="Rv/SOz+tl7ae8Nqs/Ov6FfOn8n1asegwaQdIjw5xOsPqYlB6CThuFx0fLuUUcqXz1/Ts694VzdQPhzu5zwUDAQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: sj6C66q59ylH/eff9R8ZaMPST6zMskgGt19HEErAAmC1bIv6MUXBJqublnCtdIizJ3VOYaA65rrEgYJlHexvDg==
-length: 2101
+edSignature: t9VNDsgIuikCbueCL6AiCCKpgaLeIJZgNmWh+dJGih9z0n0z5GeauMfeutYyw34/UF3FI2Wzqja6cQLK9BmSDg==
+length: 1906
 -->
