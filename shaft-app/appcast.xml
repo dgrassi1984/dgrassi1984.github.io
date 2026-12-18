@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.53</title>
-      <pubDate>Fri, 18 Dec 2026 12:15:57 +0000</pubDate>
-      <sparkle:version>2593</sparkle:version>
-      <sparkle:shortVersionString>1.0.53</sparkle:shortVersionString>
+      <title>SHAFT 1.0.54</title>
+      <pubDate>Fri, 18 Dec 2026 13:21:26 +0000</pubDate>
+      <sparkle:version>2599</sparkle:version>
+      <sparkle:shortVersionString>1.0.54</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>iPhone, iPad and Mac: opening the app shows your last chat and the sidebar right away, even without a connection, and updates them a moment later. Until now every screen started empty and waited for the server.</li><li>Unread opens with its replies already there. Waiting for You, Approvals, Reminders, Calendar, Meetings, Documents, Artifacts, Cycles, Usage and What&apos;s New also start from what they last showed.</li><li>Coming back to a chat no longer downloads it again when nothing changed.</li><li>iPhone: a screen chosen in the menu opens while the menu closes, not after it.</li></ul><p>What the apps keep stays on the device, and goes when you unpair it. Only the apps changed: the server needs no update.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.53">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.53.dmg" length="26107516" type="application/octet-stream" sparkle:edSignature="tvguvq4SyxJBI8Tzl/e3SW1o6UFDYOdKzS5hj4Pz0hgwV1EiRL2lXfLsZ8uOXlipnYBzcNvJX6hvLQQXHfrKDQ=="></enclosure>
+      <description><![CDATA[<ul><li>Give a document the name you want to see: right-click it in the sidebar (hold it on iPhone and iPad), or choose Rename in the Documents list or in the open document&apos;s &quot;…&quot; menu. The sidebar, the Mac tabs and windows, Open Quickly and the list show it on every device.</li><li>Only the name shown changes. The file stays where it is, so links, comments and history keep working. An empty name brings back the file name.</li><li>The web shows the names too.</li><li>The instance is told when you rename one of its documents.</li></ul><p>Rename appears once the server runs this version.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.54">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.54.dmg" length="26198505" type="application/octet-stream" sparkle:edSignature="3ygzTa3n9qlKRwB7sJQy9EpPwt1exUza39t3r5P5bvkFiBYm10K/EX8OgkPxwecoEX2lkv4E4deg8P2hy7L5BQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: OlJv1iBs9r7bcbXME3Vf6Vh0bqgN7vwVmDxZN0BcLxkfVF8DSZ3luRwBXjeYDkYre0hrS6Wx8IFi9a5Mz3hQDQ==
-length: 1863
+edSignature: eiOpiCWqH6brSKABb3QmsuE3UjcmI693K6dLPhlAqwJvoFAyVS0OLUzKT3X2D9ITz09zD2U3rd+6y/qAE/lyDQ==
+length: 1746
 -->
