@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.54</title>
-      <pubDate>Fri, 18 Dec 2026 13:21:26 +0000</pubDate>
-      <sparkle:version>2599</sparkle:version>
-      <sparkle:shortVersionString>1.0.54</sparkle:shortVersionString>
+      <title>SHAFT 1.0.55</title>
+      <pubDate>Fri, 18 Dec 2026 13:44:26 +0000</pubDate>
+      <sparkle:version>2609</sparkle:version>
+      <sparkle:shortVersionString>1.0.55</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Give a document the name you want to see: right-click it in the sidebar (hold it on iPhone and iPad), or choose Rename in the Documents list or in the open document&apos;s &quot;…&quot; menu. The sidebar, the Mac tabs and windows, Open Quickly and the list show it on every device.</li><li>Only the name shown changes. The file stays where it is, so links, comments and history keep working. An empty name brings back the file name.</li><li>The web shows the names too.</li><li>The instance is told when you rename one of its documents.</li></ul><p>Rename appears once the server runs this version.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.54">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.54.dmg" length="26198505" type="application/octet-stream" sparkle:edSignature="3ygzTa3n9qlKRwB7sJQy9EpPwt1exUza39t3r5P5bvkFiBYm10K/EX8OgkPxwecoEX2lkv4E4deg8P2hy7L5BQ=="></enclosure>
+      <description><![CDATA[<ul><li>Choose another model, and how hard it thinks, right in the chat: from the model&apos;s name in the message field, or from + then Model…. It can be for your next message only, or for the whole conversation. Nothing said so far is lost, and the instance&apos;s own model, its cycles and its other chats do not change. The answer says which model wrote it.</li><li>If you write for another model while a reply is running, your message waits and gets a reply of its own.</li><li>One word for putting a thread away: Archive. The confirmation says what happens, Archived threads explains why a meeting&apos;s or a reminder&apos;s thread went there by itself, and nothing is deleted.</li><li>New: Reopen an archived thread and go on from where you left it.</li></ul><p>The model menu and Reopen appear once the server runs this version.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.55">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.55.dmg" length="26483475" type="application/octet-stream" sparkle:edSignature="Z0TmE8rhJRkbEM0DkcG7rPm58NZ8oxXKD9C67K0FCBYR+XgiYxzBVhF1SUMCF1TYNRnUcNjhOc44HRptWy97CQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: eiOpiCWqH6brSKABb3QmsuE3UjcmI693K6dLPhlAqwJvoFAyVS0OLUzKT3X2D9ITz09zD2U3rd+6y/qAE/lyDQ==
-length: 1746
+edSignature: jxhKZ93Bi+/l0jOOcvCssw2N4NYULJBdalAKX9qp9FnOHYaSOkRfS+CXR+0tzlG9/o+JjTETzJnEo/dXBe5VBQ==
+length: 1977
 -->
