@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.59</title>
-      <pubDate>Fri, 18 Dec 2026 15:39:56 +0000</pubDate>
-      <sparkle:version>2640</sparkle:version>
-      <sparkle:shortVersionString>1.0.59</sparkle:shortVersionString>
+      <title>SHAFT 1.0.60</title>
+      <pubDate>Fri, 18 Dec 2026 15:47:05 +0000</pubDate>
+      <sparkle:version>2642</sparkle:version>
+      <sparkle:shortVersionString>1.0.60</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Mac: pressing the wheel on a tab closes that tab. The app could lose track of where the tabs were in the window, and the press then did nothing. It now looks at the moment you press.</li></ul><p>Only the Mac app changed: the server, iPhone and iPad need no update.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.59">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.59.dmg" length="26716935" type="application/octet-stream" sparkle:edSignature="onVylk3eh9hktzUid7AMq/5eG73m6JzWOftV75/amTi8Ru3LCjNZWjPAf6P8EkTLgoKAdquA97PGc1sN8jDgAw=="></enclosure>
+      <description><![CDATA[<ul><li>What you write takes the whole width of the message field again. The + button, the model&apos;s name, the microphone and Send have a row of their own under it, on the Mac, iPhone and iPad.</li><li>The model&apos;s name now shows on the iPhone too: tap it to choose another model.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.60">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.60.dmg" length="26714045" type="application/octet-stream" sparkle:edSignature="ZTdpGrUc/wme+S69ce1RfRejuSAKWXNIPrNgdel7c7/C0nO9YOIgdit881VNPp4Rmrn/wTbJOn9QusyrbdkHDA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: z6xryu/nfon17KyNDPlMjUQ+afb21z6BIHeLlJKNRjiOIywFawX0rj40wOH4tAYkFnbxf5ZDaGUktNdZxqOWBQ==
-length: 1410
+edSignature: RMlIAgwJYGZzIwdt8KvnSxUiZy9l5HaI/MQBElmN53uRDoUoxlT5+eb7BJpxybWC2xZnyOeZPK4tqqeuXciyDA==
+length: 1431
 -->
