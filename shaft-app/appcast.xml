@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.41</title>
-      <pubDate>Thu, 17 Dec 2026 16:38:28 +0000</pubDate>
-      <sparkle:version>2533</sparkle:version>
-      <sparkle:shortVersionString>1.0.41</sparkle:shortVersionString>
+      <title>SHAFT 1.0.44</title>
+      <pubDate>Fri, 18 Dec 2026 08:34:43 +0000</pubDate>
+      <sparkle:version>2546</sparkle:version>
+      <sparkle:shortVersionString>1.0.44</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>iPad: the sidebar keeps its columns in landscape and portrait: footer marks line up with the rows, unread dots and thread times stay aligned, and the composer&apos;s keyboard no longer lifts the footer over the rows.</li></ul><p>Only the apps changed: update the apps.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.41">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.41.dmg" length="24914824" type="application/octet-stream" sparkle:edSignature="XFNRXEmpBGfpQjffmWECvDMsI8Aw9JyIof054Qn2M6wUO1wmQoVtpETH+bbAEh0KXxGAH10yp2BAdFg7SV0YAQ=="></enclosure>
+      <description><![CDATA[<ul><li>Documents: a table an instance writes fits the page from the start, on Mac, iPhone, iPad and the web, in the side panel and in its own window. Documents already written get it too.</li><li>Markdown artifacts: tables fit the page the same way.</li><li>Table menu: Natural Widths is now Automatic Widths.</li></ul><p>Server and apps changed: update both.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.44">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.44.dmg" length="24932209" type="application/octet-stream" sparkle:edSignature="zOPbl9jwrDtCK8BWUzVQRT9PF40ycoeuwHsE1ps7MhV55JbCDztGFwpupOyYABwl29NszTcwx0BVJKp2Oj51Cw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: q0JUCHN1hGhKVtnMpDMVsUITYNf0af4/6FdBlEKH8NmJ1s7NQzp1SwBgC8piXs0PnOXEvjIcyCLehnXbb2/NBw==
-length: 1414
+edSignature: dhGHd6hoWEOw9QUOUM3s+FZdWn/c1Bx4e4uMAluCjtynhpbitD4dlOIsMLOtQadTz1CH53UBLq2+kjbhkEEIAg==
+length: 1498
 -->
