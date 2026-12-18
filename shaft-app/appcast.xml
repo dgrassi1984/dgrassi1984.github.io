@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.61</title>
-      <pubDate>Fri, 18 Dec 2026 15:53:21 +0000</pubDate>
-      <sparkle:version>2644</sparkle:version>
-      <sparkle:shortVersionString>1.0.61</sparkle:shortVersionString>
+      <title>SHAFT 1.0.62</title>
+      <pubDate>Fri, 18 Dec 2026 16:00:12 +0000</pubDate>
+      <sparkle:version>2669</sparkle:version>
+      <sparkle:shortVersionString>1.0.62</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Mac: press Esc while Co-work listens with the Talk key to cancel. What you said is discarded and nothing is sent. It works from any app, whether you hold the key or tapped it once.</li><li>When Co-work is not listening with the Talk key, Esc goes to the app you are using, as before.</li></ul><p>Only the Mac app changed: the server, iPhone and iPad need no update.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.61">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.61.dmg" length="26634146" type="application/octet-stream" sparkle:edSignature="KfAWWHxyUNxAhsCSzNj1kUp9Fky71LdG5kjywYM2R/ZUr2repxnWS6/SE7OavMu4lVfh5YxeCLJTHm7eptRCAw=="></enclosure>
+      <description><![CDATA[<ul><li>Groups: gather an instance&apos;s chats by subject, whatever they began as. Hold the new-chat button and choose New Group, then Move to Group in a chat&apos;s menu, or drop the chat on the group&apos;s name on the Mac and the web. A meeting or a reminder in a group also stays in its own section. Names, order and contents are the same on every device.</li><li>Sidebar sections: Settings, Appearance, Sidebar sections shows or hides Topics, Meetings and Reminders on this device. Their chats move to Other threads, or stay only in their group.</li><li>Google Chat drafts: change the text on the card before you send it. The instance is told what really went out.</li><li>Apple Watch: the answer arrives even when it takes longer than iOS lets the iPhone wait, and a lost confirmation no longer stays on Sending.</li><li>Browser: an instance can open pages in your browser again. The extension now updates itself with the Mac app.</li><li>Artifacts: one Download menu, with PDF or Web Page.</li></ul><p>The server, the Mac app and the iPhone, iPad and Watch apps all change.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.62">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.62.dmg" length="27163159" type="application/octet-stream" sparkle:edSignature="VOt55CD5DSIsSFxmbvycMfwIeLuoCIdaJt86blrE0HlJ65Sn0GRovAtjSn6YWendS7FJWY3c0pcyahk+3viOBQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: rKosTsRDN+3qeju7srIEId94HVme+dWfzMLGjbOesYukIaayhn9GsTeTA/vG3dA5MSGWf2+5foAjAJkcm7n2Bw==
-length: 1511
+edSignature: tdM67ObnBggAYV7NH+Yl6Rs03wUSkfuaq8miNMgHa1uAEZQM25PmQ2QhZXLBztKyKsu7v9/D2H1QQ3SDf1ZIDA==
+length: 2219
 -->
