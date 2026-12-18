@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.57</title>
-      <pubDate>Fri, 18 Dec 2026 14:02:50 +0000</pubDate>
-      <sparkle:version>2630</sparkle:version>
-      <sparkle:shortVersionString>1.0.57</sparkle:shortVersionString>
+      <title>SHAFT 1.0.59</title>
+      <pubDate>Fri, 18 Dec 2026 15:39:56 +0000</pubDate>
+      <sparkle:version>2640</sparkle:version>
+      <sparkle:shortVersionString>1.0.59</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Instances can now organise your reMarkable, not only send to it: make folders, move documents, and rename documents and folders.</li><li>A new version can take the old one&apos;s place, with the same name in the same folder, so V1, V2 and V3 no longer pile up.</li><li>What an instance deletes goes to the tablet&apos;s trash, where you can restore it with everything you wrote on it.</li><li>It tidies what it sent you. It is told to move or delete your other documents only when you ask.</li></ul><p>This needs the server to run this version, and reMarkable to be on for the instance in its Access settings.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.57">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.57.dmg" length="26705762" type="application/octet-stream" sparkle:edSignature="cLP3zMp5/TpMT8fYtOerGq3pS7ZQTvsWRcSq+IFKVohBnknrNG28j8bxihx4haBJzeq35W+PU2Vum8o9FNhGDQ=="></enclosure>
+      <description><![CDATA[<ul><li>Mac: pressing the wheel on a tab closes that tab. The app could lose track of where the tabs were in the window, and the press then did nothing. It now looks at the moment you press.</li></ul><p>Only the Mac app changed: the server, iPhone and iPad need no update.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.59">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.59.dmg" length="26716935" type="application/octet-stream" sparkle:edSignature="onVylk3eh9hktzUid7AMq/5eG73m6JzWOftV75/amTi8Ru3LCjNZWjPAf6P8EkTLgoKAdquA97PGc1sN8jDgAw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: nJn2rrvWwPKi1+n2AJKz8GSmScTAdQoAIbmfk8x1Y+JwdhttlCFPfKAf5akws/ki9kxSxvlEWt1MWwZLAowIBw==
-length: 1755
+edSignature: z6xryu/nfon17KyNDPlMjUQ+afb21z6BIHeLlJKNRjiOIywFawX0rj40wOH4tAYkFnbxf5ZDaGUktNdZxqOWBQ==
+length: 1410
 -->
