@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.51</title>
-      <pubDate>Fri, 18 Dec 2026 10:53:04 +0000</pubDate>
-      <sparkle:version>2583</sparkle:version>
-      <sparkle:shortVersionString>1.0.51</sparkle:shortVersionString>
+      <title>SHAFT 1.0.53</title>
+      <pubDate>Fri, 18 Dec 2026 12:15:57 +0000</pubDate>
+      <sparkle:version>2593</sparkle:version>
+      <sparkle:shortVersionString>1.0.53</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Mac: New Thread From Here opens the new thread in a tab of its own, so the chat you started from stays where it is. If you have moved on to something else by then, the tab opens behind.</li></ul><p>Only the Mac app changed: the server, iPhone and iPad need no update.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.51">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.51.dmg" length="25635410" type="application/octet-stream" sparkle:edSignature="CgtXqTNEzTJmEj/SjId0a39OIJaH4PAB9ChdXlBUr5re/6+rt9U7m2YX7XAlgfd8tNGCmENaLrEK4ocnwSedAg=="></enclosure>
+      <description><![CDATA[<ul><li>iPhone, iPad and Mac: opening the app shows your last chat and the sidebar right away, even without a connection, and updates them a moment later. Until now every screen started empty and waited for the server.</li><li>Unread opens with its replies already there. Waiting for You, Approvals, Reminders, Calendar, Meetings, Documents, Artifacts, Cycles, Usage and What&apos;s New also start from what they last showed.</li><li>Coming back to a chat no longer downloads it again when nothing changed.</li><li>iPhone: a screen chosen in the menu opens while the menu closes, not after it.</li></ul><p>What the apps keep stays on the device, and goes when you unpair it. Only the apps changed: the server needs no update.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.53">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.53.dmg" length="26107516" type="application/octet-stream" sparkle:edSignature="tvguvq4SyxJBI8Tzl/e3SW1o6UFDYOdKzS5hj4Pz0hgwV1EiRL2lXfLsZ8uOXlipnYBzcNvJX6hvLQQXHfrKDQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: mX3usR7dTIMkwrgbzoLfZfGl8qzGywonqRenw61TKDU+yk9s1N461ldCTYqTmKSg57vUPiKX9UFsFu8e9XCuBg==
-length: 1413
+edSignature: OlJv1iBs9r7bcbXME3Vf6Vh0bqgN7vwVmDxZN0BcLxkfVF8DSZ3luRwBXjeYDkYre0hrS6Wx8IFi9a5Mz3hQDQ==
+length: 1863
 -->
