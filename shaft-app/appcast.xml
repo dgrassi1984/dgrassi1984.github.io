@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.62</title>
-      <pubDate>Fri, 18 Dec 2026 16:00:12 +0000</pubDate>
-      <sparkle:version>2669</sparkle:version>
-      <sparkle:shortVersionString>1.0.62</sparkle:shortVersionString>
+      <title>SHAFT 1.0.63</title>
+      <pubDate>Fri, 18 Dec 2026 16:19:52 +0000</pubDate>
+      <sparkle:version>2690</sparkle:version>
+      <sparkle:shortVersionString>1.0.63</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Groups: gather an instance&apos;s chats by subject, whatever they began as. Hold the new-chat button and choose New Group, then Move to Group in a chat&apos;s menu, or drop the chat on the group&apos;s name on the Mac and the web. A meeting or a reminder in a group also stays in its own section. Names, order and contents are the same on every device.</li><li>Sidebar sections: Settings, Appearance, Sidebar sections shows or hides Topics, Meetings and Reminders on this device. Their chats move to Other threads, or stay only in their group.</li><li>Google Chat drafts: change the text on the card before you send it. The instance is told what really went out.</li><li>Apple Watch: the answer arrives even when it takes longer than iOS lets the iPhone wait, and a lost confirmation no longer stays on Sending.</li><li>Browser: an instance can open pages in your browser again. The extension now updates itself with the Mac app.</li><li>Artifacts: one Download menu, with PDF or Web Page.</li></ul><p>The server, the Mac app and the iPhone, iPad and Watch apps all change.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.62">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.62.dmg" length="27163159" type="application/octet-stream" sparkle:edSignature="VOt55CD5DSIsSFxmbvycMfwIeLuoCIdaJt86blrE0HlJ65Sn0GRovAtjSn6YWendS7FJWY3c0pcyahk+3viOBQ=="></enclosure>
+      <description><![CDATA[<ul><li>Co-work and voice: an answer now runs beside answers in other chats, up to two at a time. It used to wait for all of them, and they for it.</li><li>Cycles: when you write during a cycle, it pauses after the tool that is running, not after every tool of that step.</li><li>After a cycle: your message no longer waits while the cycle is being measured against the whole history.</li><li>Updates: a server update waits only for an answer being written, not for every open chat to go quiet.</li><li>Start a Cycle and Sleep Now work while a quiet chat is open.</li><li>Telegram: a message sent during a server restart is asked again instead of being lost.</li><li>Mac: files dropped on a chat attach even with another tab open behind it. A picture dragged from a web page attaches, and a folder gets a message instead of a broken file.</li></ul><p>The server and the Mac app change. The iPhone, iPad and Watch apps are rebuilt with the same features as 1.0.62.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.63">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.63.dmg" length="27200645" type="application/octet-stream" sparkle:edSignature="kpm5eKXZvuGD8ExerA5ANwAR8AyCwlmH/OvmAqxbNBhSTlvbW+pi+9RhwEhF/gRY/g1XFzpsZBVAheZY/GV3Bg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: tdM67ObnBggAYV7NH+Yl6Rs03wUSkfuaq8miNMgHa1uAEZQM25PmQ2QhZXLBztKyKsu7v9/D2H1QQ3SDf1ZIDA==
-length: 2219
+edSignature: sj6C66q59ylH/eff9R8ZaMPST6zMskgGt19HEErAAmC1bIv6MUXBJqublnCtdIizJ3VOYaA65rrEgYJlHexvDg==
+length: 2101
 -->
