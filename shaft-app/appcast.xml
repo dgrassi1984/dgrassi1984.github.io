@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.47</title>
-      <pubDate>Fri, 18 Dec 2026 09:52:52 +0000</pubDate>
-      <sparkle:version>2574</sparkle:version>
-      <sparkle:shortVersionString>1.0.47</sparkle:shortVersionString>
+      <title>SHAFT 1.0.48</title>
+      <pubDate>Fri, 18 Dec 2026 10:10:08 +0000</pubDate>
+      <sparkle:version>2576</sparkle:version>
+      <sparkle:shortVersionString>1.0.48</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>iPhone, iPad, Mac: Unread shows the files that come with a message, pictures as previews, and they open with a tap.</li><li>A message no longer shows the paths of its files in its text, in the apps, on the web, on Telegram and in notifications.</li><li>A picture in a chat opens wherever you tap it: a tall one had empty margins beside it that did nothing.</li><li>Google Chat: a new option, off by default, opens each message an instance sends with [Sent by &lt;name&gt;], so people know who wrote it. Turn it on in the instance&apos;s settings: Access, the Google account, Say who sent it (it appears when Chat drafts you send is on).</li><li>Mail: an attachment that Apple Mail sent without its contents is now refused with the reason, instead of being saved as a broken file. Needs the server update.</li></ul><p>Server and apps changed: update the apps first. Until the server is updated, Unread still shows paths instead of files.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.47">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.47.dmg" length="25551856" type="application/octet-stream" sparkle:edSignature="FkDtMX11dYC8EW3Yi5hCBVfTww0M0hrmcnXNDQTtuK5Bt29ZDPFaMwMdVPZ9D8S5gdMZ1c16eclz6uk4XvyMDw=="></enclosure>
+      <description><![CDATA[<ul><li>Mac: a click with the middle mouse button on a tab closes it, pinned tabs too. It asks first when the tab holds edits not saved or suggestions not sent. Shift-Command-T reopens it.</li></ul><p>Only the Mac app changed: the server, iPhone and iPad need no update.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.48">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.48.dmg" length="25558739" type="application/octet-stream" sparkle:edSignature="f7d8S5Q73mZMU/I74+3Bb7YQWijfWPuZWuZENUvNPvUYl3hULIk80GIImJqfKSN/AK/TEAQVooltSKJHn49ADw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: We/X4sGmqtNQZ9aOhqFKjBJJWA0x76UDw3UEZV5NTKj5fU15Lm1UgWOhHnUOM9Ra8f66m7YEkXtyjyxc9VnKDw==
-length: 2082
+edSignature: T++3WQKe/Qf86QEmv9irjamxAPEExHc+pYsqtor2i/3ol38SO4YFuDHp+q+VyTDKEEWz6Iz9cJdfrvktFX+eCw==
+length: 1408
 -->
