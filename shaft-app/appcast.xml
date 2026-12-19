@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.68</title>
-      <pubDate>Sat, 19 Dec 2026 11:46:55 +0000</pubDate>
-      <sparkle:version>2725</sparkle:version>
-      <sparkle:shortVersionString>1.0.68</sparkle:shortVersionString>
+      <title>SHAFT 1.0.69</title>
+      <pubDate>Sat, 19 Dec 2026 12:24:42 +0000</pubDate>
+      <sparkle:version>2730</sparkle:version>
+      <sparkle:shortVersionString>1.0.69</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>An instance&apos;s settings have a new Keys section on Mac, iPhone and iPad. Add, replace or delete the keys it uses for online services, such as an API token. Before, this took a terminal command.</li><li>The value goes to the server and is never shown again, in the app or in the chat. Each key is sent only to the addresses you choose.</li><li>A name already in use is replaced only after you confirm. A Google login cannot be replaced from here.</li><li>The setup wizard offers the same step. Instances now point you to Keys instead of asking for a value in chat.</li></ul><p>The server, the Mac app and the iPhone and iPad apps change.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.68">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.68.dmg" length="27898666" type="application/octet-stream" sparkle:edSignature="sPmHqiLFcwdzCtIA9g8iU27QKWEd9rmAYMYFQeZGsHOGFTIm3+nRolguuT0CcybqV9HpP88+MGbL4Eznj7laCQ=="></enclosure>
+      <description><![CDATA[<ul><li>Dates and times are read the way you say them. &quot;gio 24/12 17:00–19:00&quot; is now &quot;giovedì ventiquattro dicembre, dalle diciassette alle diciannove&quot;.</li><li>Common English words inside Italian text are said better, with the server&apos;s voices and with Apple&apos;s.</li><li>A whole English sentence can be read in English by the same server voice. With the Pocket voice this needs an extra model on the server, which is not installed yet.</li><li>The text you see on the screen does not change.</li><li>SHAFT Desk on Android finds Tailscale again during setup.</li></ul><p>The server, the Mac app, the iPhone, iPad and Watch apps and SHAFT Desk for Android change.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.69">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.69.dmg" length="27972995" type="application/octet-stream" sparkle:edSignature="g9MFyoiTOaqGyO5Nbtj/96jHKQtW6wR7kHvBSpNiiQSRsnNCF3ZjhvCL7usYbKlya8ns+bsZkZanGIDug8DlCg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: aRd6+LouLJiwtluf64pFG4mrCkeSNdnL/ak0g75dGb/sR3jIA6CdGWyOsbTa39fpg9gP0cLKgFd4IzBvqxXIBg==
-length: 1786
+edSignature: Dquw232fdc5bd4+Hv8yWHt8zw8wGvQVtfmkbxwS324NdBXjl9g9q9+GNk4AXSvqBiShCAna5LYQ+l6RJP8xkBg==
+length: 1832
 -->
