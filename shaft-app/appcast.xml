@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.70</title>
-      <pubDate>Sat, 19 Dec 2026 19:29:49 +0000</pubDate>
-      <sparkle:version>2740</sparkle:version>
-      <sparkle:shortVersionString>1.0.70</sparkle:shortVersionString>
+      <title>SHAFT 1.0.71</title>
+      <pubDate>Sat, 19 Dec 2026 20:57:50 +0000</pubDate>
+      <sparkle:version>2748</sparkle:version>
+      <sparkle:shortVersionString>1.0.71</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>When you talk to an instance, it gets ready while you are still speaking, so the answer can begin sooner after your last word.</li><li>Your turn ends after about a second and a half of real silence, not two and a half. If a sentence is left hanging, on a word like &quot;and&quot; or &quot;when&quot;, it waits longer.</li><li>In Co-work on the Mac you hear the answer while it is being written, sentence by sentence. If the instance has to look something up first, it can say so at once.</li><li>The clock under an answer now also shows how long the voice took to start.</li></ul><p>The server, the instances, the Mac app and the iPhone and iPad apps change.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.70">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.70.dmg" length="28104442" type="application/octet-stream" sparkle:edSignature="YLwlr5F55AhgoTbq2w4MoxFTXm9Xl1nDNBh1MBePo7yD4tF1tPx7EgbXP36XANmzmYk3OkyB4BP3IaHpLNklAQ=="></enclosure>
+      <description><![CDATA[<ul><li>While Talk is open, the instance&apos;s cycles wait, so an answer no longer waits for one to pause. They go on where they were when you close Talk.</li><li>If nobody speaks for a minute, Talk says it is closing and closes itself.</li><li>The first sentence of an answer is read as soon as it is written, even when the instance then goes on to look something up.</li><li>On iPhone and iPad, Talk has a Photo button. The photo goes with what you say next, and the microphone stays on.</li></ul><p>The server, the instances, the Mac app and the iPhone and iPad apps change.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.71">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.71.dmg" length="28168303" type="application/octet-stream" sparkle:edSignature="To92xLUo1T6sWIYaXGVpywNYpgMuGSGcKMG2XgMkcloBsg70suATAr1uCOox6jjv+06ninDVODzIqoKSfQgbBw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: I3I7UO+Ke74CV43PaMNtgGQ+BeN9Yphdm1q5j/+biMrIpQ0Yxs6HPB5Ydg6WRNJBISMcbBfiv0HYAPQi8WK+AQ==
-length: 1805
+edSignature: Q5SkSxAxLc7D2vepW67MTDiS0TbNjsDjVdsuzwcjeMcyqNE/crFMm/8vVmeoMeN3tm8vfummCQiATA3buUBNAw==
+length: 1716
 -->
