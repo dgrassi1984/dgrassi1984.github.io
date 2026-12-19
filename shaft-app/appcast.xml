@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.71</title>
-      <pubDate>Sat, 19 Dec 2026 20:57:50 +0000</pubDate>
-      <sparkle:version>2748</sparkle:version>
-      <sparkle:shortVersionString>1.0.71</sparkle:shortVersionString>
+      <title>SHAFT 1.0.72</title>
+      <pubDate>Sat, 19 Dec 2026 21:21:15 +0000</pubDate>
+      <sparkle:version>2759</sparkle:version>
+      <sparkle:shortVersionString>1.0.72</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>While Talk is open, the instance&apos;s cycles wait, so an answer no longer waits for one to pause. They go on where they were when you close Talk.</li><li>If nobody speaks for a minute, Talk says it is closing and closes itself.</li><li>The first sentence of an answer is read as soon as it is written, even when the instance then goes on to look something up.</li><li>On iPhone and iPad, Talk has a Photo button. The photo goes with what you say next, and the microphone stays on.</li></ul><p>The server, the instances, the Mac app and the iPhone and iPad apps change.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.71">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.71.dmg" length="28168303" type="application/octet-stream" sparkle:edSignature="To92xLUo1T6sWIYaXGVpywNYpgMuGSGcKMG2XgMkcloBsg70suATAr1uCOox6jjv+06ninDVODzIqoKSfQgbBw=="></enclosure>
+      <description><![CDATA[<ul><li>Waiting for You, on the Home Screen and the Lock Screen, shows approvals, questions and due reminders. Tap a reminder&apos;s circle to complete it without opening the app.</li><li>Instance shows how one of your instances is doing and its last line, with Write, Dictate and Talk.</li><li>Talk, Dictate and Write can also go in Control Center, on the Lock Screen and on the Action button.</li><li>When your Mac cannot be reached, a widget keeps the last answer, dimmed, with its time.</li></ul><p>The server and the iPhone app change. The Mac app has the same version and no new features.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.72">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.72.dmg" length="27985382" type="application/octet-stream" sparkle:edSignature="/3qxLDi+T6qYxZfR18x1yIg2z7egHjf64dJ8UOO115dUNn4ZRMRTxlmqdpGapM5UAx/xDplYjy5N9YujO8dXDw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Q5SkSxAxLc7D2vepW67MTDiS0TbNjsDjVdsuzwcjeMcyqNE/crFMm/8vVmeoMeN3tm8vfummCQiATA3buUBNAw==
-length: 1716
+edSignature: Pi964/WMHi/PV+GloyApOVVAiYL/JFMaClrJeSonJ9vdJ1jITq0Flv/cVKPhZijwjMjZuRbbzOvlISpLzXV9Dg==
+length: 1732
 -->
