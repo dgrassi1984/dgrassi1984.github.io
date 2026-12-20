@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.72</title>
-      <pubDate>Sat, 19 Dec 2026 21:21:15 +0000</pubDate>
-      <sparkle:version>2759</sparkle:version>
-      <sparkle:shortVersionString>1.0.72</sparkle:shortVersionString>
+      <title>SHAFT 1.0.73</title>
+      <pubDate>Sun, 20 Dec 2026 20:34:54 +0000</pubDate>
+      <sparkle:version>2762</sparkle:version>
+      <sparkle:shortVersionString>1.0.73</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Waiting for You, on the Home Screen and the Lock Screen, shows approvals, questions and due reminders. Tap a reminder&apos;s circle to complete it without opening the app.</li><li>Instance shows how one of your instances is doing and its last line, with Write, Dictate and Talk.</li><li>Talk, Dictate and Write can also go in Control Center, on the Lock Screen and on the Action button.</li><li>When your Mac cannot be reached, a widget keeps the last answer, dimmed, with its time.</li></ul><p>The server and the iPhone app change. The Mac app has the same version and no new features.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.72">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.72.dmg" length="27985382" type="application/octet-stream" sparkle:edSignature="/3qxLDi+T6qYxZfR18x1yIg2z7egHjf64dJ8UOO115dUNn4ZRMRTxlmqdpGapM5UAx/xDplYjy5N9YujO8dXDw=="></enclosure>
+      <description><![CDATA[<ul><li>Share photos, documents, links and text from any Mac app to the instance you choose, as iPhone and iPad already could. macOS keeps new Share extensions off: switch on Show SHAFT in the Share menu in Settings → General.</li><li>HEIC photos, shared or attached to a message, now arrive the right way up.</li><li>Sharing more than 10 files, a file over 20 MB or a folder now says why it cannot be sent. Before, SHAFT disappeared from the Share sheet when you picked more than 10 photos.</li></ul><p>The Mac app and the iPhone and iPad apps change. The server has the same version and no new features.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.73">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.73.dmg" length="35791310" type="application/octet-stream" sparkle:edSignature="HireB19OFDpopqixEHzpvT+yTgWeLx6xDCXWyQ5C1Muog5rCgqG+uSIISfJhgaiUIxBxrnMQUHH6DP5ao11nCw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Pi964/WMHi/PV+GloyApOVVAiYL/JFMaClrJeSonJ9vdJ1jITq0Flv/cVKPhZijwjMjZuRbbzOvlISpLzXV9Dg==
-length: 1732
+edSignature: CJ2S7JDwVck+Qw5q2vu4tfg96j0SOdp9vmQ/ubMCezpZhbSuB/N9XfEY0XjWMVuKuagbkEhNQaAc28h9romSBQ==
+length: 1745
 -->
