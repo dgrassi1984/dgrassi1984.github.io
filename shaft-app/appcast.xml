@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.75</title>
-      <pubDate>Mon, 21 Dec 2026 17:17:55 +0000</pubDate>
-      <sparkle:version>2767</sparkle:version>
-      <sparkle:shortVersionString>1.0.75</sparkle:shortVersionString>
+      <title>SHAFT 1.0.76</title>
+      <pubDate>Mon, 21 Dec 2026 18:01:55 +0000</pubDate>
+      <sparkle:version>2780</sparkle:version>
+      <sparkle:shortVersionString>1.0.76</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>On the Mac, drag a tab and let it go over the sidebar to pin what it shows there: a document or an artifact joins the sidebar&apos;s pins, a thread goes to the top of its instance&apos;s threads. The tab stays open.</li><li>The sidebar is outlined while a tab that can be pinned is over it. A meeting or a section tab has nothing to pin.</li><li>A tab&apos;s menu has Pin to Sidebar and Unpin from Sidebar too.</li></ul><p>Only the Mac app changes. The server has the same version and no new features.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.75">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.75.dmg" length="35956178" type="application/octet-stream" sparkle:edSignature="D2FOmsQwhPkVabApChmLScMiqDg4m2tJR097eaRkRoxUHhe20hlLEMVsiA+U86rkO3fafeRlNi14DGRzodBCDQ=="></enclosure>
+      <description><![CDATA[<ul><li>Unread: each reply has ↩ Reply and a 🎙 beside it to answer right there; on the Mac a selection can be quoted with ↩ Reply or + Quote, on iOS with Quote…. Send goes to that conversation and marks it read.</li><li>A 🎙 sits beside every Reply and Comment in the apps (chat, questions, comments, artifacts, documents): it does the same action and starts dictating at once.</li><li>Artifacts can keep what you do in them: a ticked box, a choice or a filter comes back when you reopen the page, on every device. The instance can read what you chose.</li><li>A reply&apos;s &quot;changed&quot; cards now show only the documents and artifacts that reply wrote, never what another thread or you changed while it was answering.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.76">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.76.dmg" length="36167897" type="application/octet-stream" sparkle:edSignature="Bp/knUoHccCaZCFxvp9NrY52myMqxwXiqxcbDlari1uCRM8ytu6vWePy9NFLvRtm/F2A0MZaExo8jw1cR7TQCw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: sQBkTtdo4Wyo3ZEd9gVrDaJwaG0GqPFL0zhghwKmdfA7tKa9GlIGC1gaUTbLols3cz9raRQG4eOOtWGzfO+SDA==
-length: 1647
+edSignature: fssGnADZUF0KbZ9j4xl/BJjxVek3tL8H8KccUmomK0XIRYwr6BNSz7DJWSue4BwpuVLqQJp8dTrXksSXsoV+BA==
+length: 1881
 -->
