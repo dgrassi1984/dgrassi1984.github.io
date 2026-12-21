@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.76</title>
-      <pubDate>Mon, 21 Dec 2026 18:01:55 +0000</pubDate>
-      <sparkle:version>2780</sparkle:version>
-      <sparkle:shortVersionString>1.0.76</sparkle:shortVersionString>
+      <title>SHAFT 1.0.77</title>
+      <pubDate>Mon, 21 Dec 2026 18:38:36 +0000</pubDate>
+      <sparkle:version>2786</sparkle:version>
+      <sparkle:shortVersionString>1.0.77</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Unread: each reply has ↩ Reply and a 🎙 beside it to answer right there; on the Mac a selection can be quoted with ↩ Reply or + Quote, on iOS with Quote…. Send goes to that conversation and marks it read.</li><li>A 🎙 sits beside every Reply and Comment in the apps (chat, questions, comments, artifacts, documents): it does the same action and starts dictating at once.</li><li>Artifacts can keep what you do in them: a ticked box, a choice or a filter comes back when you reopen the page, on every device. The instance can read what you chose.</li><li>A reply&apos;s &quot;changed&quot; cards now show only the documents and artifacts that reply wrote, never what another thread or you changed while it was answering.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.76">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.76.dmg" length="36167897" type="application/octet-stream" sparkle:edSignature="Bp/knUoHccCaZCFxvp9NrY52myMqxwXiqxcbDlari1uCRM8ytu6vWePy9NFLvRtm/F2A0MZaExo8jw1cR7TQCw=="></enclosure>
+      <description><![CDATA[<ul><li>A Commitments row in the sidebar (Mac, iPhone, iPad) lists, across instances, the jobs each instance scheduled for itself (how often, last and next run, failures and back-off; recent runs and the last error on tap) and its open promises (due or overdue, to you, to itself or to another instance). All/Recurring/Promises, an instance filter and search.</li><li>The web has the same as a Commitments tab for each instance.</li><li>New API route GET /app/v1/commitments/&lt;name&gt;.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.77">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.77.dmg" length="36596776" type="application/octet-stream" sparkle:edSignature="Hksxn9grL3T3Ih/1Mkp/hKIUmzwz0Q1aAPwcilTGUWk3m6l8sX+Mmyi2Zkz4ovQxio7k1gG17r+7rPBPspvdAQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: fssGnADZUF0KbZ9j4xl/BJjxVek3tL8H8KccUmomK0XIRYwr6BNSz7DJWSue4BwpuVLqQJp8dTrXksSXsoV+BA==
-length: 1881
+edSignature: l7hs/qRgS2IKNACogMUq29bThIeTz4hV4h0tuKbdPB2iJGeEcLpnGhtu37C02NDCtch9D+hnYnWblTUln3rBCQ==
+length: 1632
 -->
