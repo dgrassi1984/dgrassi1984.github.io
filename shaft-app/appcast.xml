@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.74</title>
-      <pubDate>Mon, 21 Dec 2026 08:59:33 +0000</pubDate>
-      <sparkle:version>2765</sparkle:version>
-      <sparkle:shortVersionString>1.0.74</sparkle:shortVersionString>
+      <title>SHAFT 1.0.75</title>
+      <pubDate>Mon, 21 Dec 2026 17:17:55 +0000</pubDate>
+      <sparkle:version>2767</sparkle:version>
+      <sparkle:shortVersionString>1.0.75</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>A new Artifacts row in the sidebar, after Calendar, lists every page, slide deck and document of every instance, newest first. Filter by All, Artifacts or Documents, by instance, or search by name.</li><li>Click a row to open it (in a tab on the Mac). Its menu pins it to the sidebar or unpins it, and a dot and a comment count show what is new.</li><li>When an instance&apos;s list cannot be read, the page says so instead of leaving it out.</li></ul><p>The Mac app and the iPhone and iPad apps change. The server has the same version and no new features.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.74">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.74.dmg" length="35936502" type="application/octet-stream" sparkle:edSignature="yLca7rdHUdHD/UQrcMSEHL5uYXhcR1igfV1KavCGLgu6GeNuvtNae8e4JwdBrz2lq2vzFT+rTk3ezRMyR3pOAQ=="></enclosure>
+      <description><![CDATA[<ul><li>On the Mac, drag a tab and let it go over the sidebar to pin what it shows there: a document or an artifact joins the sidebar&apos;s pins, a thread goes to the top of its instance&apos;s threads. The tab stays open.</li><li>The sidebar is outlined while a tab that can be pinned is over it. A meeting or a section tab has nothing to pin.</li><li>A tab&apos;s menu has Pin to Sidebar and Unpin from Sidebar too.</li></ul><p>Only the Mac app changes. The server has the same version and no new features.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.75">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.75.dmg" length="35956178" type="application/octet-stream" sparkle:edSignature="D2FOmsQwhPkVabApChmLScMiqDg4m2tJR097eaRkRoxUHhe20hlLEMVsiA+U86rkO3fafeRlNi14DGRzodBCDQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: b4QFiPCEM9YtlY93YaRUDo6/z7nqYzPx/1WxvF982SDCujDrUP4xFIaXHza93rVeOj1n4QJlQ1zPLRUyjgnlBA==
-length: 1702
+edSignature: sQBkTtdo4Wyo3ZEd9gVrDaJwaG0GqPFL0zhghwKmdfA7tKa9GlIGC1gaUTbLols3cz9raRQG4eOOtWGzfO+SDA==
+length: 1647
 -->
