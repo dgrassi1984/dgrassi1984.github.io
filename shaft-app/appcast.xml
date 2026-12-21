@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.73</title>
-      <pubDate>Sun, 20 Dec 2026 20:34:54 +0000</pubDate>
-      <sparkle:version>2762</sparkle:version>
-      <sparkle:shortVersionString>1.0.73</sparkle:shortVersionString>
+      <title>SHAFT 1.0.74</title>
+      <pubDate>Mon, 21 Dec 2026 08:59:33 +0000</pubDate>
+      <sparkle:version>2765</sparkle:version>
+      <sparkle:shortVersionString>1.0.74</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Share photos, documents, links and text from any Mac app to the instance you choose, as iPhone and iPad already could. macOS keeps new Share extensions off: switch on Show SHAFT in the Share menu in Settings → General.</li><li>HEIC photos, shared or attached to a message, now arrive the right way up.</li><li>Sharing more than 10 files, a file over 20 MB or a folder now says why it cannot be sent. Before, SHAFT disappeared from the Share sheet when you picked more than 10 photos.</li></ul><p>The Mac app and the iPhone and iPad apps change. The server has the same version and no new features.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.73">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.73.dmg" length="35791310" type="application/octet-stream" sparkle:edSignature="HireB19OFDpopqixEHzpvT+yTgWeLx6xDCXWyQ5C1Muog5rCgqG+uSIISfJhgaiUIxBxrnMQUHH6DP5ao11nCw=="></enclosure>
+      <description><![CDATA[<ul><li>A new Artifacts row in the sidebar, after Calendar, lists every page, slide deck and document of every instance, newest first. Filter by All, Artifacts or Documents, by instance, or search by name.</li><li>Click a row to open it (in a tab on the Mac). Its menu pins it to the sidebar or unpins it, and a dot and a comment count show what is new.</li><li>When an instance&apos;s list cannot be read, the page says so instead of leaving it out.</li></ul><p>The Mac app and the iPhone and iPad apps change. The server has the same version and no new features.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.74">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.74.dmg" length="35936502" type="application/octet-stream" sparkle:edSignature="yLca7rdHUdHD/UQrcMSEHL5uYXhcR1igfV1KavCGLgu6GeNuvtNae8e4JwdBrz2lq2vzFT+rTk3ezRMyR3pOAQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: CJ2S7JDwVck+Qw5q2vu4tfg96j0SOdp9vmQ/ubMCezpZhbSuB/N9XfEY0XjWMVuKuagbkEhNQaAc28h9romSBQ==
-length: 1745
+edSignature: b4QFiPCEM9YtlY93YaRUDo6/z7nqYzPx/1WxvF982SDCujDrUP4xFIaXHza93rVeOj1n4QJlQ1zPLRUyjgnlBA==
+length: 1702
 -->
