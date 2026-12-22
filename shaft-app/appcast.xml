@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.77</title>
-      <pubDate>Mon, 21 Dec 2026 18:38:36 +0000</pubDate>
-      <sparkle:version>2786</sparkle:version>
-      <sparkle:shortVersionString>1.0.77</sparkle:shortVersionString>
+      <title>SHAFT 1.0.78</title>
+      <pubDate>Tue, 22 Dec 2026 10:39:31 +0000</pubDate>
+      <sparkle:version>2807</sparkle:version>
+      <sparkle:shortVersionString>1.0.78</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>A Commitments row in the sidebar (Mac, iPhone, iPad) lists, across instances, the jobs each instance scheduled for itself (how often, last and next run, failures and back-off; recent runs and the last error on tap) and its open promises (due or overdue, to you, to itself or to another instance). All/Recurring/Promises, an instance filter and search.</li><li>The web has the same as a Commitments tab for each instance.</li><li>New API route GET /app/v1/commitments/&lt;name&gt;.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.77">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.77.dmg" length="36596776" type="application/octet-stream" sparkle:edSignature="Hksxn9grL3T3Ih/1Mkp/hKIUmzwz0Q1aAPwcilTGUWk3m6l8sX+Mmyi2Zkz4ovQxio7k1gG17r+7rPBPspvdAQ=="></enclosure>
+      <description><![CDATA[<ul><li>Standing orders: ask an instance in chat to end or change one and it does it, instead of sending you elsewhere. Its settings on Mac, iPhone and iPad now list the orders in force and those dropped recently, with Drop, Restore and add.</li><li>iPhone and iPad: a meeting recording no longer stands still at &quot;Uploading recording…&quot; while SHAFT is open. The bar shows the real percentage, and says when the connection was interrupted and it is trying again.</li><li>When SHAFT is updated, each instance now sees the whole note about what changed, not just its first line. Its guide to artifacts also explains how a page can remember what you do in it.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.78">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.78.dmg" length="36721757" type="application/octet-stream" sparkle:edSignature="KvKLDLmhBNTHl0PaxuIRm0wbMZwjDNkWMHeHH/m6i/9viBQLhFa+4RhgXA9IipwOn9w+JbUgi6lmEOy1x1GgBA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: l7hs/qRgS2IKNACogMUq29bThIeTz4hV4h0tuKbdPB2iJGeEcLpnGhtu37C02NDCtch9D+hnYnWblTUln3rBCQ==
-length: 1632
+edSignature: 3ppLBrq/+77nmUiHsZRxLiyhhS8FfdagENKNvq6r4t8aSbsncKuQwSNMxmu6EqnZT4kF8KsfyOkQmtGjvxEVAg==
+length: 1810
 -->
