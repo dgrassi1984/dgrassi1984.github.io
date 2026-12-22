@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.78</title>
-      <pubDate>Tue, 22 Dec 2026 10:39:31 +0000</pubDate>
-      <sparkle:version>2807</sparkle:version>
-      <sparkle:shortVersionString>1.0.78</sparkle:shortVersionString>
+      <title>SHAFT 1.0.79</title>
+      <pubDate>Tue, 22 Dec 2026 12:06:27 +0000</pubDate>
+      <sparkle:version>2820</sparkle:version>
+      <sparkle:shortVersionString>1.0.79</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Standing orders: ask an instance in chat to end or change one and it does it, instead of sending you elsewhere. Its settings on Mac, iPhone and iPad now list the orders in force and those dropped recently, with Drop, Restore and add.</li><li>iPhone and iPad: a meeting recording no longer stands still at &quot;Uploading recording…&quot; while SHAFT is open. The bar shows the real percentage, and says when the connection was interrupted and it is trying again.</li><li>When SHAFT is updated, each instance now sees the whole note about what changed, not just its first line. Its guide to artifacts also explains how a page can remember what you do in it.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.78">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.78.dmg" length="36721757" type="application/octet-stream" sparkle:edSignature="KvKLDLmhBNTHl0PaxuIRm0wbMZwjDNkWMHeHH/m6i/9viBQLhFa+4RhgXA9IipwOn9w+JbUgi6lmEOy1x1GgBA=="></enclosure>
+      <description><![CDATA[<ul><li>Apple Reminders: ask an instance to keep a list for you, such as the shopping list. It can read a list, add things, tick them off, change or delete them, and your iPhone follows through iCloud. Off until you switch it on, for single lists or for all: the instance&apos;s settings → Access → Apple Reminders. It needs this version of SHAFT on the Mac that runs the server, and your permission there for Reminders.</li><li>Setup on the Mac also offers the Reminders permission.</li><li>Co-work on the Mac: when a call or another app takes the microphone while you speak, what you said is sent instead of lost. What could not be sent waits in the Co-work menu under Not sent.</li><li>A chat waiting for an earlier conversation to be written up now says so, instead of &quot;finishing a run&quot;.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.79">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.79.dmg" length="37094962" type="application/octet-stream" sparkle:edSignature="+Oe+FUhR8bEuRWCgRJz1ssUqIjHJNen8LjaamxNxRMZ+NGqp7dzRyyGG5rSEEH4sKBDfwjTkk9ahZIm7ZRrpBw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 3ppLBrq/+77nmUiHsZRxLiyhhS8FfdagENKNvq6r4t8aSbsncKuQwSNMxmu6EqnZT4kF8KsfyOkQmtGjvxEVAg==
-length: 1810
+edSignature: filV38tFETABRCUH8umXrbh7QpDG/o3ad8fJG3iX8y8kGhcka6a/Y+OKEZWkbxjE8fVaoP7Bkh0uZ0tDOpxmDA==
+length: 1949
 -->
