@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.0.79</title>
-      <pubDate>Tue, 22 Dec 2026 12:06:27 +0000</pubDate>
-      <sparkle:version>2820</sparkle:version>
-      <sparkle:shortVersionString>1.0.79</sparkle:shortVersionString>
+      <title>SHAFT 1.0.80</title>
+      <pubDate>Tue, 22 Dec 2026 13:03:34 +0000</pubDate>
+      <sparkle:version>2834</sparkle:version>
+      <sparkle:shortVersionString>1.0.80</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Apple Reminders: ask an instance to keep a list for you, such as the shopping list. It can read a list, add things, tick them off, change or delete them, and your iPhone follows through iCloud. Off until you switch it on, for single lists or for all: the instance&apos;s settings → Access → Apple Reminders. It needs this version of SHAFT on the Mac that runs the server, and your permission there for Reminders.</li><li>Setup on the Mac also offers the Reminders permission.</li><li>Co-work on the Mac: when a call or another app takes the microphone while you speak, what you said is sent instead of lost. What could not be sent waits in the Co-work menu under Not sent.</li><li>A chat waiting for an earlier conversation to be written up now says so, instead of &quot;finishing a run&quot;.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.79">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.79.dmg" length="37094962" type="application/octet-stream" sparkle:edSignature="+Oe+FUhR8bEuRWCgRJz1ssUqIjHJNen8LjaamxNxRMZ+NGqp7dzRyyGG5rSEEH4sKBDfwjTkk9ahZIm7ZRrpBw=="></enclosure>
+      <description><![CDATA[<ul><li>An instance can now say a sentence in a tone: happy, sorry, urgent, calm or puzzled. It chooses as it writes, and most sentences stay neutral. This works on every device with a ZONOS voice on your SHAFT server, marked &quot;Expresses emotion&quot; in the list of voices. Switch it off in the instance&apos;s settings → Voice → Emotion in the voice.</li><li>Giovanni, the Italian voice, is now also a ZONOS voice that expresses emotion. The Pocket one stays as it was. Each instance keeps the voice you chose for it.</li><li>Talk: words that could not be sent are no longer lost. They wait in that chat&apos;s message box, and SHAFT says so aloud. If the microphone stops working, Talk starts it again, or goes to muted and tells you.</li><li>Dictation: when a transcription fails, your recording is kept and you can press Retry. Sending waits for your last words.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.0.80">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.0.80.dmg" length="37324212" type="application/octet-stream" sparkle:edSignature="KRPGfwdz7U4kitnBD884PKbLksa7cDxwZjUrd2oSTf9BDMZMvIBvLZ2qvYpKzlCfO+8Z2nO/F1QKsvaMr9Y1BA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: filV38tFETABRCUH8umXrbh7QpDG/o3ad8fJG3iX8y8kGhcka6a/Y+OKEZWkbxjE8fVaoP7Bkh0uZ0tDOpxmDA==
-length: 1949
+edSignature: CH8k6cpKwFb6jm7K1rGXvXLwRSJm5h+ME4TCiL5zXF8Miq/p8FFzE9w8QdW9j/dKeG6pXG29BW6NUwrnv4UEBw==
+length: 2019
 -->
