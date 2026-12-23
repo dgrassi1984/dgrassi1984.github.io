@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.1.0</title>
-      <pubDate>Tue, 22 Dec 2026 20:49:45 +0000</pubDate>
-      <sparkle:version>2922</sparkle:version>
-      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <title>SHAFT 1.1.2</title>
+      <pubDate>Wed, 23 Dec 2026 08:42:51 +0000</pubDate>
+      <sparkle:version>2937</sparkle:version>
+      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Work shows what each instance is doing on its own, without reading its cycles. It replaces Waiting for You and Commitments in the sidebar, on the Mac, iPhone and iPad.</li><li>An activity that takes many cycles is one row. Work lists what waits for you, what is in progress, stuck, scheduled and delivered, and marks what changed since you last looked.</li><li>Open a row to see why the instance is doing it, what changed and when, the documents and messages it produced, and what it promised you.</li><li>Routines, the promises an instance made to itself and its own upkeep each have their row at the end of the list. To see or change the group of a routine or a promise, touch and hold it, or right-click it on the Mac.</li><li>The list fills itself: after each cycle a small model puts it under the right activity. It sometimes chooses wrong or splits one activity in two: use Merge With… to join them, or Stop Following to drop one. The first time, it sorts the last two days, which can take several minutes. On the server, `SHAFT_WORK_MODEL=none` switches the sorting off.</li><li>A reply that stops midway now says so: &quot;The reply was interrupted before it finished.&quot; What was already written stays, marked incomplete. Press Retry to send your message again; it asks first when the instance had already used its tools. Before, such a reply looked finished, sometimes with no text at all.</li><li>The notification says the reply was interrupted, instead of saying the instance replied. On Telegram, a partial answer is followed by the error that stopped it.</li><li>SHAFT Desk marks a spoken answer that was cut off as incomplete. This needs the new version of SHAFT Desk.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.1.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.1.0.dmg" length="40716630" type="application/octet-stream" sparkle:edSignature="Q2jvWHTMzo3Eu8BhyDMRo615TH8sbs17jF4EEs72CngjWc+ZPe/auG2ngexF4s20hbj9QoQ/PiZwa2F0YDRzCw=="></enclosure>
+      <description><![CDATA[<ul><li>An instance&apos;s long work goes on while you talk with it aloud, instead of stopping for the whole conversation. You can ask how it is going, change it or stop it by voice, and the result comes back in the same conversation. Typed messages still pause it for the time of the reply.</li><li>When you interrupt a spoken answer, the instance knows where you stopped listening and does not take the rest as heard. The chat shows the point, with a button to read the rest aloud. A cut in the middle of a sentence is an estimate.</li><li>An instance&apos;s own voice, picked up by the microphone, should no longer count as you speaking. You can still interrupt at any moment. The app now records on your server what the microphone heard over the speech, with volume and audio output, to find the cases that remain.</li><li>An instance knows which answers have not reached any screen, which documents you opened, on any device, and which proposals you answered. Opened never counts as read or approved. To turn it off: the instance&apos;s Settings, General, &quot;Tell … what you have opened&quot;.</li><li>Reminders reach your devices at their time, even while the instance is busy, and the instance is told that they went off.</li><li>An Italian server voice pauses much less when a sentence switches to English and back.</li><li>If the server&apos;s voice breaks off in the middle of a sentence, the app no longer takes the sentence as heard.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.1.2">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.1.2.dmg" length="40913105" type="application/octet-stream" sparkle:edSignature="LPoMkllNK+shi0+rbJi9yUSw/KUUONoeZWcjTWUl0MRkklbVdegBw7CR3ZMLfLSPLlJfqQXs3shcE0SIJc6/AA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: NIUWf0efwmdKU6h7LEFij7jBHwjE8w9MqhST1XbJTwEuC+5njSbcAW0Gqj9qlhqBtFz87GsnnIJrN8penH8NBg==
-length: 2836
+edSignature: 0lsSwm2LUrNDJ1oTeXOmtJR7zOU0zgDk9bfdjSbJaVroCJO7yKgYbP4XDEtdzP0ndRayJzUn0GhBaW58i7U/BA==
+length: 2590
 -->
