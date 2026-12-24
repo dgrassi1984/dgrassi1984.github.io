@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.4.0</title>
-      <pubDate>Thu, 24 Dec 2026 13:43:45 +0000</pubDate>
-      <sparkle:version>3162</sparkle:version>
-      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <title>SHAFT 1.5.0</title>
+      <pubDate>Thu, 24 Dec 2026 18:32:35 +0000</pubDate>
+      <sparkle:version>3184</sparkle:version>
+      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Work: you can close a work with Done, in its detail, in the row&apos;s menu, or by swiping the row on the iPhone. Your instance can close its own works too, and must say why. A closed work leaves Open. All work shows who closed it, and has Reopen. - It comes back by itself when a later cycle brings something new, or with a new promise. A check that finds nothing new no longer keeps it in the list. What counts as new is judged by a model, so now and then a closed work can come back for nothing: close it again. - A work with an open promise, or one that waits for your answer, cannot be closed until that is settled.</li><li>Read receipts: you can mark a single message from an instance as read, on the web page, Mac, iPhone and Watch, and all of them show it as Read. Answering its question, replying to that message, a reaction or a thumb marks it too. Opening a chat, scrolling or listening does not. - Your instance can look up whether one of its messages was read, was on a screen in front of you, or only reached a device. With Reading progress off, it learns nothing.</li><li>Apple Watch: Conversation lets you talk with an instance turn after turn without touching the watch. You can talk over a reply to interrupt it, and &quot;stop&quot; or &quot;basta&quot; on its own only stops it. The microphone closes when you press End, leave the screen, a meeting recording starts, or nobody speaks for five minutes. It needs the iPhone in reach, with this version too, and Listen on the server. It has not been tried on a real watch yet, so tell us what goes wrong. The dictation button is now called Dictate.</li><li>iPhone: your conversations open in a full-height drawer from the left. Tap the title, or swipe right on the chat.</li><li>Mac: tabs are as wide as their titles, with even spacing, and a tab opened in a full bar is no longer left partly cut off.</li><li>Voice mode on the iPhone: a reply played by the speaker should no longer be stopped by its own voice when a word is caught halfway.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.4.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.4.0.dmg" length="43411351" type="application/octet-stream" sparkle:edSignature="fupXhkTBDkPsOwhqrMvCmvaa/fggC8Z+PeFQAl+ac7p5TVWwFZ7DGVLcM3ls44Bj498/SRD6IcQSnTjjcJ4ZDw=="></enclosure>
+      <description><![CDATA[<ul><li>Interaction log: the iPhone, iPad and Mac apps, and CarPlay, can record how you use them: the screens you open and the time you spend there, what you tap and where, how long you wait, how long you take to write (never the text), and requests that are slow or fail. It goes only to your own SHAFT server, and helps to find what to improve in the apps. - It is off by default. Turn it on or off on each device in Settings → General → Interaction log → Log everything. SHAFT_UX_LOG=1 on the server turns it on for the paired devices where you have not touched that switch. - It leaves out what you write or say, names, and the content of chats and documents. Your instances cannot see it. - Without a connection the rows wait on the device, up to about 20 MB, and are sent later. Turning the switch off deletes those not sent yet. The server keeps them for 180 days, unless you change SHAFT_UX_LOG_DAYS. - On the server, &quot;shaft ux&quot; shows a summary of the last seven days, and &quot;shaft ux clear&quot; deletes what was recorded. - The Watch app and the web pages are not covered.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.5.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.5.0.dmg" length="43373402" type="application/octet-stream" sparkle:edSignature="LvX98NjPlX5tjiNWhRyp9IN8pNlgb2LZjQLoCBrzD+q7uRshxRDpE+NPZmJWdoGLoA1AxUeS4qdJ/LWa3dQTBA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: acVrnfzmc2YmDJY80RBbA8A1gq2M6x9CTxCAQGh+kpfshXVZbE/w1EO0uKr8Yqjo/kaxSsyQTLdmhZjAAQXcBw==
-length: 3156
+edSignature: 9AqLae0TT1DM0G0OX7Z4x2lH4m1gOxVA7NXexSNOKyHEoI8e3rrz4FJNvDxzyLzC/Sb5lSDqkeoeKQMuuvLKCw==
+length: 2241
 -->
