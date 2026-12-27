@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.14.0</title>
-      <pubDate>Sun, 27 Dec 2026 11:57:44 +0000</pubDate>
-      <sparkle:version>3383</sparkle:version>
-      <sparkle:shortVersionString>1.14.0</sparkle:shortVersionString>
+      <title>SHAFT 1.15.0</title>
+      <pubDate>Sun, 27 Dec 2026 22:09:54 +0000</pubDate>
+      <sparkle:version>3397</sparkle:version>
+      <sparkle:shortVersionString>1.15.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Photos in a voice conversation, on iPhone: pinch to zoom, and tap the zoom label to reset it (1x). The phone can use its other rear lenses as you zoom. - Flash can be off, on or automatic, as far as the phone allows at that moment. It is off at first, and SHAFT remembers your choice. - The preview now shows the whole photo, so it can have black bands at the edges. Before, it could cut the edges, so the photo held more than you saw. - Not tried on a real iPhone yet: the simulator has no camera.</li><li>More pages now say that they are loading or that something failed, instead of looking empty, and more of them offer Try Again: Contacts, Find in a page, Cycles, the comments beside a document, archived threads, usual roads, printers, shortcuts, reMarkable, screen access, Urgent Alerts and CarPlay. - Find in a page no longer keeps saying &quot;Searching…&quot; after a search that failed: it says so, with Try Again. - The settings of an instance that are already on screen stay there when a later update of them fails.</li><li>Unread: fixed two cases in which a spoken reply you had never heard could leave Unread for good. - For replies saved before 1.13.1, going on speaking is no longer enough to count the reply before as heard. A few of them can come back as unread, only among those after the last one you read. - If you mark a newer message as read from the Unread list while a voice conversation still hides an earlier reply, that reply comes back when it turns out that you did not hear it. One gap is left: if the hiding ends between opening the list and marking, the reply is still counted as read.</li><li>The Unread fix is in the server. The rest is in the apps. Instances do not change.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.14.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.14.0.dmg" length="46171223" type="application/octet-stream" sparkle:edSignature="gSysTGpIDkhKPlNJyV7ridJoUI0UiT7WmggSo/hoxdYXqT1WpnY+BMuP8hPs7vtqMcW5tjZYsNbCiJiRCYcHAQ=="></enclosure>
+      <description><![CDATA[<ul><li>Links to files: when an instance links to a file in its own folder, the link now opens in the apps for iPhone, iPad and Mac. Before, a tap on iPhone did nothing, and the Mac showed plain text. - If a link cannot open, a message says so: a missing file is named as missing, and a private one as not available. - The rules are those of the Files page on the web: secrets, `config.env` and mail stay closed.</li><li>Arrival reminders (&quot;when I get home&quot;): to detect an arrival by itself, the iPhone needs Share my location and the Always permission. When one of them is missing, SHAFT now says so on the iPhone, in Settings › Location and, when such a reminder is waiting, in Reminders, where you can fix it. - The app can also offer the fix after pairing, and once for each new reminder of this kind. - If the last report from the iPhone says that it cannot detect arrivals, the instance is asked to tell you when it sets or lists such a reminder. - Without it, a reminder can still fire when you send a message with your location from the place. - iOS decides when to report an arrival: usually within a few minutes, not at once. After a restart the iPhone must be unlocked once.</li><li>Not tried yet: arrival detection on a real iPhone, and a click on a file link in the Mac app.</li><li>Update the server before the apps: file links need it.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.15.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.15.0.dmg" length="46245457" type="application/octet-stream" sparkle:edSignature="EL5ZpiiOhqs7Kj5KfJC/dJqTHvQZoHDAa2MlUBFUXN4iQGedH4QQs2zUvHhHle3Tz/f7kiU12ia9gjNj4ug0DQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: bANWOkDv+zUBvg8zAG+jzhSbvD+wPP2LxOp1pgncJXfk4qCLCKLWXNFLbHlcexK2jcx2SlU4004tmh2D4zMfAA==
-length: 2863
+edSignature: pRUqm5z83ebl5kX2w50fUGAbSVmPACZ8L7r73Dy7muAJoha/MEnTkXFqTT048Aa6yhkhcreb8b4U9ZkaPR5nBw==
+length: 2506
 -->
