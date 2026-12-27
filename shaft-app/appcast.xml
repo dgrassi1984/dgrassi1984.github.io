@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.12.0</title>
-      <pubDate>Sat, 26 Dec 2026 22:50:04 +0000</pubDate>
-      <sparkle:version>3335</sparkle:version>
-      <sparkle:shortVersionString>1.12.0</sparkle:shortVersionString>
+      <title>SHAFT 1.13.0</title>
+      <pubDate>Sun, 27 Dec 2026 09:32:40 +0000</pubDate>
+      <sparkle:version>3359</sparkle:version>
+      <sparkle:shortVersionString>1.13.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Logins: an instance can now use a service that asks for a user name and a password. You type them in SHAFT, never in chat, and SHAFT keeps the password away from the instance. - The instance prepares the sign-in and tells you it is waiting. Open its Settings → Keys, on Mac, iPhone or iPad, choose Fill In…, read where each value goes, and save. If the service has a sign-in step, SHAFT tries it at once and tells you whether it worked. - From then on SHAFT signs in for the instance, and does it again when it sees that the session has ended. If the instance changes the sites, or the request that carries your password, the change waits for you under Review…, and the login goes on as you approved it. - The password goes only to the sites you approved, over https, or to a machine on your tailnet that you granted. SHAFT hides it, and the session, in the answers the instance reads. The user name is not hidden. Approve only services you trust: one that sends the password back in a changed form could still show it. - After three refused sign-ins in a row, SHAFT tries at most once an hour, until one works or you save the login again. - From the terminal: &quot;shaft secret &lt;instance&gt; login &lt;name&gt;&quot;.</li><li>Work says &quot;Nothing Under Way&quot; only when every part has answered. Until then it shows &quot;Loading work…&quot;, or the rows it had with a small &quot;Updating…&quot;. If a part cannot be loaded, it says so, with Try Again.</li><li>Work opens faster: the server reads again only the days that changed, not the whole history at every request. On a large history, the server&apos;s work for one request went from about 0.65 to 0.075 seconds. The first request after the server starts is still slower.</li><li>Update the server and the instances together, and the apps too: filling in a login in the app needs the new app and the new server.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.12.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.12.0.dmg" length="46015226" type="application/octet-stream" sparkle:edSignature="mz5xNZp1KLP2CF+FbZ6Rf8QK23OpWulw4FdkzzTACQH2ASCOwGXK2MUZwqwju+uweb81qj0eKXf6GC1+bCPQDw=="></enclosure>
+      <description><![CDATA[<ul><li>Mac, iPhone and iPad: the lists say that they are empty only when the server has answered and there is nothing to show. Until then they say that they are loading, or show the last rows they knew, most of them with a small &quot;Updating…&quot;.</li><li>If a list cannot be loaded, it says so and offers Try Again. The rows it already had stay on screen.</li><li>This holds for the main lists of Meetings, Artifacts, Calendar, Reminders, Approvals, Unread, Contacts, Documents and Cycles, for Quick Open and the search in the sidebar, for the version histories, and for most pages of Settings. Work already did this in 1.12.0.</li><li>A few places are still without it: Contacts shows its rows and the problem, but no Try Again, and the find bar inside a page has no Try Again either.</li><li>Access settings: a switch you had just changed could go back to its old state when an older answer arrived late. Fixed.</li><li>All Work now says that the server needs an update when it is too old to list work, instead of &quot;No work yet&quot;.</li><li>Checked on screen on the Mac only. iPhone and iPad use the same pages, but nobody has seen them on screen with this version.</li><li>Only the apps change. The server&apos;s and the instances&apos; code stay as in 1.12.1.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.13.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.13.0.dmg" length="46149694" type="application/octet-stream" sparkle:edSignature="nWlXJmFZ7Nk/I6lMLMdZJbaF4XM3P+icWevuXREul0ipAWGcmV9aSeCHgDnGbO1bDgI6KM1LiaILAmN5XFYwBA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: WEbnaBvXeprEUGE7xQq7x+IRInt25wyO9x1mHiYRmzfctYv8iwoIe8Aw7g3LdTMq+otCPFmIC3Yz2aWzb6x6Ag==
-length: 3040
+edSignature: gAGXriYGRsNvfW8uVDrmh4V/B9BHCSpUUSUOZBIpvkH7iooTvMqcV1Jwaao7WHC3iz7fj0vIcOggoOEwQ4ypBg==
+length: 2421
 -->
