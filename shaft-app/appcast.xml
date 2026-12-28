@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.18.0</title>
-      <pubDate>Mon, 28 Dec 2026 15:46:40 +0000</pubDate>
-      <sparkle:version>3531</sparkle:version>
-      <sparkle:shortVersionString>1.18.0</sparkle:shortVersionString>
+      <title>SHAFT 1.19.0</title>
+      <pubDate>Mon, 28 Dec 2026 18:47:59 +0000</pubDate>
+      <sparkle:version>3549</sparkle:version>
+      <sparkle:shortVersionString>1.19.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Logins with a code</p><ul><li>Some services do not accept a password alone: they send you a code, or want the one from an authenticator app. You can now type that code in the instance&apos;s Keys, on Mac and iPhone, or with `shaft secret &lt;instance&gt; code &lt;key&gt;`.</li><li>SHAFT asks the service for a code only when you save the login or ask for one, at most once a minute for each login. An instance cannot do it, and never sees the code.</li><li>The code is used once and is never stored. When the session ends, the login waits for you instead of trying again.</li><li>An instance has to prepare the steps for each service, and you approve them first. No real service has been tried with a code yet.</li></ul><p>Memory</p><ul><li>The memory search should start faster in a new conversation. In a test on a copy of a large memory the first search took about half the time.</li><li>Some old records with unusual line separators can now be found.</li></ul><p>After the update, an instance prepares its memory for the new search once: with a long history, the first search can take about a minute.</p><p>The code page needs the updated server.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.18.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.18.0.dmg" length="47140995" type="application/octet-stream" sparkle:edSignature="7fFSvK4LAiZBow1wt2e2PKB8EdwnJQmfQ9P1x5Mwf0a84M89ko6HfVDzpHjD2abblo1Xlu1KuzV2cug80L5XBQ=="></enclosure>
+      <description><![CDATA[<p>Claude plan</p><ul><li>Settings → Server → Claude, in the app on the Mac that runs SHAFT, signs SHAFT in to your Claude plan or renews the sign-in. You finish in the browser. SHAFT tries the new sign-in before saving it, and a failed one never replaces the one you have.</li><li>iPhone, iPad and other Macs show the state and the estimated expiry. They cannot sign in or renew.</li><li>SHAFT tells you 14 and 3 days before the estimated expiry, and once after it. When a sign-in has expired, the notice now says so and what to do.</li><li>The sign-in lasts about a year, so instances can keep using the plan while you are away.</li><li>The Mac setup offers the same sign-in as an optional part of its Model step.</li><li>This is new, and a complete sign-in has not been tried yet with a real account. If it does not work, `shaft claude login` in the terminal still does.</li></ul><p>Instances</p><ul><li>`shaft plan-fallback &lt;instance&gt; off` makes an instance wait for its plan model instead of moving to another one. It is on, as before, until you change it.</li><li>With it off, an instance that only wakes on messages keeps the messages of other instances and tries again every 30 minutes. The sender is told.</li></ul><p>The Claude panel needs Claude Code on the Mac that runs SHAFT, and the updated server.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.19.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.19.0.dmg" length="47296469" type="application/octet-stream" sparkle:edSignature="LwX5IrRByrpgz/NNqsk1jQHEHacsOpbW+z1rvJy3mo/7Zu+gLbdy4wbmyysOm0uPpQaoJPr/8fbmV5SLdCgSDw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: /+BT0Lm9Fc769R/cmgqYh4sxsuyLlWTez93KdG2yxru40sbp76IfsJFIxop7tdeTPAw1e1DfMIwsWCouJ+4rBA==
-length: 2292
+edSignature: RFjUEFR28/WkKG0GBvSKPs+9CNd2kgJo954dqd8YCR1QvEnTNM45sA6ofVyUyhLJSMVY4j4espM6bfSVBIiyDg==
+length: 2461
 -->
