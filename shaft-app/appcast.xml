@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.19.0</title>
-      <pubDate>Mon, 28 Dec 2026 18:47:59 +0000</pubDate>
-      <sparkle:version>3549</sparkle:version>
-      <sparkle:shortVersionString>1.19.0</sparkle:shortVersionString>
+      <title>SHAFT 1.19.1</title>
+      <pubDate>Tue, 29 Dec 2026 15:39:17 +0000</pubDate>
+      <sparkle:version>3564</sparkle:version>
+      <sparkle:shortVersionString>1.19.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Claude plan</p><ul><li>Settings → Server → Claude, in the app on the Mac that runs SHAFT, signs SHAFT in to your Claude plan or renews the sign-in. You finish in the browser. SHAFT tries the new sign-in before saving it, and a failed one never replaces the one you have.</li><li>iPhone, iPad and other Macs show the state and the estimated expiry. They cannot sign in or renew.</li><li>SHAFT tells you 14 and 3 days before the estimated expiry, and once after it. When a sign-in has expired, the notice now says so and what to do.</li><li>The sign-in lasts about a year, so instances can keep using the plan while you are away.</li><li>The Mac setup offers the same sign-in as an optional part of its Model step.</li><li>This is new, and a complete sign-in has not been tried yet with a real account. If it does not work, `shaft claude login` in the terminal still does.</li></ul><p>Instances</p><ul><li>`shaft plan-fallback &lt;instance&gt; off` makes an instance wait for its plan model instead of moving to another one. It is on, as before, until you change it.</li><li>With it off, an instance that only wakes on messages keeps the messages of other instances and tries again every 30 minutes. The sender is told.</li></ul><p>The Claude panel needs Claude Code on the Mac that runs SHAFT, and the updated server.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.19.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.19.0.dmg" length="47296469" type="application/octet-stream" sparkle:edSignature="LwX5IrRByrpgz/NNqsk1jQHEHacsOpbW+z1rvJy3mo/7Zu+gLbdy4wbmyysOm0uPpQaoJPr/8fbmV5SLdCgSDw=="></enclosure>
+      <description><![CDATA[<p>Server</p><ul><li>SHAFT does less work while nothing is happening. Browser and screen requests wait for a change instead of looking ten times a second, and are picked up sooner.</li><li>The web panel uses much less processor time when a page stays open. The alert count in its sidebar can be up to 30 seconds old; anything you do in the panel still updates it at once.</li><li>The summaries SHAFT makes after each cycle read a light index instead of every past step in full, so they are faster and use much less memory.</li><li>A running cycle writes its live status once per step instead of twice.</li></ul><p>Mac app</p><ul><li>The app uses almost no processor time while other windows cover it, also when an instance is in a cycle or a reply was running.</li><li>While its window is off screen, the list of instances updates every 15 seconds instead of every 4, and at once when you show it. The Dock badge keeps updating.</li></ul><p>Fixed</p><ul><li>After a pause, the panel no longer shows &quot;paused&quot; for a cycle that has already resumed.</li><li>Settings → Server → Claude no longer says &quot;Not signed in&quot; because of an old warning when a sign-in is saved.</li><li>iPhone, iPad and other Macs now show when Claude calls are unavailable. If the state cannot be read, they offer Try Again.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.19.1">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.19.1.dmg" length="47303762" type="application/octet-stream" sparkle:edSignature="2f/hmksGvO+Yo0waYVk9Xqzj6N+Qgxo2h2wWF69Ti1juBtrOKfTzNq41YPqieXAMQiasDOZRTB/8psrPMiR8Cg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: RFjUEFR28/WkKG0GBvSKPs+9CNd2kgJo954dqd8YCR1QvEnTNM45sA6ofVyUyhLJSMVY4j4espM6bfSVBIiyDg==
+edSignature: b4LcMFFPdD8dtkjf4o7Z3I2UDRKI6ZcrjhWGaIQFpbwpFl8PTuRsR9ezkSQ0J8B4f+dVpCdFAdJfKHnNTcsIDg==
 length: 2461
 -->
