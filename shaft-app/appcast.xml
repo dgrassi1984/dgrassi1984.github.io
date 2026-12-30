@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.19.2</title>
-      <pubDate>Tue, 29 Dec 2026 18:51:00 +0000</pubDate>
-      <sparkle:version>3574</sparkle:version>
-      <sparkle:shortVersionString>1.19.2</sparkle:shortVersionString>
+      <title>SHAFT 1.20.0</title>
+      <pubDate>Wed, 30 Dec 2026 10:23:58 +0000</pubDate>
+      <sparkle:version>3585</sparkle:version>
+      <sparkle:shortVersionString>1.20.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Apps</p><ul><li>Apple Watch: with your wrist down, the Watch looks for a reply less often. A reply can show up to a minute later, or as soon as you raise your wrist. Sending and open voice conversations are as fast as before.</li><li>iPhone: leaving the app reloads the widgets only when what they show has changed.</li><li>iPhone: when a call interrupts a recording, the microphone is tried again at growing intervals, up to every 5 seconds. It is tried at once when you come back to the app. After a call, a recording can restart up to 5 seconds later than before.</li><li>Mac: Co-work&apos;s one-second timer runs only when Co-work needs it.</li><li>Mac, iPhone and iPad: drafts are saved half a second after you stop typing, and at least every 2 seconds while you type. They are still saved at once when you send, change chat or leave the app. A crash can lose up to the last 2 seconds of typing.</li><li>These changes have not been tried yet on a real Watch or iPhone, or with a real phone call.</li></ul><p>Server</p><ul><li>The statistics SHAFT makes after each cycle take about half the processor time.</li><li>Two service logs no longer grow without limit. Above 20 MB, older lines move to compressed files in `.supervisor/log-archive/`. Nothing is deleted.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.19.2">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.19.2.dmg" length="47332505" type="application/octet-stream" sparkle:edSignature="/whHHs2LOXZRIcIn3CLwB5JNLfs0VI6WKPGc8l9Ggps4ygzNeUIapfcbTM6AMG1yTiE21pZxre7d0ZB1LoaRCA=="></enclosure>
+      <description><![CDATA[<p>Voice</p><ul><li>An instance can now speak with dry irony, and can make a short pause (half a second) or a long one (about a second) before the words that matter. This works with voices that have tones; the others ignore it. The marks never appear in the chat.</li><li>Instances learn about it from a notice, once their own code has been updated.</li><li>Nobody has judged the ironic tone by ear yet.</li></ul><p>iPhone</p><ul><li>Tapping either line of the chat title opens the list of conversations. What waits for you has its own badge, which opens Work.</li><li>In a thread, more of the title is visible.</li></ul><p>Apps and web</p><ul><li>Reminders have more snooze choices: 15 minutes, 1 hour, 3 hours, this evening, tomorrow, 3 days, Saturday, Monday, 1 week, or a date and time you choose.</li><li>Previews of attached images download a small version instead of the whole picture.</li><li>The interaction log no longer counts some replies, stalls and refused requests wrongly.</li></ul><p>Mac</p><ul><li>Co-work: when an answer takes more than 8 seconds, a quiet tick says it is still on its way. It stops when the voice starts, or after 90 seconds. &quot;Waiting sound&quot; in the Co-work settings turns it off.</li><li>The app no longer stalls while it checks which app is using the microphone.</li><li>The waiting sound has not been heard yet on a real Mac, and the stalls have not been measured again on the installed app.</li></ul><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.20.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.20.0.dmg" length="47424993" type="application/octet-stream" sparkle:edSignature="1rhyOw/znlD9mLuIemjt9BdbWsjB+KyPX7ksXvwzEveioJmM3aLcxpDJJAwHTCDKn/szBDeMiRB622PGEk5nCQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: jN1sJ1eL2xBPUKhMdf52jtoKSL7E/9ASe4YsvKTn/8sKgWWaf/cYxJMbbwNq21TmWJ3ZN7Il+FL/T0IvxFcODw==
-length: 2413
+edSignature: akjgdpNB4sc9KrYB7IzUvg7xBvm70FebVJCP+enioE1W26UdEhi6xPDWdDYtfDJ3nOB1gmIHKkzcXmWrDP+6Bg==
+length: 2583
 -->
