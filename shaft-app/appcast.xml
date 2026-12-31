@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.28.0</title>
-      <pubDate>Thu, 31 Dec 2026 05:54:55 +0000</pubDate>
-      <sparkle:version>3894</sparkle:version>
-      <sparkle:shortVersionString>1.28.0</sparkle:shortVersionString>
+      <title>SHAFT 1.29.0</title>
+      <pubDate>Thu, 31 Dec 2026 11:23:52 +0000</pubDate>
+      <sparkle:version>3915</sparkle:version>
+      <sparkle:shortVersionString>1.29.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Comments on documents</p><ul><li>A comment follows its passage when the text is rewritten, moved or removed, on Mac, iPhone, iPad and the web. Before, it could end up on another copy of the same words, or say that the text was gone.</li><li>When the words changed, the comment shows what is in their place now. When they were removed, it shows the text next to them.</li><li>When SHAFT cannot be sure, it says that the place is approximate and marks it with a dotted underline, not as the passage itself.</li><li>Older comments are followed too, as long as those versions of the document are still kept.</li><li>Click or tap the quoted text of an open comment to go to its place in the document. This is new on iPhone, iPad and the web.</li><li>Your instance is told the same: what became of the text, and when the place is only approximate.</li></ul><p>Known: the first time you open a document with old comments and a long history, their places can appear a few seconds after the page. On the Mac, an approximate comment that overlaps a certain one can flash like a certain one when you click its quote. App versions before this one still look for comments the old way.</p><p>Not tried yet: iPad, and real iPhones.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.28.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.28.0.dmg" length="50435040" type="application/octet-stream" sparkle:edSignature="FLYbdbsMmu2Wnh4inFzYadommOuJifscHhn6/Yag86yEnHEpINbz6FRlZ1oz6OMNrOt0lmFeYxToqoobveLQBA=="></enclosure>
+      <description><![CDATA[<p>Talk</p><ul><li>When you press End, what you had just said is still sent, once, and the answer arrives in writing in the same conversation. Before, your last sentence could be left in the message box or lost.</li><li>You can say goodbye instead of pressing End: your instance says goodbye and the conversation closes by itself. If you say something else before it closes, it stays open.</li><li>This works on Mac, iPhone, CarPlay and Apple Watch.</li><li>With &quot;Send automatically&quot; off, your last words still go to the message box.</li></ul><p>Comments on artifacts</p><ul><li>A comment on the text of an artifact&apos;s page stays at its place when the page changes, or when it shows another month, tab or filter.</li><li>When SHAFT cannot be sure, it says that the place is approximate, or that the text could not be recognized.</li><li>On Mac, iPhone and iPad, click or tap the quoted text to go to its place in the page.</li></ul><p>Suggestions and history</p><ul><li>A sentence that changed in several words is shown whole, first the old one and then the new one, instead of word by word. Small changes are still marked in place.</li></ul><p>Known: the web shows whether a comment&apos;s place is certain, but does not mark it in the page. On iPhone and iPad, a page in full screen shows no marks.</p><p>Not tried yet: a real iPhone, Apple Watch or CarPlay.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.29.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.29.0.dmg" length="50661800" type="application/octet-stream" sparkle:edSignature="j6TMHWPOBTqd3sUm8/sN6TywnJwSVPgPL4HXgdpnnjc60mvKiy+fm/s95wIVpnwV4T9lyfXaP4+t4tqMIGkbCQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: l0Te2GJU7eJWv4SdGOxOi6d6sXAggXW64TeQj3WYQAAt0VXJfigNmLTgxVZCb6mKlKz2xrWXVyJAK5QvTW5FDQ==
-length: 2357
+edSignature: SquFf5BbKIg7BiNycpmvegdHRY+5X+VoDcl+b3BIaX4ggW76FK8azFmNTZraXuSvBgXm4meoIbGQ0wJGszuECA==
+length: 2512
 -->
