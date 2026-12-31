@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.30.0</title>
-      <pubDate>Thu, 31 Dec 2026 18:56:23 +0000</pubDate>
-      <sparkle:version>4029</sparkle:version>
-      <sparkle:shortVersionString>1.30.0</sparkle:shortVersionString>
+      <title>SHAFT 1.30.1</title>
+      <pubDate>Thu, 31 Dec 2026 20:21:24 +0000</pubDate>
+      <sparkle:version>4034</sparkle:version>
+      <sparkle:shortVersionString>1.30.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Waiting for others</p><ul><li>When work stops because someone has to answer, your instance records what it waits for and until when, and stops checking every time. It resumes when the mail or message arrives, when someone changes a Google Drive file, or at the deadline.</li><li>The Work screen lists these under &quot;Waiting for others&quot;. You can open the conversation or close the wait. It never chases anyone by itself.</li></ul><p>PDFs to sign or mark</p><ul><li>On iPhone and iPad you can write on a PDF from a chat, or sign it, and send it back. The original stays as it was.</li><li>An instance can ask you for a signature or notes with a card. An email draft says whether its attachment is exactly the copy you signed. Signatures are not kept for reuse.</li></ul><p>Photos</p><ul><li>An instance can ask you for a photo and say what to frame. While you talk with it, the camera opens for that request, if you already gave camera access.</li><li>It can look closely at a small part of a photo, to read fine print. For photos taken in Talk, the full-size original follows in the background and is deleted from the server after 30 days.</li><li>The device reads barcodes and QR codes in the photos you send. Links in them are never opened by themselves.</li><li>With location sharing off for an instance, the place is removed from the photos you send it.</li></ul><p>Leaving a place and getting in the car</p><ul><li>Reminders can fire when you leave a place or get in the car, and an instance can wake at those moments too. It needs location access.</li><li>For the car, open Settings, Location, &quot;In the car&quot; on the iPhone and follow the steps: you add an automation in Shortcuts once.</li></ul><p>Pages</p><ul><li>A page made by an instance can propose a message, for example after you tick two products. SHAFT shows you the exact text first, and nothing is sent until you press Send.</li></ul><p>Known: writing on PDFs works on iPhone and iPad, not on the Mac. Very small codes in large photos can be missed.</p><p>Not tried yet on a real device: signing with Apple Pencil, the camera opening in Talk, reading codes on an iPhone, and the car automation.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.30.0">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.30.0.dmg" length="51822435" type="application/octet-stream" sparkle:edSignature="H8oHonYgo7Qyod73EfIJcXjx90Cwmwd5oOSghvfPR+QXZ8YzX2kFutOU2+yOQ+8fEgtDrkLW7wF7THXe0rtfCg=="></enclosure>
+      <description><![CDATA[<p>Photos in Talk</p><ul><li>If a photo could not be sent and you close Talk, or quit the app, it waits in the chat as not sent, with Retry. Before, it was lost.</li><li>A photo sent again by itself after a lost connection does not arrive twice.</li><li>On the Mac, a pause while a chosen photo is being read no longer sends your words without it.</li><li>&quot;Stop&quot; said right after Add and a photo stops the reply, instead of being sent as text.</li><li>When you write a message and then add something aloud, a photo request from that answer now also shows in Talk.</li></ul><p>Known: a photo sent again together with new words can still arrive twice, and a photo recovered from the chat is sent without its full-size original.</p><p>Not tried yet on a real iPhone.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.30.1">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.30.1.dmg" length="51864435" type="application/octet-stream" sparkle:edSignature="2+AQbqvNlbj57qFp6RGzfXPGNkYTRGog1We+0J5thZZadDPyLmdINxDHq8Us58H1nKvoW2wZHW/ZVBlHLFLMDw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 0cTW8cFWLLb5YAwxb6HAkBb/16qVRF65YiM2NQg51m3TPOmPwuFetiAt3RsN+CEWjhdFy3r0My896ND0ZMEzBw==
-length: 3317
+edSignature: dmuWzX1TmrtHSU6memtyiCS8oDgWG71nBVcfcek0HzFKtQxHbc1G9DvWS1CNokt67mWv+WodXSIUJBG1BVq6BQ==
+length: 1911
 -->
