@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>SHAFT</title>
     <item>
-      <title>SHAFT 1.30.1</title>
-      <pubDate>Thu, 31 Dec 2026 20:21:24 +0000</pubDate>
-      <sparkle:version>4034</sparkle:version>
-      <sparkle:shortVersionString>1.30.1</sparkle:shortVersionString>
+      <title>SHAFT 1.31.0</title>
+      <pubDate>Fri, 01 Jan 2027 17:14:43 +0000</pubDate>
+      <sparkle:version>4085</sparkle:version>
+      <sparkle:shortVersionString>1.31.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Photos in Talk</p><ul><li>If a photo could not be sent and you close Talk, or quit the app, it waits in the chat as not sent, with Retry. Before, it was lost.</li><li>A photo sent again by itself after a lost connection does not arrive twice.</li><li>On the Mac, a pause while a chosen photo is being read no longer sends your words without it.</li><li>&quot;Stop&quot; said right after Add and a photo stops the reply, instead of being sent as text.</li><li>When you write a message and then add something aloud, a photo request from that answer now also shows in Talk.</li></ul><p>Known: a photo sent again together with new words can still arrive twice, and a photo recovered from the chat is sent without its full-size original.</p><p>Not tried yet on a real iPhone.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.30.1">Full release notes</a></p>]]></description>
-      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.30.1.dmg" length="51864435" type="application/octet-stream" sparkle:edSignature="2+AQbqvNlbj57qFp6RGzfXPGNkYTRGog1We+0J5thZZadDPyLmdINxDHq8Us58H1nKvoW2wZHW/ZVBlHLFLMDw=="></enclosure>
+      <description><![CDATA[<p>Work asked for aloud</p><ul><li>When you ask for something in Talk that takes longer, the work starts right away while you go on talking. Before, it waited for the next cycle.</li><li>You can change or cancel one of those jobs by voice. If you ask for several, they are done one after the other.</li><li>While Talk is open, the result is read to you once, at the first silence. If you close Talk before hearing it, you get one notification instead.</li><li>With Talk open on two devices, only one of them says it.</li></ul><p>Approvals in Talk</p><ul><li>On iPhone and iPad, a question with choices now shows on the voice screen, with its full text and buttons. Only a tap answers it, never your voice. &quot;Not now&quot; leaves it in the chat.</li><li>After the tap, the reply is read aloud.</li></ul><p>Close after silence</p><ul><li>Voice settings let you choose when Talk closes by itself: after 1, 5, 10 or 20 minutes of silence, or never. It was always one minute. The Apple Watch keeps its five minutes.</li></ul><p>A widget for one page</p><ul><li>On the iPhone Home Screen you can add a widget that shows one artifact or document you choose: its title, how many items are open and the first ones. A tap opens it.</li><li>It is updated when the page changes, and says so when the Mac cannot be reached.</li></ul><p>Known: email drafts and document changes still show only in the chat, not on the voice screen. A result you talk over after it has begun counts as heard. If the connection drops for more than 20 seconds while a result is being read, it can also be notified.</p><p>Not tried yet on a real device: results and approvals in Talk, the longer silence, CarPlay, and the widget on a real iPhone.</p><p><a href="https://github.com/dgrassi1984/shaft/releases/tag/v1.31.0">Full release notes</a></p>]]></description>
+      <enclosure url="https://dgrassi1984.github.io/shaft-app/SHAFT-1.31.0.dmg" length="52563722" type="application/octet-stream" sparkle:edSignature="PXtsh+dJ0Ti5soFARK3detIh47AKZKXXtX4vyi0lK902OfpYS/NxbH+uWFnqoGNgVxVrqn4Zt8CnuiItTLPQBQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: dmuWzX1TmrtHSU6memtyiCS8oDgWG71nBVcfcek0HzFKtQxHbc1G9DvWS1CNokt67mWv+WodXSIUJBG1BVq6BQ==
-length: 1911
+edSignature: 9+kmpJ4dGIMEblr9NfLUjXzFxiL4S313/TUJbYhoqUqmfFPjrTUDnzOOHwSLSSKZD0ur2nVhFDYtKyrCkw2ZCw==
+length: 2853
 -->
